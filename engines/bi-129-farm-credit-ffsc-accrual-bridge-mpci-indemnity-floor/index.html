@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="uDp-PFb8ts_xRyg3IFgnxOR0HU7_TojYzWGkc4dgoQ0" />
+  <title>Farm Credit FFSC Accrual Bridge, MPCI Indemnity Floor &amp; SGMA Water-R</title>
+  <meta name="description" content="Farm Credit FFSC Accrual Bridge, MPCI Indemnity Floor &amp; SGMA Water-Right Valuation (BI-129 — FFSC Financial Guidelines / 7 U.S.C. 1508 FCIC (Post-OBBBA) / Cal. " />
+  <link rel="canonical" href="https://quantledgerapi.github.io/engines/bi-129-farm-credit-ffsc-accrual-bridge-mpci-indemnity-floor/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Farm Credit FFSC Accrual Bridge, MPCI Indemnity Floor &amp; SGMA Water-R" />
+  <meta property="og:description" content="Farm Credit FFSC Accrual Bridge, MPCI Indemnity Floor &amp; SGMA Water-Right Valuation (BI-129 — FFSC Financial Guidelines / 7 U.S.C. 1508 FCIC (Post-OBBBA) / Cal. " />
+  <meta property="og:url" content="https://quantledgerapi.github.io/engines/bi-129-farm-credit-ffsc-accrual-bridge-mpci-indemnity-floor/" />
+  <style>
+:root {
+  --bg: #0b1020;
+  --panel: #131b33;
+  --border: #253259;
+  --text: #eef2ff;
+  --muted: #9fb0d9;
+  --accent: #4f8cff;
+  --accent-soft: rgba(79, 140, 255, 0.14);
+  --green: #34d399;
+  --code-bg: #080c18;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.62;
+}
+a { color: #7cb0ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+header.top {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 16, 32, 0.94);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand { font-weight: 700; font-size: 1.08rem; color: #fff; letter-spacing: -0.01em; }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: #fff;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.hero { padding: 44px 0 28px; border-bottom: 1px solid var(--border); }
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #93bcff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+h1 { font-size: 2.05rem; line-height: 1.22; margin: 0 0 14px; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+h3 { font-size: 1.06rem; margin: 20px 0 8px; color: #cfe0ff; }
+p.lead { font-size: 1.06rem; color: var(--muted); max-width: 880px; margin: 0 0 20px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin: 18px 0; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+.card code.code-pill {
+  background: var(--code-bg);
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: var(--green);
+  font-size: 0.82rem;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #dbeafe;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 22px;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--panel); color: #cfe0ff; }
+.search-box {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.98rem;
+  margin: 10px 0 18px;
+}
+footer {
+  margin-top: 52px;
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.calc-panel {
+  background: linear-gradient(180deg, #131b33 0%, #0e1529 100%);
+  border: 1px solid #35508c;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 26px 0 30px;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.calc-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #bcd0f7;
+  margin-bottom: 4px;
+}
+.calc-input {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.92rem;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 14px 0;
+}
+.kpi-box {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 13px;
+}
+.kpi-box .k-lbl { font-size: 0.77rem; color: var(--muted); margin-bottom: 4px; }
+.kpi-box .k-val { font-size: 1.08rem; font-weight: 700; color: var(--green); word-break: break-word; }
+.xlsx-box {
+  background: rgba(52, 211, 153, 0.07);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-top: 16px;
+}
+.btn.green { background: #10b981; border-color: #10b981; color: #04130d; font-weight: 700; cursor: pointer; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Farm Credit FFSC Accrual Bridge, MPCI Indemnity Floor & SGMA Water-Right Valuation — FFSC Financial Guidelines — Farm Credit FFSC Accrual Bridge, MPCI Indemnity Floor & SGMA Water-Right Valuation API & MCP Reference (BI-129)", "alternateName": ["Farm Credit FFSC Accrual Bridge, MPCI Indemnity Floor & SGMA Water-Right Valuation", "FFSC Financial Guidelines — Farm Credit FFSC Accrual Bridge, MPCI Indemnity Floor & SGMA Water-Right Valuation", "FFSC Financial Guidelines", "BI-129 Workpaper & Calculator", "FFSC FCIC & Water Rights", "Statutory Derivations", "Scenario Sensitivity"], "keywords": "BI-129, Farm Credit FFSC Accrual Bridge, MPCI Indemnity Floor & SGMA Water-Right Valuation, FFSC Financial Guidelines / 7 U.S.C. 1508 FCIC (Post-OBBBA) / Cal. SGMA & IRC Sec. 180, FFSC Financial Guidelines, BI-129 Workpaper & Calculator, FFSC FCIC & Water Rights, Statutory Derivations, Scenario Sensitivity, QuantLedger, MCP Server, REST API, Calculator API", "description": "Farm Credit FFSC Accrual Bridge, MPCI Indemnity Floor & SGMA Water-Right Valuation (BI-129 — FFSC Financial Guidelines / 7 U.S.C. 1508 FCIC (Post-OBBBA) / Cal. ", "url": "https://quantledgerapi.github.io/engines/bi-129-farm-credit-ffsc-accrual-bridge-mpci-indemnity-floor/", "author": {"@type": "Organization", "name": "QuantLedger"}, "about": "FFSC Financial Guidelines / 7 U.S.C. 1508 FCIC (Post-OBBBA) / Cal. SGMA & IRC Sec. 180"}</script>
+  <script src="https://quantledgerapi.github.io/assets/calculator.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="https://quantledgerapi.github.io/">QuantLedger API &amp; MCP Docs <span style="color:#9fb0d9;font-weight:400;font-size:0.84rem;">v3.2.2</span></a>
+      <nav class="nav-links">
+        <a href="https://quantledgerapi.github.io/#engines">All Engines</a>
+        <a href="https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/">QuickBooks &amp; Xero</a>
+        <a href="https://quantledgerapi.github.io/us-kyb-ofac-sanctions-screener/">US KYB &amp; OFAC</a>
+        <a href="https://quantledgerapi.github.io/sec-form-d-private-fundraising-leads/">SEC Form D Leads</a>
+        <a href="https://quantledgerapi.github.io/dol-form-5500-erisa-401k-audit-screener/">DOL Form 5500 Audit</a>
+        <a href="https://quantledgerapi.github.io/google-sheets-excel-formulas-and-n8n/">Sheets/Excel &amp; n8n</a>
+        <a href="https://quantledgerapi.github.io/sec-edgar-10k-xbrl-covenants/">SEC 10-K API</a>
+        <a href="https://github.com/QuantLedgerAPI/quantledger-mcp">GitHub MCP</a>
+        <a href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Apify Store</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Get Free API Key</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+    <section class="hero">
+      <span class="badge">BI-129 &middot; Agribusiness Grain Warehouses, USDA Trusts, Co-Ops, Crop Insurance &amp; TTB Suite</span>
+      <h1>Farm Credit FFSC Accrual Bridge, MPCI Indemnity Floor &amp; SGMA Water-Right Valuation — Calculator, Excel Workpaper &amp; API (BI-129)</h1>
+      <p class="lead">Evaluates Farm Financial Standards Council (FFSC) Accrual-Adjusted Net Farm Income, Term-Debt Coverage &amp; Deferred-Tax Valuation Bridge; USDA RMA / FCIC (7 U.S.C. Sec. 1508 — Post-OBBBA Enhanced Subsidy) Revenue-Protection Crop Insurance Guarantee &amp; SRA Reinsurance Gain/Loss Rule; Western Prior-Appropriation Senior Water-Right Consumptive-Use Transfer &amp; SGMA Sustainable-Yield Groundwater Allocation Rule; IRC Sec. 180 Residual Soil-Fertility Fertilizer/Lime Deduction &amp; Sec. 175 Soil/Water Conservation (25% Gross Farm Income Cap) Allocation Rule. Submit: Irrigated Acres, Schedule F Cash Nfi (USD), Inventory Change (USD), Prepaid Input Change (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, FFSC FCIC &amp; Water Rights, Statutory Derivations. Calibrated across all 57 US States, Washington, D.C., US Territories, and Federal IRC &sect; 11 baselines in sub-millisecond deterministic Python &amp; NumPy CPU execution.</p>
+      <p><strong>Official Statutory &amp; Regulatory Workpaper Title:</strong> FFSC Financial Guidelines — Farm Credit FFSC Accrual Bridge, MPCI Indemnity Floor &amp; SGMA Water-Right Valuation</p>
+      <p><strong>Official Agency Form / Workpaper Standard:</strong> <code>FFSC Financial Guidelines / 7 U.S.C. 1508 FCIC (Post-OBBBA) / Cal. SGMA &amp; IRC Sec. 180</code></p>
+      <p><strong>Governing Accounting, Tax &amp; Statutory Authorities:</strong> FFSC Financial Guidelines / 7 U.S.C. 1508 FCIC (Post-OBBBA) / Cal. SGMA &amp; IRC Sec. 180</p>
+      <p style="font-size:0.9rem;color:#9fb0d9;"><strong>Common Practitioner &amp; Search Aliases:</strong> Farm Credit FFSC Accrual Bridge, MPCI Indemnity Floor &amp; SGMA Water-Right Valuation, FFSC Financial Guidelines, BI-129 Workpaper &amp; Calculator, FFSC FCIC &amp; Water Rights, Statutory Derivations, Scenario Sensitivity</p>
+      <div class="cta-row">
+        <a class="btn green" href="#ql-calculator">Open Free Live Calculator &darr;</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Run on RapidAPI (5 Free/Mo)</a>
+        <a class="btn" href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Run on Apify Store (.xlsx + MCP)</a>
+        <a class="btn" href="https://github.com/QuantLedgerAPI/quantledger-mcp">Open-Source MCP SDK Repo</a>
+      </div>
+    </section>
+
+    
+    <section id="ql-calculator" class="calc-panel" data-engine-code="BI-129">
+      <script id="ql-default-inputs" type="application/json">{"irrigated_acres": 2400, "schedule_f_cash_nfi_usd": 740000, "inventory_change_usd": 385000, "prepaid_input_change_usd": 165000, "aph_yield_bu_ac": 215, "realized_yield_bu_ac": 158, "rma_projected_price_bu": 4.65, "rma_harvest_price_bu": 4.92}</script>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+        <div>
+          <span class="badge" style="margin-bottom:6px;">Live Zero-Code Statutory Calculator &amp; .xlsx Builder</span>
+          <h2 style="margin:0;border:none;padding:0;">Interactive Farm Credit FFSC Accrual Bridge, MPCI Indemnity Floor &amp; SGMA Water-Right Valuation Calculator (BI-129)</h2>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button id="ql-run-btn" type="button" class="btn green">Recalculate Statutory Preview (Free)</button>
+          <button id="ql-reset-btn" type="button" class="btn" style="cursor:pointer;">Reset Baseline</button>
+        </div>
+      </div>
+      <p style="font-size:0.9rem;color:#9fb0d9;margin:8px 0 12px;">Enter your trial-balance, schedule, or contract numbers below to verify headline statutory outputs in real time across 57 US jurisdictions (zero data stored).</p>
+
+      <div class="calc-grid">
+        <div class="calc-field">
+          <label for="ql-jurisdiction">US State / Territory Jurisdiction (57)</label>
+          <select id="ql-jurisdiction" class="calc-input"><option value="DC" selected>DC</option><option value="NY">NY</option><option value="CA">CA</option><option value="TX">TX</option><option value="FL">FL</option><option value="DE">DE</option><option value="VA">VA</option><option value="IL">IL</option><option value="MA">MA</option><option value="WA">WA</option><option value="PA">PA</option><option value="GA">GA</option><option value="NJ">NJ</option><option value="NC">NC</option><option value="OH">OH</option><option value="AK">AK</option><option value="AL">AL</option><option value="AR">AR</option><option value="AS">AS</option><option value="AZ">AZ</option><option value="CO">CO</option><option value="CT">CT</option><option value="GU">GU</option><option value="HI">HI</option><option value="IA">IA</option><option value="ID">ID</option><option value="IN">IN</option><option value="KS">KS</option><option value="KY">KY</option><option value="LA">LA</option><option value="MD">MD</option><option value="ME">ME</option><option value="MI">MI</option><option value="MN">MN</option><option value="MO">MO</option><option value="MP">MP</option><option value="MS">MS</option><option value="MT">MT</option><option value="ND">ND</option><option value="NE">NE</option><option value="NH">NH</option><option value="NM">NM</option><option value="NV">NV</option><option value="OK">OK</option><option value="OR">OR</option><option value="PR">PR</option><option value="RI">RI</option><option value="SC">SC</option><option value="SD">SD</option><option value="TN">TN</option><option value="US">US</option><option value="UT">UT</option><option value="VI">VI</option><option value="VT">VT</option><option value="WI">WI</option><option value="WV">WV</option><option value="WY">WY</option></select>
+        </div>
+        <div class="calc-field">
+          <label for="ql-naics">6-Digit NAICS or 4-Digit SIC</label>
+          <input id="ql-naics" class="calc-input" type="text" value="541211" />
+        </div>
+        <div class="calc-field"><label>Irrigated Acres</label><input class="calc-input" type="number" step="any" data-param-key="irrigated_acres" value="2400" /></div><div class="calc-field"><label>Schedule F Cash Nfi (USD)</label><input class="calc-input" type="number" step="any" data-param-key="schedule_f_cash_nfi_usd" value="740000" /></div><div class="calc-field"><label>Inventory Change (USD)</label><input class="calc-input" type="number" step="any" data-param-key="inventory_change_usd" value="385000" /></div><div class="calc-field"><label>Prepaid Input Change (USD)</label><input class="calc-input" type="number" step="any" data-param-key="prepaid_input_change_usd" value="165000" /></div><div class="calc-field"><label>Aph Yield Bu Ac</label><input class="calc-input" type="number" step="any" data-param-key="aph_yield_bu_ac" value="215" /></div><div class="calc-field"><label>Realized Yield Bu Ac</label><input class="calc-input" type="number" step="any" data-param-key="realized_yield_bu_ac" value="158" /></div><div class="calc-field"><label>Rma Projected Price Bu</label><input class="calc-input" type="number" step="any" data-param-key="rma_projected_price_bu" value="4.65" /></div><div class="calc-field"><label>Rma Harvest Price Bu</label><input class="calc-input" type="number" step="any" data-param-key="rma_harvest_price_bu" value="4.92" /></div>
+      </div>
+
+      <details style="margin:8px 0 14px;font-size:0.86rem;color:#9fb0d9;">
+        <summary style="cursor:pointer;color:#7cb0ff;">Optional: Paste Advanced Custom Schedule / Array Overrides (JSON)</summary>
+        <textarea id="ql-custom-json" class="calc-input" rows="3" style="margin-top:8px;font-family:monospace;" placeholder='{"custom_parameter": 100000}'></textarea>
+      </details>
+
+      <div id="ql-calc-status" style="font-size:0.85rem;color:#93bcff;margin:6px 0 8px;">Showing verified Washington, D.C. baseline — edit any input and click Recalculate.</div>
+      <h3 style="margin:12px 0 8px;">Computed Headline Statutory &amp; Financial KPIs</h3>
+      <div id="ql-kpi-grid" class="kpi-grid"><div class="kpi-box"><div class="k-lbl">Study Id</div><div class="k-val">BI-129</div></div><div class="kpi-box"><div class="k-lbl">Ffsc Accrual Net Farm Income (USD)</div><div class="k-val">$1,242,000.00</div></div><div class="kpi-box"><div class="k-lbl">Ffsc Term Debt Coverage X</div><div class="k-val">2.82x</div></div><div class="kpi-box"><div class="k-lbl">Mpci Rp Indemnity Payout (USD)</div><div class="k-val">$292,248.00</div></div><div class="kpi-box"><div class="k-lbl">Hcu Transferable Water Value (USD)</div><div class="k-val">$12,794,880.00</div></div><div class="kpi-box"><div class="k-lbl">Sec180 And 175 Yr1 Deduction (USD)</div><div class="k-val">$2,075,478.00</div></div></div>
+
+      <div class="xlsx-box">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;">
+          <div style="flex:1;min-width:260px;">
+            <h3 style="margin:0 0 6px;color:#fff;">Download 5-Tab Formula-Linked Excel Workpaper (<code>.xlsx</code>) — <span id="ql-xlsx-price">$19.00</span></h3>
+            <p id="ql-lock-meta" style="margin:0 0 8px;font-size:0.88rem;color:#d1fae5;">Includes 5 formatted CPA/analyst tabs compiled from your exact inputs: <code>01_Executive_Summary</code>, <code>02_Statutory_Rules</code> (4 rules), <code>03_Workpaper_Schedule</code> (5 rows + <code>=SUM</code>/<code>=AVERAGE</code> formulas), <code>04_Scenario_Sensitivity</code> (<code>=C-B</code> variance formulas), and <code>05_Compliance_Audit_Flags</code> (3 threshold gates).</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;">
+              <a class="btn primary" href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Export .xlsx Workpaper on Apify ($0.35)</a>
+              <a class="btn" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Export .xlsx via RapidAPI (5 Free/Mo)</a>
+            </div>
+          </div>
+          <div id="ql-paypal-buttons" style="display:none;min-width:270px;max-width:340px;width:100%;"></div>
+        </div>
+      </div>
+    </section>
+    
+
+    <h2>1. Deterministic Statutory &amp; Regulatory Laws Executed</h2>
+    <p>Unlike prompt-only LLM skills that approximate multi-period schedules in token space, <code>BI-129</code> executes exact pure-Python and NumPy statutory rules in volatile container RAM:</p>
+    <ul><li>(1) Farm Financial Standards Council (FFSC) Accrual-Adjusted Net Farm Income, Term-Debt Coverage &amp; Deferred-Tax Valuation Bridge [FFSC Financial Guidelines for Agriculture; Farm Credit Administration 12 CFR Part 614]</li><li>(2) USDA RMA / FCIC (7 U.S.C. Sec. 1508 — Post-OBBBA Enhanced Subsidy) Revenue-Protection Crop Insurance Guarantee &amp; SRA Reinsurance Gain/Loss Rule [7 U.S.C. Sec. 1508(c)-(h) (Amended by OBBBA P.L. 119-21); FCIC Standard Reinsurance Agreement]</li><li>(3) Western Prior-Appropriation Senior Water-Right Consumptive-Use Transfer &amp; SGMA Sustainable-Yield Groundwater Allocation Rule [Western Prior-Appropriation No-Injury Doctrine; Cal. Water Code Secs. 10720-10737.8 (SGMA)]</li><li>(4) IRC Sec. 180 Residual Soil-Fertility Fertilizer/Lime Deduction &amp; Sec. 175 Soil/Water Conservation (25% Gross Farm Income Cap) Allocation Rule [26 U.S.C. Secs. 180 &amp; 175(b); Treas. Reg. Secs. 1.180-1 &amp; 1.175-5]</li></ul>
+
+    <h2>2. Input Schema &amp; Workpaper Output Schedules</h2>
+    <h3>Structured Input Datasets (<code>structured_inputs</code>)</h3>
+    <table><thead><tr><th>Input Slot</th><th>Dataset / Trial-Balance Schedule</th><th>Accepted Format</th></tr></thead><tbody><tr><td><code>S1</code></td><td>Trial Balance &amp; General Ledger Detail (FFSC FCIC &amp; Water Rights)</td><td>Structured JSON object/array or CSV text</td></tr><tr><td><code>S2</code></td><td>Primary Governing Schedules &amp; Contracts (FFSC Financial Guidelines)</td><td>Structured JSON object/array or CSV text</td></tr><tr><td><code>S3</code></td><td>Prior-Period Tax, Regulatory or External Audit Filings</td><td>Structured JSON object/array or CSV text</td></tr><tr><td><code>S4</code></td><td>Management Forecast &amp; Covenant / Threshold Schedule</td><td>Structured JSON object/array or CSV text</td></tr></tbody></table>
+    <h3>Deterministic Output Workpaper Schedules</h3>
+    <table><thead><tr><th>Workpaper Schedule</th><th>Computed Output Schedule &amp; Tie-Out</th></tr></thead><tbody><tr><td><strong>Schedule 1</strong></td><td>Executive Summary</td></tr><tr><td><strong>Schedule 2</strong></td><td>Inputs &amp; Assumptions</td></tr><tr><td><strong>Schedule 3</strong></td><td>FFSC FCIC &amp; Water Rights</td></tr><tr><td><strong>Schedule 4</strong></td><td>Statutory Derivations</td></tr><tr><td><strong>Schedule 5</strong></td><td>Scenario Sensitivity</td></tr><tr><td><strong>Schedule 6</strong></td><td>Audit &amp; Compliance</td></tr></tbody></table>
+
+    <h2>3. Quick Integration — REST API (<code>cURL</code>) &amp; AI Agent MCP</h2>
+    <h3>A. Direct HTTP / REST API Call</h3>
+    <pre><code>curl -X POST &quot;https://quantledger-73-engine-financial-and-statutory-api.p.rapidapi.com/v1/suites/BI-129/compute&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -H &quot;X-RapidAPI-Key: YOUR_RAPIDAPI_KEY&quot; \
+  -H &quot;X-RapidAPI-Host: quantledger-73-engine-financial-and-statutory-api.p.rapidapi.com&quot; \
+  -d &#x27;{
+    &quot;jurisdiction&quot;: &quot;NY&quot;,
+    &quot;naics_or_sic&quot;: &quot;541211&quot;,
+    &quot;structured_inputs&quot;: {}
+  }&#x27;</code></pre>
+    <h3>B. Model Context Protocol (MCP) Tool Call</h3>
+    <pre><code>// Tool call inside Claude Desktop, Cursor, VS Code Copilot, LangGraph, or CrewAI:
+execute_institutional_math_engine({
+  &quot;engine_code&quot;: &quot;BI-129&quot;,
+  &quot;jurisdiction&quot;: &quot;DE&quot;,
+  &quot;naics_or_sic&quot;: &quot;541211&quot;,
+  &quot;structured_inputs&quot;: {}
+})</code></pre>
+
+    <p style="margin-top:28px;"><a href="https://quantledgerapi.github.io/">&larr; Back to All 167 QuantLedger Accounting, Tax &amp; SEC Engines</a></p>
+    
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Stateless Privacy &amp; Computational Utility Notice:</strong> All QuantLedger API and Model Context Protocol (MCP) endpoints evaluate numeric and textual inputs strictly in volatile RAM with zero caller data retention. Outputs provide deterministic accounting, financial, and statutory regulatory calculations for technical and analytical workflows and do not constitute CPA attest/assurance opinions, formal tax opinions, legal advice, or registered investment advice.</p>
+      <p>Public U.S. federal datasets (SEC EDGAR XBRL/10-K, Federal Reserve Bank of New York SOFR/EFFR, U.S. Treasury yields, Census NAICS, and SIC crosswalks) are sourced from official public-domain `.gov` feeds under 17 U.S.C. &sect; 105. &middot; <a href="https://quantledgerapi.github.io/sitemap.xml">XML Sitemap</a> &middot; <a href="https://quantledgerapi.github.io/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="uDp-PFb8ts_xRyg3IFgnxOR0HU7_TojYzWGkc4dgoQ0" />
+  <title>Federal Contracting, DCAA Wrap-Rate &amp; FAR/CAS Pricing Suite API &amp; MC</title>
+  <meta name="description" content="Reference documentation for Federal Contracting, DCAA Wrap-Rate &amp; FAR/CAS Pricing Suite (5 deterministic accounting, tax, and financial API/MCP engines)." />
+  <link rel="canonical" href="https://quantledgerapi.github.io/suites/suite-02/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Federal Contracting, DCAA Wrap-Rate &amp; FAR/CAS Pricing Suite API &amp; MC" />
+  <meta property="og:description" content="Reference documentation for Federal Contracting, DCAA Wrap-Rate &amp; FAR/CAS Pricing Suite (5 deterministic accounting, tax, and financial API/MCP engines)." />
+  <meta property="og:url" content="https://quantledgerapi.github.io/suites/suite-02/" />
+  <style>
+:root {
+  --bg: #0b1020;
+  --panel: #131b33;
+  --border: #253259;
+  --text: #eef2ff;
+  --muted: #9fb0d9;
+  --accent: #4f8cff;
+  --accent-soft: rgba(79, 140, 255, 0.14);
+  --green: #34d399;
+  --code-bg: #080c18;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.62;
+}
+a { color: #7cb0ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+header.top {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 16, 32, 0.94);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand { font-weight: 700; font-size: 1.08rem; color: #fff; letter-spacing: -0.01em; }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: #fff;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.hero { padding: 44px 0 28px; border-bottom: 1px solid var(--border); }
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #93bcff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+h1 { font-size: 2.05rem; line-height: 1.22; margin: 0 0 14px; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+h3 { font-size: 1.06rem; margin: 20px 0 8px; color: #cfe0ff; }
+p.lead { font-size: 1.06rem; color: var(--muted); max-width: 880px; margin: 0 0 20px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin: 18px 0; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+.card code.code-pill {
+  background: var(--code-bg);
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: var(--green);
+  font-size: 0.82rem;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #dbeafe;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 22px;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--panel); color: #cfe0ff; }
+.search-box {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.98rem;
+  margin: 10px 0 18px;
+}
+footer {
+  margin-top: 52px;
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.calc-panel {
+  background: linear-gradient(180deg, #131b33 0%, #0e1529 100%);
+  border: 1px solid #35508c;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 26px 0 30px;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.calc-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #bcd0f7;
+  margin-bottom: 4px;
+}
+.calc-input {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.92rem;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 14px 0;
+}
+.kpi-box {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 13px;
+}
+.kpi-box .k-lbl { font-size: 0.77rem; color: var(--muted); margin-bottom: 4px; }
+.kpi-box .k-val { font-size: 1.08rem; font-weight: 700; color: var(--green); word-break: break-word; }
+.xlsx-box {
+  background: rgba(52, 211, 153, 0.07);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-top: 16px;
+}
+.btn.green { background: #10b981; border-color: #10b981; color: #04130d; font-weight: 700; cursor: pointer; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Federal Contracting, DCAA Wrap-Rate & FAR/CAS Pricing Suite", "url": "https://quantledgerapi.github.io/suites/suite-02/"}</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="https://quantledgerapi.github.io/">QuantLedger API &amp; MCP Docs <span style="color:#9fb0d9;font-weight:400;font-size:0.84rem;">v3.2.2</span></a>
+      <nav class="nav-links">
+        <a href="https://quantledgerapi.github.io/#engines">All Engines</a>
+        <a href="https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/">QuickBooks &amp; Xero</a>
+        <a href="https://quantledgerapi.github.io/us-kyb-ofac-sanctions-screener/">US KYB &amp; OFAC</a>
+        <a href="https://quantledgerapi.github.io/sec-form-d-private-fundraising-leads/">SEC Form D Leads</a>
+        <a href="https://quantledgerapi.github.io/dol-form-5500-erisa-401k-audit-screener/">DOL Form 5500 Audit</a>
+        <a href="https://quantledgerapi.github.io/google-sheets-excel-formulas-and-n8n/">Sheets/Excel &amp; n8n</a>
+        <a href="https://quantledgerapi.github.io/sec-edgar-10k-xbrl-covenants/">SEC 10-K API</a>
+        <a href="https://github.com/QuantLedgerAPI/quantledger-mcp">GitHub MCP</a>
+        <a href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Apify Store</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Get Free API Key</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+        <section class="hero">
+          <span class="badge">SUITE-02</span>
+          <h1>Federal Contracting, DCAA Wrap-Rate &amp; FAR/CAS Pricing Suite — API &amp; MCP Calculators</h1>
+          <p class="lead">Deterministic pure-Python &amp; NumPy statutory and financial calculation engines calibrated across all 57 US jurisdictions.</p>
+        </section>
+        <table>
+          <thead><tr><th>Code</th><th>Engine Reference</th><th>Governing Authorities</th><th>Calculation Scope</th></tr></thead>
+          <tbody><tr><td><code>BI-06</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-06-federal-contracting-proposal-cost-realism-section-b-clin/"><strong>Federal Contracting Proposal Cost Realism, Section B CLIN Wrap Build &amp; Wage-Floor Schedule</strong></a><br/><small style="color:#9fb0d9;">FAR 52.222-46 Professional Compensation Realism, FAR 15.404-1(d) Probable Cost &amp; CLIN Pricing Exhibit</small></td><td>FAR 15.404-1(b)–(d) (Proposal Analysis Techniques &amp; Cost Realism); FAR 52.222-46 (Professional Employee Compensation)<br/><small style="color:#9fb0d9;">FAR 52.222-46 / FAR 15.404-1(d) Cost Volume Pricing Schedule</small></td><td>Evaluates FAR 52.222-46 Direct Labor Rate vs. BLS OEWS &amp; GSA CALC+ Locality Wage Floor Test; Fringe-Benefits-to-Base-Wage Adequacy Ratio &amp; Incumbent Retention Realism Check; FAR 15.404-1(d) Government Most Probable Cost (MPC) Upward Cost-Realism Adjustment; Section B CLIN Wrap-Rate Build-Up &amp; FAR 15.404-4(c)(4) Statutory CPFF Fee Ceiling Check. Submit: Productive Hours Per Fte, Compensated Hours Per Fte, Total Ftes, Statutory Payroll Tax Rate. Excel Tabs: PTW Exec Summary, Section B CLIN Summary, Labor Rate Wrap Build, FAR 52 222 46 Realism.</td></tr><tr><td><code>BI-07</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-07-dcaa-incurred-cost-submission-ice-model-fprp-indirect/"><strong>DCAA Incurred Cost Submission (ICE Model) &amp; FPRP Indirect Wrap-Rate Schedule</strong></a><br/><small style="color:#9fb0d9;">DCAA Forward Pricing Rate Proposal (FPRP), ICE Schedules A-H, CAS 405/410/414/418 &amp; DD Form 1861 Filing</small></td><td>FAR Subpart 31.2 (Cost Principles for Commercial Organizations); 48 CFR Part 9904 (CAS 403, 410, 418); DCAA CAM Chapter 9 (ICE Model / FPRP)<br/><small style="color:#9fb0d9;">DCAA ICE Model v2026 (Schedules A-H) / DD Form 1861 / CASB DS-1</small></td><td>Evaluates CAS 405 / FAR 31.205 Expressly Unallowable GL Scrub &amp; FAR 31.205-6(p) Executive Cap; CAS 418-50(e) Intermediate Service-Center Clearance (Facilities SqFt &amp; IT Headcount); CAS 418 Homogeneous On-Site SCIF vs. Client-Site Overhead &amp; Subcontract Handling Rates; CAS 410-50 Total Cost Input (TCI) vs. Value-Added G&amp;A &amp; DD Form 1861 CAS 414 FCCOM. Submit: Omb Statutory Exec Cap (USD), Claimed Executive Comp Single (USD), Unallowable Oh Entertainment (USD), Unallowable Ga Other (USD). Excel Tabs: Schedule A, Schedule B, Schedule C, Schedule D.</td></tr><tr><td><code>BI-08</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-08-federal-contracting-uncompensated-overtime-dilution-50-subcontracting/"><strong>Federal Contracting Uncompensated Overtime Dilution, 50% Subcontracting Cap &amp; Pass-Through Audit</strong></a><br/><small style="color:#9fb0d9;">DCAA CAM 6-410 Total-Time Accounting, 13 CFR Sec. 125.6 Workshare &amp; FAR 52.215-23 Pass-Through Exhibit</small></td><td>FAR 52.215-22 / 52.215-23 (Limitations on Pass-Through Charges); DCAA CAM 6-410 (Uncompensated Overtime); 13 CFR § 125.6 (Limitations on Subcontracting / Ostensible Subcontractor)<br/><small style="color:#9fb0d9;">DCAA CAM 6-410 / 13 CFR Sec. 125.6 / FAR 52.215-23 Compliance Schedule</small></td><td>Evaluates DCAA CAM 6-410 Total-Time Accounting Effective Hourly Rate Dilution &amp; Proration; 13 CFR Sec. 125.6 Limitations on Subcontracting (50% Services Cap &amp; SSE Exclusion); FAR 52.215-23 Excessive Pass-Through Charge Audit (&gt;70% Subcontract Threshold); Direct Labor Utilization, Funded Backlog Burn Coverage &amp; Schedule I Billing Reconciliation. Submit: Exempt Ftes, Standard Weekly Hours, Actual Weekly Hours Worked, Avg Annual Salary (USD). Excel Tabs: Exec Labor Workshare, DCAA CAM 6 410 UCOT, FAR 52 215 23 Pass Thru, Cleared Bench Burn Model.</td></tr><tr><td><code>BI-09</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-09-buy-american-act-baa-domestic-content-taa-origin/"><strong>Buy American Act (BAA) Domestic Content, TAA Origin &amp; Berry Specialty-Metals Schedule</strong></a><br/><small style="color:#9fb0d9;">FAR Part 25 Buy American Domestic Component Test, TAA 19 U.S.C. 2518 &amp; DFARS 252.225-7009 Filing</small></td><td>FAR Part 25 (Buy American Act — 65% scaling to 75% in 2029 domestic content rule); DFARS 252.225-7001 / 7012 (Berry Amendment &amp; Specialty Metals); 19 U.S.C. § 2411 (Section 301 Tariffs)<br/><small style="color:#9fb0d9;">FAR 52.225-1 / DFARS 252.225-7001 &amp; 7009 Bill-of-Materials Origin Schedule</small></td><td>Evaluates FAR 25.101 / 52.225-1 Buy American Act Domestic Component Cost Test (65% -&gt; 75% Floor); FAR 25.504 Evaluation Price-Preference Penalty Addition (20% Large / 30% Small / 50% DoD); DFARS 252.225-7009 Specialty Metals 2% CDMA De Minimis &amp; Berry 100% Domestic Rule; 19 U.S.C. Sec. 2518 TAA Country-of-Origin &amp; Sec. 301/232 Tariff Cost-Absorption Impact. Submit: Total Component BOM Cost (USD), US Domestic Component Cost (USD), Dfars Qualifying Country Component (USD), Agency Is Dod. Excel Tabs: Exec Origin Dashboard, BOM Component Origin, DFARS Berry Specialty, Sec301 Tariff Pass Thru.</td></tr><tr><td><code>BI-10</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-10-dod-sprs-score-calculator-203-to-110-nist/"><strong>DoD SPRS Score Calculator (-203 to +110), NIST 800-171 &amp; CMMC 2.0 POA&amp;M Matrix</strong></a><br/><small style="color:#9fb0d9;">DFARS 252.204-7019/7020 DoD SPRS 110-Control Weighted Assessment &amp; 32 CFR Part 170 CMMC Level 2 Filing</small></td><td>32 CFR Part 170 (CMMC Program Final Rule); 48 CFR / DFARS 252.204-7012, -7019, -7020, -7021; NIST SP 800-171 Rev. 2 / Rev. 3 (110 Security Requirements)<br/><small style="color:#9fb0d9;">DoD SPRS NIST SP 800-171A Assessment / 32 CFR Sec. 170.21 POA&amp;M Schedule</small></td><td>Evaluates DoD SPRS Weighted 110-Control Scoring Methodology (+110 Max Down to -203 Min); 32 CFR Sec. 170.21 CMMC Level 2 Conditional Certification &amp; Critical-Control Gate; 180-Day Statutory POA&amp;M Closeout Schedule &amp; Enclave Remediation Cost Budget; DFARS 252.204-7019 / 7020 SPRS Attestation Variance &amp; False Claims Act Exposure Check. Submit: Open 5pt Controls, Open 3pt Controls, Open 1pt Controls, Legacy Sprs Score. Excel Tabs: SPRS Score Summary, NIST 110 Control Matrix, POAM 180Day Remediation, CUI Boundary Asset Inventory.</td></tr></tbody>
+        </table>
+        <p><a href="https://quantledgerapi.github.io/">&larr; Back to All 26 Institutional Suites</a></p>
+        
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Stateless Privacy &amp; Computational Utility Notice:</strong> All QuantLedger API and Model Context Protocol (MCP) endpoints evaluate numeric and textual inputs strictly in volatile RAM with zero caller data retention. Outputs provide deterministic accounting, financial, and statutory regulatory calculations for technical and analytical workflows and do not constitute CPA attest/assurance opinions, formal tax opinions, legal advice, or registered investment advice.</p>
+      <p>Public U.S. federal datasets (SEC EDGAR XBRL/10-K, Federal Reserve Bank of New York SOFR/EFFR, U.S. Treasury yields, Census NAICS, and SIC crosswalks) are sourced from official public-domain `.gov` feeds under 17 U.S.C. &sect; 105. &middot; <a href="https://quantledgerapi.github.io/sitemap.xml">XML Sitemap</a> &middot; <a href="https://quantledgerapi.github.io/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

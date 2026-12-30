@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="uDp-PFb8ts_xRyg3IFgnxOR0HU7_TojYzWGkc4dgoQ0" />
+  <title>Extractive Oil &amp; Gas (S-K 1200), Mining (S-K 1300), Royalties &amp; Timb</title>
+  <meta name="description" content="Reference documentation for Extractive Oil &amp; Gas (S-K 1200), Mining (S-K 1300), Royalties &amp; Timber Suite (5 deterministic accounting, tax, and financial API/MCP" />
+  <link rel="canonical" href="https://quantledgerapi.github.io/suites/suite-16/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Extractive Oil &amp; Gas (S-K 1200), Mining (S-K 1300), Royalties &amp; Timb" />
+  <meta property="og:description" content="Reference documentation for Extractive Oil &amp; Gas (S-K 1200), Mining (S-K 1300), Royalties &amp; Timber Suite (5 deterministic accounting, tax, and financial API/MCP" />
+  <meta property="og:url" content="https://quantledgerapi.github.io/suites/suite-16/" />
+  <style>
+:root {
+  --bg: #0b1020;
+  --panel: #131b33;
+  --border: #253259;
+  --text: #eef2ff;
+  --muted: #9fb0d9;
+  --accent: #4f8cff;
+  --accent-soft: rgba(79, 140, 255, 0.14);
+  --green: #34d399;
+  --code-bg: #080c18;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.62;
+}
+a { color: #7cb0ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+header.top {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 16, 32, 0.94);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand { font-weight: 700; font-size: 1.08rem; color: #fff; letter-spacing: -0.01em; }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: #fff;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.hero { padding: 44px 0 28px; border-bottom: 1px solid var(--border); }
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #93bcff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+h1 { font-size: 2.05rem; line-height: 1.22; margin: 0 0 14px; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+h3 { font-size: 1.06rem; margin: 20px 0 8px; color: #cfe0ff; }
+p.lead { font-size: 1.06rem; color: var(--muted); max-width: 880px; margin: 0 0 20px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin: 18px 0; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+.card code.code-pill {
+  background: var(--code-bg);
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: var(--green);
+  font-size: 0.82rem;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #dbeafe;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 22px;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--panel); color: #cfe0ff; }
+.search-box {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.98rem;
+  margin: 10px 0 18px;
+}
+footer {
+  margin-top: 52px;
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.calc-panel {
+  background: linear-gradient(180deg, #131b33 0%, #0e1529 100%);
+  border: 1px solid #35508c;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 26px 0 30px;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.calc-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #bcd0f7;
+  margin-bottom: 4px;
+}
+.calc-input {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.92rem;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 14px 0;
+}
+.kpi-box {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 13px;
+}
+.kpi-box .k-lbl { font-size: 0.77rem; color: var(--muted); margin-bottom: 4px; }
+.kpi-box .k-val { font-size: 1.08rem; font-weight: 700; color: var(--green); word-break: break-word; }
+.xlsx-box {
+  background: rgba(52, 211, 153, 0.07);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-top: 16px;
+}
+.btn.green { background: #10b981; border-color: #10b981; color: #04130d; font-weight: 700; cursor: pointer; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Extractive Oil & Gas (S-K 1200), Mining (S-K 1300), Royalties & Timber Suite", "url": "https://quantledgerapi.github.io/suites/suite-16/"}</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="https://quantledgerapi.github.io/">QuantLedger API &amp; MCP Docs <span style="color:#9fb0d9;font-weight:400;font-size:0.84rem;">v3.2.2</span></a>
+      <nav class="nav-links">
+        <a href="https://quantledgerapi.github.io/#engines">All Engines</a>
+        <a href="https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/">QuickBooks &amp; Xero</a>
+        <a href="https://quantledgerapi.github.io/us-kyb-ofac-sanctions-screener/">US KYB &amp; OFAC</a>
+        <a href="https://quantledgerapi.github.io/sec-form-d-private-fundraising-leads/">SEC Form D Leads</a>
+        <a href="https://quantledgerapi.github.io/dol-form-5500-erisa-401k-audit-screener/">DOL Form 5500 Audit</a>
+        <a href="https://quantledgerapi.github.io/google-sheets-excel-formulas-and-n8n/">Sheets/Excel &amp; n8n</a>
+        <a href="https://quantledgerapi.github.io/sec-edgar-10k-xbrl-covenants/">SEC 10-K API</a>
+        <a href="https://github.com/QuantLedgerAPI/quantledger-mcp">GitHub MCP</a>
+        <a href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Apify Store</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Get Free API Key</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+        <section class="hero">
+          <span class="badge">SUITE-16</span>
+          <h1>Extractive Oil &amp; Gas (S-K 1200), Mining (S-K 1300), Royalties &amp; Timber Suite — API &amp; MCP Calculators</h1>
+          <p class="lead">Deterministic pure-Python &amp; NumPy statutory and financial calculation engines calibrated across all 57 US jurisdictions.</p>
+        </section>
+        <table>
+          <thead><tr><th>Code</th><th>Engine Reference</th><th>Governing Authorities</th><th>Calculation Scope</th></tr></thead>
+          <tbody><tr><td><code>BI-104</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-104-sec-form-10-k-asc-932-standardized-measure/"><strong>SEC Form 10-K ASC 932 Standardized Measure &amp; RBL Bank Price-Deck Redetermination</strong></a><br/><small style="color:#9fb0d9;">SEC Reg S-K 1200 — SEC Form 10-K ASC 932 Standardized Measure &amp; RBL Bank Price-Deck Redetermination</small></td><td>SEC Reg S-K 1200 / FASB ASC 932 / SPE-PRMS / OCC Oil &amp; Gas Lending Handbook<br/><small style="color:#9fb0d9;">SEC Reg S-K 1200 / FASB ASC 932 / SPE-PRMS / OCC Oil &amp; Gas Lending Handbook</small></td><td>Evaluates SEC Regulation S-K Subpart 1200 &amp; FASB ASC 932 Standardized Measure / PV-10 First-Day-of-Month 12-Month Unweighted Price Rule; OCC Comptroller&#x27;s Handbook Oil-and-Gas Reserve-Based Lending (RBL) Borrowing-Base Risk-Weight &amp; PDP Concentration Rule; FASB ASC 410-20 Asset Retirement Obligation (ARO) Credit-Adjusted Risk-Free Accretion &amp; Upward/Downward Layer Revision Rule; BOEM / BLM / State SMCRA Decommissioning &amp; Reclamation Financial-Assurance Collateral Sufficiency Rule. Submit: Pdp Proved Oil Mbbl, Pdnp Proved Oil Mbbl, Pud 5yr Scheduled Mbbl, Pud Scheduled Drill Years. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, SK1200 PV10 &amp; RBL Base, Statutory Derivations.</td></tr><tr><td><code>BI-105</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-105-onrr-30-cfr-1206-royalty-compliance-working-interest/"><strong>ONRR 30 CFR 1206 Royalty Compliance &amp; Working-Interest Tax K-1 (IDC / Sec. 613A)</strong></a><br/><small style="color:#9fb0d9;">30 CFR Part 1206 (ONRR) — ONRR 30 CFR 1206 Royalty Compliance &amp; Working-Interest Tax K-1 (IDC / Sec. 613A)</small></td><td>30 CFR Part 1206 (ONRR) / IRC Secs. 263(c), 611-613A &amp; 1254<br/><small style="color:#9fb0d9;">30 CFR Part 1206 (ONRR) / IRC Secs. 263(c), 611-613A &amp; 1254</small></td><td>Evaluates ONRR 30 CFR Part 1206 Federal/Indian Oil &amp; Gas Royalty Marketable-Condition &amp; Unbundling Rule; IRC Secs. 611-613A Independent-Producer Percentage Depletion (15% Rate, 1,000 BOE/Day, 100% Property Net-Income &amp; 65% Taxable-Income Caps) Rule; IRC Sec. 263(c) Intangible Drilling Costs (IDC) Election (100% Independent vs. 70%/30% Integrated 60-Month Amortization) &amp; Sec. 1254 Recapture Rule; IRC Sec. 55 / Sec. 56A Corporate Alternative Minimum Tax (CAMT — 15% of Adjusted Financial Statement Income Above $1B 3-Yr Average) Rule. Submit: Gross Federal Lease Sales (USD), Gathering Dehydration Compression (USD), Mainline Transportation Claimed (USD), Average Daily Production Boed. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, ONRR Royalty &amp; 613A Tax, Statutory Derivations.</td></tr><tr><td><code>BI-106</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-106-sec-exhibit-96-1-s-k-1300-mineral/"><strong>SEC Exhibit 96.1 S-K 1300 Mineral Reserve Economic Model &amp; NSR Streaming Audit</strong></a><br/><small style="color:#9fb0d9;">SEC Reg S-K Subpart 1300 — SEC Exhibit 96.1 S-K 1300 Mineral Reserve Economic Model &amp; NSR Streaming Audit</small></td><td>SEC Reg S-K Subpart 1300 / NI 43-101 / World Gold Council AISC / SMCRA Bonding<br/><small style="color:#9fb0d9;">SEC Reg S-K Subpart 1300 / NI 43-101 / World Gold Council AISC / SMCRA Bonding</small></td><td>Evaluates SEC Regulation S-K Subpart 1300 Qualified-Person Mineral Reserve Marginal Cutoff-Grade (Lane&#x27;s Law) &amp; Pit-Shell NSR Rule; World Gold Council All-In Sustaining Cost (AISC) &amp; Net-Smelter-Return (NSR) Royalty Deduction Audit Rule; FASB ASC 410-20 Asset Retirement Obligation (ARO) Credit-Adjusted Risk-Free Accretion &amp; Upward/Downward Layer Revision Rule; BOEM / BLM / State SMCRA Decommissioning &amp; Reclamation Financial-Assurance Collateral Sufficiency Rule. Submit: Annual Mill Tonnes, Reserve Head Grade G T, Metallurgical Recovery (%), Sk1300 Reserve Gold Price Oz. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, SK1300 Cutoff &amp; AISC, Statutory Derivations.</td></tr><tr><td><code>BI-107</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-107-crushed-stone-sand-gravel-reserve-valuation-haul-shed/"><strong>Crushed-Stone &amp; Sand/Gravel Reserve Valuation, Haul Shed &amp; Percentage Depletion</strong></a><br/><small style="color:#9fb0d9;">SEC Reg S-K 1300 — Crushed-Stone &amp; Sand/Gravel Reserve Valuation, Haul Shed &amp; Percentage Depletion</small></td><td>SEC Reg S-K 1300 / IRC Sec. 613(b) (5% Stone/Sand Depletion) / USPAP Mineral Appraisal<br/><small style="color:#9fb0d9;">SEC Reg S-K 1300 / IRC Sec. 613(b) (5% Stone/Sand Depletion) / USPAP Mineral Appraisal</small></td><td>Evaluates SEC Regulation S-K Subpart 1300 Qualified-Person Mineral Reserve Marginal Cutoff-Grade (Lane&#x27;s Law) &amp; Pit-Shell NSR Rule; IRC Secs. 611-613A Independent-Producer Percentage Depletion (15% Rate, 1,000 BOE/Day, 100% Property Net-Income &amp; 65% Taxable-Income Caps) Rule; BOEM / BLM / State SMCRA Decommissioning &amp; Reclamation Financial-Assurance Collateral Sufficiency Rule; Surface Transportation Board (STB) 49 U.S.C. Sec. 10707 Rail Market-Dominance (180% R/VC Statutory Threshold) &amp; URCS Variable-Cost Rule. Submit: Annual Aggregate Tons, Fob Crusher Gate Price Ton, Chemical Limestone Share, Observed Overburden Strip Ratio. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, Quarry Shed &amp; Depletion, Statutory Derivations.</td></tr><tr><td><code>BI-108</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-108-timo-timber-reit-appraisal-form-t-depletion-carb/"><strong>TIMO / Timber REIT Appraisal, Form T Depletion &amp; CARB/ACR IFM Carbon Package</strong></a><br/><small style="color:#9fb0d9;">IRC Sec. 631(a) — TIMO / Timber REIT Appraisal, Form T Depletion &amp; CARB/ACR IFM Carbon Package</small></td><td>IRC Sec. 631(a)/(b) &amp; IRS Form T / USPAP Timberland / CARB &amp; ACR IFM Protocol<br/><small style="color:#9fb0d9;">IRC Sec. 631(a)/(b) &amp; IRS Form T / USPAP Timberland / CARB &amp; ACR IFM Protocol</small></td><td>Evaluates IRC Sec. 631(a)/(b) Timber Cutting Capital-Gain Election, Timber Depletion Block Adjustment &amp; Timber REIT Qualification Rule; CARB Compliance Forestry / ACR / Verra Improved-Forest-Management (IFM) Additionality, Leakage &amp; Reversal Buffer-Pool Rule; IRC Sec. 856(c)(4) Quarterly REIT 75% Real-Estate Asset Test &amp; Post-OBBBA 2026 25% Taxable-REIT-Subsidiary (TRS) Cap Rule; NAREIT White-Paper Funds From Operations (FFO) &amp; Adjusted FFO (AFFO) Lease Straight-Line Bridge Rule. Submit: Annual Timber Harvest Tons, Jan1 Stumpage FMV Per Ton (USD), Form T Adjusted Timber Basis (USD), Form T Standing Merchantable Tons. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, Faustmann Form T &amp; Carbon, Statutory Derivations.</td></tr></tbody>
+        </table>
+        <p><a href="https://quantledgerapi.github.io/">&larr; Back to All 26 Institutional Suites</a></p>
+        
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Stateless Privacy &amp; Computational Utility Notice:</strong> All QuantLedger API and Model Context Protocol (MCP) endpoints evaluate numeric and textual inputs strictly in volatile RAM with zero caller data retention. Outputs provide deterministic accounting, financial, and statutory regulatory calculations for technical and analytical workflows and do not constitute CPA attest/assurance opinions, formal tax opinions, legal advice, or registered investment advice.</p>
+      <p>Public U.S. federal datasets (SEC EDGAR XBRL/10-K, Federal Reserve Bank of New York SOFR/EFFR, U.S. Treasury yields, Census NAICS, and SIC crosswalks) are sourced from official public-domain `.gov` feeds under 17 U.S.C. &sect; 105. &middot; <a href="https://quantledgerapi.github.io/sitemap.xml">XML Sitemap</a> &middot; <a href="https://quantledgerapi.github.io/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

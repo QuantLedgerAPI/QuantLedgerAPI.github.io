@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="uDp-PFb8ts_xRyg3IFgnxOR0HU7_TojYzWGkc4dgoQ0" />
+  <title>FERC Regulated Utilities, Grid BESS Storage, Post-OBBBA Clean Energy</title>
+  <meta name="description" content="Reference documentation for FERC Regulated Utilities, Grid BESS Storage, Post-OBBBA Clean Energy &amp; Carbon Suite (6 deterministic accounting, tax, and financial " />
+  <link rel="canonical" href="https://quantledgerapi.github.io/suites/suite-15/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="FERC Regulated Utilities, Grid BESS Storage, Post-OBBBA Clean Energy" />
+  <meta property="og:description" content="Reference documentation for FERC Regulated Utilities, Grid BESS Storage, Post-OBBBA Clean Energy &amp; Carbon Suite (6 deterministic accounting, tax, and financial " />
+  <meta property="og:url" content="https://quantledgerapi.github.io/suites/suite-15/" />
+  <style>
+:root {
+  --bg: #0b1020;
+  --panel: #131b33;
+  --border: #253259;
+  --text: #eef2ff;
+  --muted: #9fb0d9;
+  --accent: #4f8cff;
+  --accent-soft: rgba(79, 140, 255, 0.14);
+  --green: #34d399;
+  --code-bg: #080c18;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.62;
+}
+a { color: #7cb0ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+header.top {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 16, 32, 0.94);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand { font-weight: 700; font-size: 1.08rem; color: #fff; letter-spacing: -0.01em; }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: #fff;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.hero { padding: 44px 0 28px; border-bottom: 1px solid var(--border); }
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #93bcff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+h1 { font-size: 2.05rem; line-height: 1.22; margin: 0 0 14px; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+h3 { font-size: 1.06rem; margin: 20px 0 8px; color: #cfe0ff; }
+p.lead { font-size: 1.06rem; color: var(--muted); max-width: 880px; margin: 0 0 20px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin: 18px 0; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+.card code.code-pill {
+  background: var(--code-bg);
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: var(--green);
+  font-size: 0.82rem;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #dbeafe;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 22px;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--panel); color: #cfe0ff; }
+.search-box {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.98rem;
+  margin: 10px 0 18px;
+}
+footer {
+  margin-top: 52px;
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.calc-panel {
+  background: linear-gradient(180deg, #131b33 0%, #0e1529 100%);
+  border: 1px solid #35508c;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 26px 0 30px;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.calc-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #bcd0f7;
+  margin-bottom: 4px;
+}
+.calc-input {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.92rem;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 14px 0;
+}
+.kpi-box {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 13px;
+}
+.kpi-box .k-lbl { font-size: 0.77rem; color: var(--muted); margin-bottom: 4px; }
+.kpi-box .k-val { font-size: 1.08rem; font-weight: 700; color: var(--green); word-break: break-word; }
+.xlsx-box {
+  background: rgba(52, 211, 153, 0.07);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-top: 16px;
+}
+.btn.green { background: #10b981; border-color: #10b981; color: #04130d; font-weight: 700; cursor: pointer; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "FERC Regulated Utilities, Grid BESS Storage, Post-OBBBA Clean Energy & Carbon Suite", "url": "https://quantledgerapi.github.io/suites/suite-15/"}</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="https://quantledgerapi.github.io/">QuantLedger API &amp; MCP Docs <span style="color:#9fb0d9;font-weight:400;font-size:0.84rem;">v3.2.2</span></a>
+      <nav class="nav-links">
+        <a href="https://quantledgerapi.github.io/#engines">All Engines</a>
+        <a href="https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/">QuickBooks &amp; Xero</a>
+        <a href="https://quantledgerapi.github.io/us-kyb-ofac-sanctions-screener/">US KYB &amp; OFAC</a>
+        <a href="https://quantledgerapi.github.io/sec-form-d-private-fundraising-leads/">SEC Form D Leads</a>
+        <a href="https://quantledgerapi.github.io/dol-form-5500-erisa-401k-audit-screener/">DOL Form 5500 Audit</a>
+        <a href="https://quantledgerapi.github.io/google-sheets-excel-formulas-and-n8n/">Sheets/Excel &amp; n8n</a>
+        <a href="https://quantledgerapi.github.io/sec-edgar-10k-xbrl-covenants/">SEC 10-K API</a>
+        <a href="https://github.com/QuantLedgerAPI/quantledger-mcp">GitHub MCP</a>
+        <a href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Apify Store</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Get Free API Key</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+        <section class="hero">
+          <span class="badge">SUITE-15</span>
+          <h1>FERC Regulated Utilities, Grid BESS Storage, Post-OBBBA Clean Energy &amp; Carbon Suite — API &amp; MCP Calculators</h1>
+          <p class="lead">Deterministic pure-Python &amp; NumPy statutory and financial calculation engines calibrated across all 57 US jurisdictions.</p>
+        </section>
+        <table>
+          <thead><tr><th>Code</th><th>Engine Reference</th><th>Governing Authorities</th><th>Calculation Scope</th></tr></thead>
+          <tbody><tr><td><code>BI-98</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-98-utility-general-rate-case-revenue-requirement-ferc-formula/"><strong>Utility General Rate-Case Revenue-Requirement &amp; FERC Formula-Rate True-Up</strong></a><br/><small style="color:#9fb0d9;">18 CFR Part 101 &amp; Part 35 (FERC Form 1 — Utility General Rate-Case Revenue-Requirement &amp; FERC Formula-Rate True-Up</small></td><td>18 CFR Part 101 &amp; Part 35 (FERC Form 1 / Form 2) / NARUC Rate-Case Standard<br/><small style="color:#9fb0d9;">18 CFR Part 101 &amp; Part 35 (FERC Form 1 / Form 2) / NARUC Rate-Case Standard</small></td><td>Evaluates FERC Form 1 / State PUC Cost-of-Service Rate-Base &amp; Revenue-Requirement Formula (Bluefield / Hope Standard); FERC 18 CFR Part 101 Electric Plant Instruction 3(17) Allowance for Funds Used During Construction (AFUDC) Debt/Equity Split Rule; FASB ASC 410-20 Asset Retirement Obligation (ARO) Credit-Adjusted Risk-Free Accretion &amp; Upward/Downward Layer Revision Rule; IRC Sec. 55 / Sec. 56A Corporate Alternative Minimum Tax (CAMT — 15% of Adjusted Financial Statement Income Above $1B 3-Yr Average) Rule. Submit: Electric Plant In Service (USD), Accumulated Depreciation (USD), Accumulated Deferred Income Tax (USD), Average Cwip Balance (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, FERC Rate Base &amp; AFUDC, Statutory Derivations.</td></tr><tr><td><code>BI-99</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-99-standalone-bess-project-finance-independent-engineer-tax-equity/"><strong>Standalone BESS Project-Finance Independent Engineer &amp; Tax-Equity Model</strong></a><br/><small style="color:#9fb0d9;">FERC Order 841 — Standalone BESS Project-Finance Independent Engineer &amp; Tax-Equity Model</small></td><td>FERC Order 841 / ERCOT-CAISO-PJM Tariffs / Post-OBBBA IRC Sec. 48E &amp; FEOC Rules<br/><small style="color:#9fb0d9;">FERC Order 841 / ERCOT-CAISO-PJM Tariffs / Post-OBBBA IRC Sec. 48E &amp; FEOC Rules</small></td><td>Evaluates ISO/RTO Nodal LMP Battery Energy Storage System (BESS) Arbitrage, Ancillary-Stack, RTE Loss &amp; Capacity-Augmentation Escrow Rule; Post-OBBBA IRC Secs. 45Y / 48E Clean Electricity PTC/ITC Eligibility, July 4, 2026 Wind/Solar Cutoff &amp; Prohibited Foreign Entity (FEOC) Material-Assistance Rule; IRC Sec. 6418 Transferable Tax-Credit Cash Sale Discount, Tax-Insurance Indemnity &amp; Tax-Exempt Income Treatment Rule; Davis-Bacon Act (40 U.S.C. Sec. 3142 &amp; 29 CFR Part 5) Certified Payroll &amp; Bona-Fide Fringe Annualization Rule. Submit: Bess Power Mw, Storage Duration Hours, Qualified 48e Storage Basis (USD), Non Pfe Material Assistance Ratio. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, BESS Dispatch &amp; 48E FEOC, Statutory Derivations.</td></tr><tr><td><code>BI-100</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-100-irc-sec-45q-form-8933-credit-verification-class/"><strong>IRC Sec. 45Q Form 8933 Credit Verification &amp; Class VI / EOR MRV Package</strong></a><br/><small style="color:#9fb0d9;">Post-OBBBA IRC Sec. 45Q ($85 — IRC Sec. 45Q Form 8933 Credit Verification &amp; Class VI / EOR MRV Package</small></td><td>Post-OBBBA IRC Sec. 45Q ($85/MT Parity &amp; $180 DAC) / 40 CFR Part 98 Subpart RR / ISO 27916<br/><small style="color:#9fb0d9;">Post-OBBBA IRC Sec. 45Q ($85/MT Parity &amp; $180 DAC) / 40 CFR Part 98 Subpart RR / ISO 27916</small></td><td>Evaluates Post-OBBBA IRC Sec. 45Q Carbon Oxide Sequestration Credit ($85/MT Parity Across Geologic, Utilization &amp; EOR; $180/MT DAC) &amp; EPA Subpart RR Mass-Balance Rule; IRC Sec. 6418 Transferable Tax-Credit Cash Sale Discount, Tax-Insurance Indemnity &amp; Tax-Exempt Income Treatment Rule; EPA 40 CFR Part 98 required Greenhouse Gas Reporting (25,000 MT CO2e Facility Threshold &amp; Subpart W Methane Inventory) Rule; Davis-Bacon Act (40 U.S.C. Sec. 3142 &amp; 29 CFR Part 5) Certified Payroll &amp; Bona-Fide Fringe Annualization Rule. Submit: Class Vi Saline Sequestered Mt, Eor And Utilization Sequestered Mt, Direct Air Capture Sequestered Mt, Subpart Rr Verified Leakage Mt. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, 45Q Mass Balance &amp; Credit, Statutory Derivations.</td></tr><tr><td><code>BI-101</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-101-renewable-diesel-saf-rng-45zcf-greet-rin-lcfs/"><strong>Renewable Diesel, SAF &amp; RNG 45ZCF-GREET / RIN / LCFS Revenue Verification</strong></a><br/><small style="color:#9fb0d9;">IRC Sec. 45Z (Extended Through 2029) — Renewable Diesel, SAF &amp; RNG 45ZCF-GREET / RIN / LCFS Revenue Verification</small></td><td>IRC Sec. 45Z (Extended Through 2029) / 40 CFR Part 80 RFS2 / 17 CCR Sec. 95486 LCFS<br/><small style="color:#9fb0d9;">IRC Sec. 45Z (Extended Through 2029) / 40 CFR Part 80 RFS2 / 17 CCR Sec. 95486 LCFS</small></td><td>Evaluates Post-OBBBA IRC Sec. 45Z Clean Fuel Production Credit (Extended Through 2029; $1.00/Gal Unified Cap &amp; 45ZCF-GREET CI Factor) Rule; EPA Renewable Fuel Standard (40 CFR Part 80 Subpart M) RIN Equivalence-Value Generation &amp; Obligated-Party RVO Liability Rule; CARB Low Carbon Fuel Standard (17 CCR Sec. 95486) CI-Benchmark Credit Generation &amp; Energy-Economy-Ratio (EER) EV/RNG Formula; IRC Sec. 6418 Transferable Tax-Credit Cash Sale Discount, Tax-Insurance Indemnity &amp; Tax-Exempt Income Treatment Rule. Submit: Renewable Diesel Gallons, Sustainable Aviation Fuel Gallons, North American Feedstock Share, Greet 45zcf Ci Kg Mmbtu. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, 45Z RIN &amp; LCFS Stack, Statutory Derivations.</td></tr><tr><td><code>BI-102</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-102-epa-e-ggrt-carb-sb-253-scope-1/"><strong>EPA e-GGRT, CARB SB 253 Scope 1/2 Limited Assurance &amp; EU CBAM Certificate Filing</strong></a><br/><small style="color:#9fb0d9;">40 CFR Part 98 — EPA e-GGRT, CARB SB 253 Scope 1/2 Limited Assurance &amp; EU CBAM Certificate Filing</small></td><td>40 CFR Part 98 / Cal. SB 253 (Active 2026) / Reg. (EU) 2023/956 CBAM (&gt;50t Definitive)<br/><small style="color:#9fb0d9;">40 CFR Part 98 / Cal. SB 253 (Active 2026) / Reg. (EU) 2023/956 CBAM (&gt;50t Definitive)</small></td><td>Evaluates EPA 40 CFR Part 98 required Greenhouse Gas Reporting (25,000 MT CO2e Facility Threshold &amp; Subpart W Methane Inventory) Rule; California Climate Corporate Data Accountability Act (CARB SB 253 / SB 219 — Health &amp; Safety Code Sec. 38532) Scope 1 &amp; 2 Assurance Rule; EU Carbon Border Adjustment Mechanism (Reg. (EU) 2023/956 — 2026 Definitive Period &amp; Omnibus &gt;50-Tonne Mass Threshold) Certificate Liability Rule; 19 U.S.C. Sec. 1673 / Sec. 2411 Customs Stacked Duty (HTS + Sec. 301/232/IEEPA + Antidumping/Countervailing AD/CVD Retrospective Margin) &amp; First-Sale Valuation Rule. Submit: Facility Scope1 Co2e Mt, Peak Methane Release Kg Hr, Consolidated Global Revenue (USD), Scope2 Location Based Mt. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, EPA SB253 &amp; EU CBAM, Statutory Derivations.</td></tr><tr><td><code>BI-103</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-103-irc-secs-45y-48e-safe-harbor-construction-feoc/"><strong>IRC Secs. 45Y/48E Safe-Harbor Construction, FEOC Audit &amp; ASC 410-20 Decommissioning</strong></a><br/><small style="color:#9fb0d9;">Post-OBBBA IRC Secs. 45Y — IRC Secs. 45Y/48E Safe-Harbor Construction, FEOC Audit &amp; ASC 410-20 Decommissioning</small></td><td>Post-OBBBA IRC Secs. 45Y/48E / IRS Notice Beginning-of-Construction / FASB ASC 410-20<br/><small style="color:#9fb0d9;">Post-OBBBA IRC Secs. 45Y/48E / IRS Notice Beginning-of-Construction / FASB ASC 410-20</small></td><td>Evaluates Post-OBBBA IRC Secs. 45Y / 48E Clean Electricity PTC/ITC Eligibility, July 4, 2026 Wind/Solar Cutoff &amp; Prohibited Foreign Entity (FEOC) Material-Assistance Rule; IRC Sec. 6418 Transferable Tax-Credit Cash Sale Discount, Tax-Insurance Indemnity &amp; Tax-Exempt Income Treatment Rule; FASB ASC 410-20 Asset Retirement Obligation (ARO) Credit-Adjusted Risk-Free Accretion &amp; Upward/Downward Layer Revision Rule; BOEM / BLM / State SMCRA Decommissioning &amp; Reclamation Financial-Assurance Collateral Sufficiency Rule. Submit: Qualified Facility Capex (USD), Annual Clean Generation Mwh, Wind Or Solar Facility Flag, Began Construction By 2026 07 04. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, 45Y 48E &amp; ARO Bonding, Statutory Derivations.</td></tr></tbody>
+        </table>
+        <p><a href="https://quantledgerapi.github.io/">&larr; Back to All 26 Institutional Suites</a></p>
+        
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Stateless Privacy &amp; Computational Utility Notice:</strong> All QuantLedger API and Model Context Protocol (MCP) endpoints evaluate numeric and textual inputs strictly in volatile RAM with zero caller data retention. Outputs provide deterministic accounting, financial, and statutory regulatory calculations for technical and analytical workflows and do not constitute CPA attest/assurance opinions, formal tax opinions, legal advice, or registered investment advice.</p>
+      <p>Public U.S. federal datasets (SEC EDGAR XBRL/10-K, Federal Reserve Bank of New York SOFR/EFFR, U.S. Treasury yields, Census NAICS, and SIC crosswalks) are sourced from official public-domain `.gov` feeds under 17 U.S.C. &sect; 105. &middot; <a href="https://quantledgerapi.github.io/sitemap.xml">XML Sitemap</a> &middot; <a href="https://quantledgerapi.github.io/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

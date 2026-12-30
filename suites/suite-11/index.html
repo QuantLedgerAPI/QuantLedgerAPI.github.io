@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="uDp-PFb8ts_xRyg3IFgnxOR0HU7_TojYzWGkc4dgoQ0" />
+  <title>Construction Surety, WIP &amp; Federal Progress Billing Suite API &amp; MCP </title>
+  <meta name="description" content="Reference documentation for Construction Surety, WIP &amp; Federal Progress Billing Suite (6 deterministic accounting, tax, and financial API/MCP engines)." />
+  <link rel="canonical" href="https://quantledgerapi.github.io/suites/suite-11/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Construction Surety, WIP &amp; Federal Progress Billing Suite API &amp; MCP " />
+  <meta property="og:description" content="Reference documentation for Construction Surety, WIP &amp; Federal Progress Billing Suite (6 deterministic accounting, tax, and financial API/MCP engines)." />
+  <meta property="og:url" content="https://quantledgerapi.github.io/suites/suite-11/" />
+  <style>
+:root {
+  --bg: #0b1020;
+  --panel: #131b33;
+  --border: #253259;
+  --text: #eef2ff;
+  --muted: #9fb0d9;
+  --accent: #4f8cff;
+  --accent-soft: rgba(79, 140, 255, 0.14);
+  --green: #34d399;
+  --code-bg: #080c18;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.62;
+}
+a { color: #7cb0ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+header.top {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 16, 32, 0.94);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand { font-weight: 700; font-size: 1.08rem; color: #fff; letter-spacing: -0.01em; }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: #fff;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.hero { padding: 44px 0 28px; border-bottom: 1px solid var(--border); }
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #93bcff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+h1 { font-size: 2.05rem; line-height: 1.22; margin: 0 0 14px; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+h3 { font-size: 1.06rem; margin: 20px 0 8px; color: #cfe0ff; }
+p.lead { font-size: 1.06rem; color: var(--muted); max-width: 880px; margin: 0 0 20px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin: 18px 0; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+.card code.code-pill {
+  background: var(--code-bg);
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: var(--green);
+  font-size: 0.82rem;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #dbeafe;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 22px;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--panel); color: #cfe0ff; }
+.search-box {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.98rem;
+  margin: 10px 0 18px;
+}
+footer {
+  margin-top: 52px;
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.calc-panel {
+  background: linear-gradient(180deg, #131b33 0%, #0e1529 100%);
+  border: 1px solid #35508c;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 26px 0 30px;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.calc-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #bcd0f7;
+  margin-bottom: 4px;
+}
+.calc-input {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.92rem;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 14px 0;
+}
+.kpi-box {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 13px;
+}
+.kpi-box .k-lbl { font-size: 0.77rem; color: var(--muted); margin-bottom: 4px; }
+.kpi-box .k-val { font-size: 1.08rem; font-weight: 700; color: var(--green); word-break: break-word; }
+.xlsx-box {
+  background: rgba(52, 211, 153, 0.07);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-top: 16px;
+}
+.btn.green { background: #10b981; border-color: #10b981; color: #04130d; font-weight: 700; cursor: pointer; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Construction Surety, WIP & Federal Progress Billing Suite", "url": "https://quantledgerapi.github.io/suites/suite-11/"}</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="https://quantledgerapi.github.io/">QuantLedger API &amp; MCP Docs <span style="color:#9fb0d9;font-weight:400;font-size:0.84rem;">v3.2.2</span></a>
+      <nav class="nav-links">
+        <a href="https://quantledgerapi.github.io/#engines">All Engines</a>
+        <a href="https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/">QuickBooks &amp; Xero</a>
+        <a href="https://quantledgerapi.github.io/us-kyb-ofac-sanctions-screener/">US KYB &amp; OFAC</a>
+        <a href="https://quantledgerapi.github.io/sec-form-d-private-fundraising-leads/">SEC Form D Leads</a>
+        <a href="https://quantledgerapi.github.io/dol-form-5500-erisa-401k-audit-screener/">DOL Form 5500 Audit</a>
+        <a href="https://quantledgerapi.github.io/google-sheets-excel-formulas-and-n8n/">Sheets/Excel &amp; n8n</a>
+        <a href="https://quantledgerapi.github.io/sec-edgar-10k-xbrl-covenants/">SEC 10-K API</a>
+        <a href="https://github.com/QuantLedgerAPI/quantledger-mcp">GitHub MCP</a>
+        <a href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Apify Store</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Get Free API Key</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+        <section class="hero">
+          <span class="badge">SUITE-11</span>
+          <h1>Construction Surety, WIP &amp; Federal Progress Billing Suite — API &amp; MCP Calculators</h1>
+          <p class="lead">Deterministic pure-Python &amp; NumPy statutory and financial calculation engines calibrated across all 57 US jurisdictions.</p>
+        </section>
+        <table>
+          <thead><tr><th>Code</th><th>Engine Reference</th><th>Governing Authorities</th><th>Calculation Scope</th></tr></thead>
+          <tbody><tr><td><code>BI-74</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-74-contractor-wip-schedule-surety-bonding-capacity-package/"><strong>Contractor WIP Schedule &amp; Surety Bonding Capacity Package</strong></a><br/><small style="color:#9fb0d9;">FASB ASC 606-10-25-27 — Contractor WIP Schedule &amp; Surety Bonding Capacity Package</small></td><td>FASB ASC 606-10-25-27 / SFAA &amp; NASBP Surety Underwriting Standard<br/><small style="color:#9fb0d9;">FASB ASC 606-10-25-27 / SFAA &amp; NASBP Surety Underwriting Standard</small></td><td>Evaluates FASB ASC 606-10-25-27 Cost-to-Cost Percentage-of-Completion &amp; WIP Over/Under-Billing Rule; SFAA / NASBP Surety Adjusted Working-Capital &amp; Aggregate Bonding-Program Multiplier Rule; IRC Sec. 460(e) &amp; Sec. 460(b)(2) Small-Contractor ($32M 2026 Cap) Tax Deferral &amp; Look-Back Interest Rule; Surety Gross-Profit Fade &amp; Single-Job Equity-Concentration Limit Rule. Submit: Active Contract Sum (USD), Costs Incurred To Date (USD), Estimated Cost To Complete (USD), Progress Billings To Date (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, WIP Over Under Schedule, Statutory Derivations.</td></tr><tr><td><code>BI-75</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-75-construction-loan-draw-retainage-alta-32-33-lien/"><strong>Construction Loan Draw, Retainage &amp; ALTA 32/33 Lien-Waiver Audit</strong></a><br/><small style="color:#9fb0d9;">AIA Document G702 — Construction Loan Draw, Retainage &amp; ALTA 32/33 Lien-Waiver Audit</small></td><td>AIA Document G702/G703 / ALTA 32-06 / 50-State Prompt-Pay &amp; Lien Statutes<br/><small style="color:#9fb0d9;">AIA Document G702/G703 / ALTA 32-06 / 50-State Prompt-Pay &amp; Lien Statutes</small></td><td>Evaluates AIA Document G702 / G703 Schedule-of-Values Progress Draw &amp; Variable Retainage Rule; Federal Miller Act (40 U.S.C. Sec. 3131) Performance/Payment Bond &amp; 90-Day Tier-2 Notice Exposure Rule; Federal FAR 52.232-27 &amp; State Prompt-Payment Act Interest Penalty &amp; Retainage Cap Rule; Statutory Mechanics-Lien Fund-Trapping &amp; Owner 10% Statutory Retainage Safe-Harbor Rule. Submit: G702 Original Contract Sum, Work Completed To Date (USD), Insured Stored Materials (USD), Less Previous Certificates (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, G703 Draw &amp; Lien Ledger, Statutory Derivations.</td></tr><tr><td><code>BI-76</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-76-aace-29r-03-forensic-delay-eichleay-overhead-force/"><strong>AACE 29R-03 Forensic Delay, Eichleay Overhead &amp; Force-Account Claim</strong></a><br/><small style="color:#9fb0d9;">AACE 29R-03 — AACE 29R-03 Forensic Delay, Eichleay Overhead &amp; Force-Account Claim</small></td><td>AACE 29R-03 / FAR 31.205-42 Eichleay Formula / USACE EP 1110-1-8<br/><small style="color:#9fb0d9;">AACE 29R-03 / FAR 31.205-42 Eichleay Formula / USACE EP 1110-1-8</small></td><td>Evaluates AACE 29R-03 Contemporaneous Critical-Path Window Delay, Eichleay Overhead &amp; Liquidated Damages Rule; USACE EP 1110-1-8 &amp; FAR 31.205-10 Heavy-Equipment Ownership, Operating &amp; Standby Rate Rule; FASB ASC 606-10-25-27 Cost-to-Cost Percentage-of-Completion &amp; WIP Over/Under-Billing Rule; Federal FAR 52.232-27 &amp; State Prompt-Payment Act Interest Penalty &amp; Retainage Cap Rule. Submit: Delayed Contract Billings (USD), Total Company Billings (USD), Fixed Home Office Overhead (USD), Actual Performance Days. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, Delay &amp; Eichleay Claim, Statutory Derivations.</td></tr><tr><td><code>BI-77</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-77-wh-347-certified-payroll-5x-tax-credit-prevailing/"><strong>WH-347 Certified Payroll &amp; 5x Tax-Credit Prevailing-Wage Substantiation</strong></a><br/><small style="color:#9fb0d9;">40 U.S.C. Sec. 3142 — WH-347 Certified Payroll &amp; 5x Tax-Credit Prevailing-Wage Substantiation</small></td><td>40 U.S.C. Sec. 3142 / 29 CFR Part 5 / IRC Sec. 45(b)(7) PWA Rules<br/><small style="color:#9fb0d9;">40 U.S.C. Sec. 3142 / 29 CFR Part 5 / IRC Sec. 45(b)(7) PWA Rules</small></td><td>Evaluates Davis-Bacon Act (40 U.S.C. Sec. 3142 &amp; 29 CFR Part 5) Certified Payroll &amp; Bona-Fide Fringe Annualization Rule; Federal Miller Act (40 U.S.C. Sec. 3131) Performance/Payment Bond &amp; 90-Day Tier-2 Notice Exposure Rule; Post-OBBBA IRC Sec. 45Q Carbon Oxide Sequestration Credit ($85/MT Parity Across Geologic, Utilization &amp; EOR; $180/MT DAC) &amp; EPA Subpart RR Mass-Balance Rule; FLSA 29 U.S.C. Sec. 207(e) Non-Discretionary Bonus Regular-Rate Overtime True-Up &amp; Part 541 White-Collar Reclassification Liquidated-Damages Rule. Submit: Wh347 Davis Bacon Hours, Total Annual Hours All Sites, Bona Fide Fringe Plan Contrib (USD), Wd Prevailing Fringe Rate Hr. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, WH347 Fringe &amp; PWA Audit, Statutory Derivations.</td></tr><tr><td><code>BI-78</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-78-sdi-retention-actuarial-feasibility-workers-comp-emr-optimization/"><strong>SDI Retention Actuarial Feasibility &amp; Workers&#x27;-Comp EMR Optimization</strong></a><br/><small style="color:#9fb0d9;">AXA XL — SDI Retention Actuarial Feasibility &amp; Workers&#x27;-Comp EMR Optimization</small></td><td>AXA XL / Zurich SDI Underwriting / NCCI Experience Rating Plan / ASC 450<br/><small style="color:#9fb0d9;">AXA XL / Zurich SDI Underwriting / NCCI Experience Rating Plan / ASC 450</small></td><td>Evaluates Subcontractor Default Insurance (SDI) Retention, Co-Pay &amp; Excess Layering vs. Sub-Bond Cost Rule; NCCI Workers&#x27;-Compensation Split-Point Experience Modification Rate (EMR) Formula; SFAA / NASBP Surety Adjusted Working-Capital &amp; Aggregate Bonding-Program Multiplier Rule; FASB ASC 944 / ASC 450 Self-Insured Employer Health &amp; High-Deductible Workers&#x27;-Comp/Auto Unpaid IBNR Reserve &amp; Carrier LOC Collateral Rule. Submit: Enrolled Subcontract Volume (USD), Sdi Carrier Premium Rate, Expected Retained Sir Loss (USD), Traditional Subbond Rate. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, SDI Layer &amp; EMR Schedule, Statutory Derivations.</td></tr><tr><td><code>BI-79</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-79-residential-land-bank-option-lot-cost-allocation-absorption/"><strong>Residential Land-Bank Option, Lot-Cost Allocation &amp; Absorption Underwriting</strong></a><br/><small style="color:#9fb0d9;">FASB ASC 970-360 Real Estate Cost Allocation — Residential Land-Bank Option, Lot-Cost Allocation &amp; Absorption Underwriting</small></td><td>FASB ASC 970-360 Real Estate Cost Allocation / Post-OBBBA IRC Sec. 460(e)<br/><small style="color:#9fb0d9;">FASB ASC 970-360 Real Estate Cost Allocation / Post-OBBBA IRC Sec. 460(e)</small></td><td>Evaluates IRC Sec. 460(e) &amp; Sec. 460(b)(2) Small-Contractor ($32M 2026 Cap) Tax Deferral &amp; Look-Back Interest Rule; FASB ASC 810-10 Variable Interest Entity (VIE) Equity-at-Risk (&lt;10% Presumption) &amp; Primary-Beneficiary Consolidation Rule; Interagency CRE Concentration Guidance (100% C&amp;D / 300% Total Non-Owner-Occupied CRE to Capital) &amp; Debt-Yield Stress Rule; Statutory Mechanics-Lien Fund-Trapping &amp; Owner 10% Statutory Retainage Safe-Harbor Rule. Submit: Total Community Home Revenue (USD), Horizontal Land And Ad Cost (USD), Unclosed Residential WIP Profit (USD), Land Bank Spv Total Assets (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, Lot Takedown &amp; ASC970, Statutory Derivations.</td></tr></tbody>
+        </table>
+        <p><a href="https://quantledgerapi.github.io/">&larr; Back to All 26 Institutional Suites</a></p>
+        
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Stateless Privacy &amp; Computational Utility Notice:</strong> All QuantLedger API and Model Context Protocol (MCP) endpoints evaluate numeric and textual inputs strictly in volatile RAM with zero caller data retention. Outputs provide deterministic accounting, financial, and statutory regulatory calculations for technical and analytical workflows and do not constitute CPA attest/assurance opinions, formal tax opinions, legal advice, or registered investment advice.</p>
+      <p>Public U.S. federal datasets (SEC EDGAR XBRL/10-K, Federal Reserve Bank of New York SOFR/EFFR, U.S. Treasury yields, Census NAICS, and SIC crosswalks) are sourced from official public-domain `.gov` feeds under 17 U.S.C. &sect; 105. &middot; <a href="https://quantledgerapi.github.io/sitemap.xml">XML Sitemap</a> &middot; <a href="https://quantledgerapi.github.io/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

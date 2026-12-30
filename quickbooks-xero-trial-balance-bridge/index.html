@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="uDp-PFb8ts_xRyg3IFgnxOR0HU7_TojYzWGkc4dgoQ0" />
+  <title>QuickBooks, Xero &amp; NetSuite Trial Balance to GAAP, QoE &amp; Tax Bridge</title>
+  <meta name="description" content="Drop raw QuickBooks Online, Xero, or NetSuite Trial Balance CSVs or MCP JSON outputs to verify Debits == Credits and run 167 deterministic GAAP, QoE, DCAA, ASC " />
+  <link rel="canonical" href="https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="QuickBooks, Xero &amp; NetSuite Trial Balance to GAAP, QoE &amp; Tax Bridge" />
+  <meta property="og:description" content="Drop raw QuickBooks Online, Xero, or NetSuite Trial Balance CSVs or MCP JSON outputs to verify Debits == Credits and run 167 deterministic GAAP, QoE, DCAA, ASC " />
+  <meta property="og:url" content="https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/" />
+  <style>
+:root {
+  --bg: #0b1020;
+  --panel: #131b33;
+  --border: #253259;
+  --text: #eef2ff;
+  --muted: #9fb0d9;
+  --accent: #4f8cff;
+  --accent-soft: rgba(79, 140, 255, 0.14);
+  --green: #34d399;
+  --code-bg: #080c18;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.62;
+}
+a { color: #7cb0ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+header.top {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 16, 32, 0.94);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand { font-weight: 700; font-size: 1.08rem; color: #fff; letter-spacing: -0.01em; }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: #fff;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.hero { padding: 44px 0 28px; border-bottom: 1px solid var(--border); }
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #93bcff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+h1 { font-size: 2.05rem; line-height: 1.22; margin: 0 0 14px; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+h3 { font-size: 1.06rem; margin: 20px 0 8px; color: #cfe0ff; }
+p.lead { font-size: 1.06rem; color: var(--muted); max-width: 880px; margin: 0 0 20px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin: 18px 0; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+.card code.code-pill {
+  background: var(--code-bg);
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: var(--green);
+  font-size: 0.82rem;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #dbeafe;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 22px;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--panel); color: #cfe0ff; }
+.search-box {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.98rem;
+  margin: 10px 0 18px;
+}
+footer {
+  margin-top: 52px;
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.calc-panel {
+  background: linear-gradient(180deg, #131b33 0%, #0e1529 100%);
+  border: 1px solid #35508c;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 26px 0 30px;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.calc-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #bcd0f7;
+  margin-bottom: 4px;
+}
+.calc-input {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.92rem;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 14px 0;
+}
+.kpi-box {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 13px;
+}
+.kpi-box .k-lbl { font-size: 0.77rem; color: var(--muted); margin-bottom: 4px; }
+.kpi-box .k-val { font-size: 1.08rem; font-weight: 700; color: var(--green); word-break: break-word; }
+.xlsx-box {
+  background: rgba(52, 211, 153, 0.07);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-top: 16px;
+}
+.btn.green { background: #10b981; border-color: #10b981; color: #04130d; font-weight: 700; cursor: pointer; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "QuickBooks, Xero & NetSuite Trial Balance to GAAP, QoE & Tax Bridge", "applicationCategory": "BusinessApplication", "operatingSystem": "QuickBooks Online, Xero, NetSuite, MCP, n8n", "description": "Drop raw QuickBooks Online, Xero, or NetSuite Trial Balance CSVs or MCP JSON outputs to verify Debits == Credits and run 167 deterministic GAAP, QoE, DCAA, ASC 842, and IRC tax solvers to 5-tab .xlsx.", "url": "https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/"}</script>
+  <script src="https://quantledgerapi.github.io/assets/ledger_bridge.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="https://quantledgerapi.github.io/">QuantLedger API &amp; MCP Docs <span style="color:#9fb0d9;font-weight:400;font-size:0.84rem;">v3.2.2</span></a>
+      <nav class="nav-links">
+        <a href="https://quantledgerapi.github.io/#engines">All Engines</a>
+        <a href="https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/">QuickBooks &amp; Xero</a>
+        <a href="https://quantledgerapi.github.io/us-kyb-ofac-sanctions-screener/">US KYB &amp; OFAC</a>
+        <a href="https://quantledgerapi.github.io/sec-form-d-private-fundraising-leads/">SEC Form D Leads</a>
+        <a href="https://quantledgerapi.github.io/dol-form-5500-erisa-401k-audit-screener/">DOL Form 5500 Audit</a>
+        <a href="https://quantledgerapi.github.io/google-sheets-excel-formulas-and-n8n/">Sheets/Excel &amp; n8n</a>
+        <a href="https://quantledgerapi.github.io/sec-edgar-10k-xbrl-covenants/">SEC 10-K API</a>
+        <a href="https://github.com/QuantLedgerAPI/quantledger-mcp">GitHub MCP</a>
+        <a href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Apify Store</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Get Free API Key</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+    <section class="hero">
+      <span class="badge">QuickBooks Online &middot; Xero MCP &middot; NetSuite CSV &middot; AICPA AU-C &sect; 500 Tie-Out</span>
+      <h1>QuickBooks, Xero &amp; NetSuite Trial-Balance Bridge &rarr; 167 Statutory Solvers &amp; 5-Tab <code>.xlsx</code></h1>
+      <p class="lead">Connect <code>@xeroapi/xero-mcp-server</code>, <code>quickbooks-mcp-server</code>, or raw QuickBooks / Xero / NetSuite Trial Balance CSVs directly into QuantLedger's <strong>167 deterministic GAAP, M&amp;A QoE, Borrowing Base, DCAA, ASC 842, and IRC Corporate Tax engines</strong>. Verifies <code>Debits == Credits</code> in volatile RAM with zero LLM arithmetic and zero data retention.</p>
+      <div class="cta-row">
+        <a class="btn green" href="#ql-tb-panel">Try Live CSV / ERP Bridge Below &darr;</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">REST &amp; MCP Key (5 Free/Mo)</a>
+        <a class="btn" href="https://github.com/QuantLedgerAPI/quantledger-mcp">quantledger-mcp on npm</a>
+        <a class="btn" href="https://github.com/QuantLedgerAPI/n8n-nodes-quantledger">n8n-nodes-quantledger</a>
+      </div>
+    </section>
+
+    <section id="ql-tb-panel" class="calc-panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+        <div>
+          <span class="badge" style="margin-bottom:6px;">Stateless RAM Tie-Out + Deterministic Chart-of-Accounts Mapper</span>
+          <h2 style="margin:0;border:none;padding:0;">Interactive QuickBooks / Xero Trial-Balance Drop Zone</h2>
+        </div>
+        <button id="ql-tb-run" type="button" class="btn green">Run Bridge &amp; Tie-Out Preview (Free)</button>
+      </div>
+      <p style="font-size:0.9rem;color:#9fb0d9;margin:8px 0 12px;">Upload a QuickBooks, Xero, or NetSuite Trial Balance <code>.csv</code> / <code>.json</code> file or edit the balanced 22-account sample below, select your target statutory schedule, and verify <code>Debits == Credits</code> + solver KPIs instantly.</p>
+
+      <div class="calc-grid">
+        <div class="calc-field">
+          <label for="ql-tb-engine">Target Statutory / GAAP Schedule</label>
+          <select id="ql-tb-engine" class="calc-input">
+            <option value="BI-21" selected>BI-21 — M&amp;A Quality of Earnings (QoE) &amp; Proof of Cash</option>
+            <option value="BI-01">BI-01 — Borrowing Base Certificate (BBC) &amp; 13-Wk Cash</option>
+            <option value="BI-07">BI-07 — GovCon DCAA ICE Indirect Wrap-Rate Schedule</option>
+            <option value="BI-17">BI-17 — FASB ASC 842 Lease Liability &amp; BOMA CAM</option>
+            <option value="BI-50">BI-50 — IRC Sec. 41 R&amp;D Credit &amp; Sec. 174 Amortization</option>
+            <option value="BI-63">BI-63 — FASB ASC 740 Corporate Income Tax Provision</option>
+            <option value="BI-73">BI-73 — Corporate Treasury FDIC ICS/CDARS Sweep</option>
+          </select>
+        </div>
+        <div class="calc-field">
+          <label for="ql-tb-jur">US State / Jurisdiction (57 Codes)</label>
+          <input id="ql-tb-jur" class="calc-input" type="text" value="DE" maxlength="4" />
+        </div>
+        <div class="calc-field">
+          <label for="ql-tb-naics">6-Digit NAICS or 4-Digit SIC</label>
+          <input id="ql-tb-naics" class="calc-input" type="text" value="332710" />
+        </div>
+        <div class="calc-field">
+          <label for="ql-tb-file">Optional: Load Local QuickBooks / Xero CSV or JSON</label>
+          <input id="ql-tb-file" class="calc-input" type="file" accept=".csv,.json,.txt" />
+        </div>
+      </div>
+
+      <div class="calc-field" style="margin-top:10px;">
+        <label for="ql-tb-csv">Raw Trial Balance CSV or <code>@xeroapi/xero-mcp-server</code> / <code>quickbooks-mcp-server</code> JSON</label>
+        <textarea id="ql-tb-csv" class="calc-input" rows="9" style="font-family:monospace;font-size:0.82rem;">Account Code,Account Name,Account Type,Debit,Credit
+1010,Operating Checking - JPM,Bank,645000.00,0.00
+1050,Sweep Money Market Account,Bank,480000.00,0.00
+1100,Accounts Receivable - Current (&lt;90 Days),Accounts Receivable,1420000.00,0.00
+1120,Accounts Receivable - Over 90 Days Past Due,Accounts Receivable,165000.00,0.00
+1210,Raw Materials &amp; Finished Inventory,Other Current Asset,790000.00,0.00
+1510,Machinery Equipment &amp; Leasehold Net,Fixed Asset,1620000.00,0.00
+2010,Accounts Payable - Trade,Accounts Payable,0.00,685000.00
+2150,Revolving Line of Credit Drawn,Other Current Liability,0.00,540000.00
+2610,Senior Term Debt Facility,Long Term Liability,0.00,1450000.00
+3010,Common Stock &amp; Retained Earnings,Equity,0.00,1390000.00
+4010,Commercial &amp; GovCon Contract Revenue,Income,0.00,8950000.00
+5010,Direct Manufacturing &amp; Engineering Labor,Cost of Goods Sold,2950000.00,0.00
+5120,Subcontracts &amp; Direct Materials,Cost of Goods Sold,1840000.00,0.00
+6050,Employee Fringe Benefits &amp; Payroll Tax,Expense,910000.00,0.00
+6150,Facility Rent &amp; Commercial CAM Charges,Expense,348000.00,0.00
+6250,Engineering R&amp;D Qualified Wages (Sec 41/174),Expense,520000.00,0.00
+6350,Indirect Plant Overhead Pool,Expense,465000.00,0.00
+6450,General &amp; Administrative (G&amp;A) Expense,Expense,412000.00,0.00
+6800,Depreciation &amp; Amortization,Expense,185000.00,0.00
+7100,Interest Expense - Senior &amp; Revolver,Other Expense,142000.00,0.00
+7250,One-Time Legal &amp; ERP Migration Add-Back,Other Expense,98000.00,0.00
+6950,Unallowable Entertainment &amp; Lobbying (FAR 31.205),Expense,25000.00,0.00</textarea>
+      </div>
+
+      <div id="ql-tb-status" style="font-size:0.86rem;color:#93bcff;margin:8px 0;">Click "Run Bridge &amp; Tie-Out Preview" to verify double-entry balance and compute target KPIs.</div>
+      <div id="ql-tb-kpis" class="kpi-grid"></div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Acct Code</th>
+            <th>ERP Account Name</th>
+            <th>Debit ($ USD)</th>
+            <th>Credit ($ USD)</th>
+            <th>Mapped Canonical GAAP / Tax Bucket</th>
+          </tr>
+        </thead>
+        <tbody id="ql-tb-tbody">
+          <tr><td colspan="5" style="color:#9fb0d9;">Click <strong>Run Bridge &amp; Tie-Out Preview</strong> above to inspect line-by-line Chart-of-Accounts mapping.</td></tr>
+        </tbody>
+      </table>
+
+      <div class="xlsx-box">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;">
+          <div style="flex:1;min-width:260px;">
+            <h3 style="margin:0 0 6px;color:#fff;">Download 5-Tab Formula-Linked Trial-Balance Workpaper (<code>.xlsx</code>) — <span id="ql-tb-price">$19.00</span></h3>
+            <p style="margin:0 0 8px;font-size:0.88rem;color:#d1fae5;">Compiles your reconciled QuickBooks / Xero Trial Balance tie-out, statutory rules, multi-period schedule with live Excel <code>=SUM()</code> formulas, sensitivity table, and <code>AICPA AU-C &sect; 500</code> audit flags into an instant <code>.xlsx</code> download.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;">
+              <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Automate via REST / MCP API</a>
+              <a class="btn" href="https://quantledgerapi.github.io/google-sheets-excel-formulas-and-n8n/">Use inside n8n &amp; Google Sheets</a>
+            </div>
+          </div>
+          <div id="ql-tb-paypal" style="display:none;min-width:270px;max-width:340px;width:100%;"></div>
+        </div>
+      </div>
+    </section>
+
+    <h2>1. Direct Companion to <code>@xeroapi/xero-mcp-server</code> &amp; <code>quickbooks-mcp-server</code></h2>
+    <p>Official bookkeeping MCP servers retrieve raw ledger rows from QuickBooks Online and Xero, while QuantLedger executes the downstream statutory math without in-prompt LLM addition errors:</p>
+    <ul>
+      <li><strong>Step 1 (Local Keyless Tie-Out):</strong> Call <code>validate_quickbooks_xero_trial_balance_tieout</code> in <code>quantledger-mcp</code> to verify <code>Total Debits == Total Credits</code> locally with zero API key.</li>
+      <li><strong>Step 2 (Deterministic GAAP &amp; Tax Solve):</strong> Pass the raw Xero <code>Reports[0].Rows</code> JSON, QuickBooks <code>Rows.Row[].ColData</code> JSON, or CSV export directly into <code>bridge_quickbooks_xero_trial_balance_to_engine</code> (or the <code>Bridge QuickBooks, Xero or NetSuite Trial Balance</code> action inside <code>n8n-nodes-quantledger</code>).</li>
+    </ul>
+
+    <h2>2. REST API cURL Example</h2>
+    <pre><code>curl -X POST &quot;https://quantledger-73-engine-financial-and-statutory-api.p.rapidapi.com/v1/ledger/trial-balance-bridge&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -H &quot;X-RapidAPI-Key: YOUR_RAPIDAPI_KEY&quot; \
+  -H &quot;X-RapidAPI-Host: quantledger-73-engine-financial-and-statutory-api.p.rapidapi.com&quot; \
+  -d &#x27;{
+    &quot;source_format&quot;: &quot;auto&quot;,
+    &quot;engine_code&quot;: &quot;BI-21&quot;,
+    &quot;jurisdiction&quot;: &quot;DE&quot;,
+    &quot;naics_or_sic&quot;: &quot;332710&quot;,
+    &quot;raw_ledger_data&quot;: &quot;Account Code,Account Name,Debit,Credit\n1010,Operating Checking,645000,0\n4010,Contract Revenue,0,645000&quot;
+  }&#x27;</code></pre>
+    
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Stateless Privacy &amp; Computational Utility Notice:</strong> All QuantLedger API and Model Context Protocol (MCP) endpoints evaluate numeric and textual inputs strictly in volatile RAM with zero caller data retention. Outputs provide deterministic accounting, financial, and statutory regulatory calculations for technical and analytical workflows and do not constitute CPA attest/assurance opinions, formal tax opinions, legal advice, or registered investment advice.</p>
+      <p>Public U.S. federal datasets (SEC EDGAR XBRL/10-K, Federal Reserve Bank of New York SOFR/EFFR, U.S. Treasury yields, Census NAICS, and SIC crosswalks) are sourced from official public-domain `.gov` feeds under 17 U.S.C. &sect; 105. &middot; <a href="https://quantledgerapi.github.io/sitemap.xml">XML Sitemap</a> &middot; <a href="https://quantledgerapi.github.io/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

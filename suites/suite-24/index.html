@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="uDp-PFb8ts_xRyg3IFgnxOR0HU7_TojYzWGkc4dgoQ0" />
+  <title>Chapter 11 Restructuring, Preference Defense, Commercial Usury &amp; Fid</title>
+  <meta name="description" content="Reference documentation for Chapter 11 Restructuring, Preference Defense, Commercial Usury &amp; Fiduciary Trusts Suite (5 deterministic accounting, tax, and financ" />
+  <link rel="canonical" href="https://quantledgerapi.github.io/suites/suite-24/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Chapter 11 Restructuring, Preference Defense, Commercial Usury &amp; Fid" />
+  <meta property="og:description" content="Reference documentation for Chapter 11 Restructuring, Preference Defense, Commercial Usury &amp; Fiduciary Trusts Suite (5 deterministic accounting, tax, and financ" />
+  <meta property="og:url" content="https://quantledgerapi.github.io/suites/suite-24/" />
+  <style>
+:root {
+  --bg: #0b1020;
+  --panel: #131b33;
+  --border: #253259;
+  --text: #eef2ff;
+  --muted: #9fb0d9;
+  --accent: #4f8cff;
+  --accent-soft: rgba(79, 140, 255, 0.14);
+  --green: #34d399;
+  --code-bg: #080c18;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.62;
+}
+a { color: #7cb0ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+header.top {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 16, 32, 0.94);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand { font-weight: 700; font-size: 1.08rem; color: #fff; letter-spacing: -0.01em; }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: #fff;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.hero { padding: 44px 0 28px; border-bottom: 1px solid var(--border); }
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #93bcff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+h1 { font-size: 2.05rem; line-height: 1.22; margin: 0 0 14px; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+h3 { font-size: 1.06rem; margin: 20px 0 8px; color: #cfe0ff; }
+p.lead { font-size: 1.06rem; color: var(--muted); max-width: 880px; margin: 0 0 20px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin: 18px 0; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+.card code.code-pill {
+  background: var(--code-bg);
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: var(--green);
+  font-size: 0.82rem;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #dbeafe;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 22px;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--panel); color: #cfe0ff; }
+.search-box {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.98rem;
+  margin: 10px 0 18px;
+}
+footer {
+  margin-top: 52px;
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.calc-panel {
+  background: linear-gradient(180deg, #131b33 0%, #0e1529 100%);
+  border: 1px solid #35508c;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 26px 0 30px;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.calc-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #bcd0f7;
+  margin-bottom: 4px;
+}
+.calc-input {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.92rem;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 14px 0;
+}
+.kpi-box {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 13px;
+}
+.kpi-box .k-lbl { font-size: 0.77rem; color: var(--muted); margin-bottom: 4px; }
+.kpi-box .k-val { font-size: 1.08rem; font-weight: 700; color: var(--green); word-break: break-word; }
+.xlsx-box {
+  background: rgba(52, 211, 153, 0.07);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-top: 16px;
+}
+.btn.green { background: #10b981; border-color: #10b981; color: #04130d; font-weight: 700; cursor: pointer; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Chapter 11 Restructuring, Preference Defense, Commercial Usury & Fiduciary Trusts Suite", "url": "https://quantledgerapi.github.io/suites/suite-24/"}</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="https://quantledgerapi.github.io/">QuantLedger API &amp; MCP Docs <span style="color:#9fb0d9;font-weight:400;font-size:0.84rem;">v3.2.2</span></a>
+      <nav class="nav-links">
+        <a href="https://quantledgerapi.github.io/#engines">All Engines</a>
+        <a href="https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/">QuickBooks &amp; Xero</a>
+        <a href="https://quantledgerapi.github.io/us-kyb-ofac-sanctions-screener/">US KYB &amp; OFAC</a>
+        <a href="https://quantledgerapi.github.io/sec-form-d-private-fundraising-leads/">SEC Form D Leads</a>
+        <a href="https://quantledgerapi.github.io/dol-form-5500-erisa-401k-audit-screener/">DOL Form 5500 Audit</a>
+        <a href="https://quantledgerapi.github.io/google-sheets-excel-formulas-and-n8n/">Sheets/Excel &amp; n8n</a>
+        <a href="https://quantledgerapi.github.io/sec-edgar-10k-xbrl-covenants/">SEC 10-K API</a>
+        <a href="https://github.com/QuantLedgerAPI/quantledger-mcp">GitHub MCP</a>
+        <a href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Apify Store</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Get Free API Key</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+        <section class="hero">
+          <span class="badge">SUITE-24</span>
+          <h1>Chapter 11 Restructuring, Preference Defense, Commercial Usury &amp; Fiduciary Trusts Suite — API &amp; MCP Calculators</h1>
+          <p class="lead">Deterministic pure-Python &amp; NumPy statutory and financial calculation engines calibrated across all 57 US jurisdictions.</p>
+        </section>
+        <table>
+          <thead><tr><th>Code</th><th>Engine Reference</th><th>Governing Authorities</th><th>Calculation Scope</th></tr></thead>
+          <tbody><tr><td><code>BI-146</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-146-disclosure-statement-best-interests-liquidation-analysis-dip-budget/"><strong>Disclosure Statement Best-Interests Liquidation Analysis, DIP Budget &amp; UST Fee Schedule</strong></a><br/><small style="color:#9fb0d9;">11 U.S.C. Secs. 364, 503(b)(9), 1129(a)(7) &amp; 28 U.S.C. Sec. 1930(a)(6) — Disclosure Statement Best-Interests Liquidation Analysis, DIP Budget &amp; UST Fee Schedule</small></td><td>11 U.S.C. Secs. 364, 503(b)(9), 1129(a)(7) &amp; 28 U.S.C. Sec. 1930(a)(6) / UST Form 11-MOR<br/><small style="color:#9fb0d9;">11 U.S.C. Secs. 364, 503(b)(9), 1129(a)(7) &amp; 28 U.S.C. Sec. 1930(a)(6) / UST Form 11-MOR</small></td><td>Evaluates 28 U.S.C. Sec. 1930(a)(6) UST Form 11-MOR Fee &amp; 11 U.S.C. Sec. 1129(a)(7) Waterfall Rule; 29 U.S.C. Sec. 2101 WARN Act &amp; 11 U.S.C. Sec. 507(a)(4) Priority Wage Rule; 7 U.S.C. Sec. 499e(c) PACA &lt;=30-Day Floating Trust &amp; Sec. 503(b)(9) 20-Day Goods Rule; IRC Sec. 108(a)(1)(A) Title 11 CODI Exclusion &amp; Sec. 382(l)(5)/(l)(6) NOL Rule. Submit: Quarterly Estate Disbursements (USD), Ch11 Going Concern Value (USD), Ch7 Forced Liquidation Value (USD), Dip And 506c Carveout (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, Ch11 Waterfall &amp; 13Wk DIP, Statutory Derivations.</td></tr><tr><td><code>BI-147</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-147-adversary-proceeding-sec-547-preference-defense-optimal-corridor/"><strong>Adversary-Proceeding Sec. 547 Preference Defense &amp; Optimal Corridor/New-Value Netting Report</strong></a><br/><small style="color:#9fb0d9;">11 U.S.C. Sec. 547(b), (c)(1), (c)(2) &amp; (c)(4) — Adversary-Proceeding Sec. 547 Preference Defense &amp; Optimal Corridor/New-Value Netting Report</small></td><td>11 U.S.C. Sec. 547(b), (c)(1), (c)(2) &amp; (c)(4) / SBRA Statutory Due-Diligence Pleading Gate<br/><small style="color:#9fb0d9;">11 U.S.C. Sec. 547(b), (c)(1), (c)(2) &amp; (c)(4) / SBRA Statutory Due-Diligence Pleading Gate</small></td><td>Evaluates 11 U.S.C. Sec. 547(b) &amp; Sec. 547(c)(2)/(c)(4) Preference Clawback &amp; New-Value Rule; 11 U.S.C. Sec. 503(b)(9) &amp; Sec. 502(d) Administrative Claim Offset &amp; Estate Rule; 7 U.S.C. Sec. 499e(c) PACA Trust &amp; Sec. 547(c)(6) Statutory-Lien Complete Defense Rule; Statutory Mechanics-Lien Fund-Trapping &amp; 10% Retainage Safe-Harbor Rule. Submit: Gross 90d Preference Transfers (USD), Contemporaneous Exchange 547c1 (USD), Ordinary Course 547c2 Transfers (USD), Subsequent New Value Shipped (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, Sec547 OCB &amp; New Value, Statutory Derivations.</td></tr><tr><td><code>BI-148</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-148-expert-confirmation-report-sec-1129-b-cram-down/"><strong>Expert Confirmation Report: Sec. 1129(b) Cram-Down Note Pricing &amp; Sec. 1111(b) Election</strong></a><br/><small style="color:#9fb0d9;">11 U.S.C. Secs. 506(a), 1111(b) &amp; 1129(b)(2)(A)-(B) — Expert Confirmation Report: Sec. 1129(b) Cram-Down Note Pricing &amp; Sec. 1111(b) Election</small></td><td>11 U.S.C. Secs. 506(a), 1111(b) &amp; 1129(b)(2)(A)-(B) / Till v. SCS Credit &amp; Momentive<br/><small style="color:#9fb0d9;">11 U.S.C. Secs. 506(a), 1111(b) &amp; 1129(b)(2)(A)-(B) / Till v. SCS Credit &amp; Momentive</small></td><td>Evaluates 11 U.S.C. Sec. 1129(b)(2)(A) Till Prime-Plus Cram-Down Rate &amp; Absolute Priority Rule; 11 U.S.C. Sec. 1111(b)(2) Undersecured Full-Claim Lien-Retention Dual-Stream Rule; Interagency CRE Concentration (300% Capital) &amp; Sec. 1129(a)(11) Balloon Refinance Rule; FASB ASC 810-10 Variable Interest Entity (&lt;10% Equity-at-Risk) Consolidation Rule. Submit: Allowed Total Claim (USD), Sec506a Collateral FMV (USD), Prime Rate, Till Risk Addon (bps). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, Till Cram Down &amp; 1111b, Statutory Derivations.</td></tr><tr><td><code>BI-149</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-149-forensic-mca-actuarial-apr-ny-ca-commercial-financing/"><strong>Forensic MCA Actuarial APR, NY/CA Commercial-Financing Disclosure &amp; Usury Recharacterization</strong></a><br/><small style="color:#9fb0d9;">N.Y. Penal Law Sec. 190.40 (25% Criminal Usury) — Forensic MCA Actuarial APR, NY/CA Commercial-Financing Disclosure &amp; Usury Recharacterization</small></td><td>N.Y. Penal Law Sec. 190.40 (25% Criminal Usury) / 23 NYCRR Part 600 &amp; Cal. DFPI CFDL / Reg Z App. J<br/><small style="color:#9fb0d9;">N.Y. Penal Law Sec. 190.40 (25% Criminal Usury) / 23 NYCRR Part 600 &amp; Cal. DFPI CFDL / Reg Z App. J</small></td><td>Evaluates MCA Three-Factor Recharacterization &amp; N.Y. Penal Law Sec. 190.40 25% Criminal Usury Rule; 12 CFR Sec. 1026.22 / Appendix J (+/-12.5 bps) &amp; 23 NYCRR Sec. 600.18 Double-Dip Rule; 11 U.S.C. Sec. 502(b)(1) Bankruptcy Claim Disallowance of Unenforceable Usurious Debt Rule; FASB ASC 860-10-40-5 Receivables True-Sale Derecognition &amp; UCC Sec. 9-513 Termination Rule. Submit: Purchased Receivables Rtr (USD), Stated Purchase Price (USD), Upfront Deducted Fees (USD), Rolled Prior Mca Balance (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, MCA True APR &amp; Usury Test, Statutory Derivations.</td></tr><tr><td><code>BI-150</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-150-court-fiduciary-accounting-ufipa-unitrust-conversion-form-1041/"><strong>Court Fiduciary Accounting, UFIPA Unitrust Conversion, Form 1041 DNI &amp; Walton GRAT Package</strong></a><br/><small style="color:#9fb0d9;">UPIA Sec. 3 — Court Fiduciary Accounting, UFIPA Unitrust Conversion, Form 1041 DNI &amp; Walton GRAT Package</small></td><td>UPIA Sec. 3 / UFIPA Art. 3 / IRC Secs. 643(a), 663(b), 2010 ($15M 2026) &amp; 2702 (Walton GRAT)<br/><small style="color:#9fb0d9;">UPIA Sec. 3 / UFIPA Art. 3 / IRC Secs. 643(a), 663(b), 2010 ($15M 2026) &amp; 2702 (Walton GRAT)</small></td><td>Evaluates Uniform Prudent Investor Act Sec. 3 Concentration Duty &amp; UFIPA 3%-5% Unitrust Rule; IRC Sec. 7520 &amp; Sec. 2702 Zeroed-Out Walton GRAT &amp; 2026 $15M OBBBA Exemption Rule; IRC Sec. 643(a) &amp; Secs. 661-663 Form 1041 DNI &amp; 65-Day Election Rule; Post-OBBBA IRC Sec. 1202 $15M QSBS &amp; $40k SALT Non-Grantor Trust Stacking Rule. Submit: Trust Principal FMV (USD), Single Issuer Concentration (%), Ufipa Unitrust Rate, Schedule B Dni (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, UFIPA DNI &amp; Walton GRAT, Statutory Derivations.</td></tr></tbody>
+        </table>
+        <p><a href="https://quantledgerapi.github.io/">&larr; Back to All 26 Institutional Suites</a></p>
+        
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Stateless Privacy &amp; Computational Utility Notice:</strong> All QuantLedger API and Model Context Protocol (MCP) endpoints evaluate numeric and textual inputs strictly in volatile RAM with zero caller data retention. Outputs provide deterministic accounting, financial, and statutory regulatory calculations for technical and analytical workflows and do not constitute CPA attest/assurance opinions, formal tax opinions, legal advice, or registered investment advice.</p>
+      <p>Public U.S. federal datasets (SEC EDGAR XBRL/10-K, Federal Reserve Bank of New York SOFR/EFFR, U.S. Treasury yields, Census NAICS, and SIC crosswalks) are sourced from official public-domain `.gov` feeds under 17 U.S.C. &sect; 105. &middot; <a href="https://quantledgerapi.github.io/sitemap.xml">XML Sitemap</a> &middot; <a href="https://quantledgerapi.github.io/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

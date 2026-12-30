@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="uDp-PFb8ts_xRyg3IFgnxOR0HU7_TojYzWGkc4dgoQ0" />
+  <title>Telecom (FCC USF / BEAD), Entertainment (ASC 926 / CRB), Patent FRAN</title>
+  <meta name="description" content="Reference documentation for Telecom (FCC USF / BEAD), Entertainment (ASC 926 / CRB), Patent FRAND &amp; Gaming Suite (5 deterministic accounting, tax, and financial" />
+  <link rel="canonical" href="https://quantledgerapi.github.io/suites/suite-21/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Telecom (FCC USF / BEAD), Entertainment (ASC 926 / CRB), Patent FRAN" />
+  <meta property="og:description" content="Reference documentation for Telecom (FCC USF / BEAD), Entertainment (ASC 926 / CRB), Patent FRAND &amp; Gaming Suite (5 deterministic accounting, tax, and financial" />
+  <meta property="og:url" content="https://quantledgerapi.github.io/suites/suite-21/" />
+  <style>
+:root {
+  --bg: #0b1020;
+  --panel: #131b33;
+  --border: #253259;
+  --text: #eef2ff;
+  --muted: #9fb0d9;
+  --accent: #4f8cff;
+  --accent-soft: rgba(79, 140, 255, 0.14);
+  --green: #34d399;
+  --code-bg: #080c18;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.62;
+}
+a { color: #7cb0ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+header.top {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 16, 32, 0.94);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand { font-weight: 700; font-size: 1.08rem; color: #fff; letter-spacing: -0.01em; }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: #fff;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.hero { padding: 44px 0 28px; border-bottom: 1px solid var(--border); }
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #93bcff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+h1 { font-size: 2.05rem; line-height: 1.22; margin: 0 0 14px; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+h3 { font-size: 1.06rem; margin: 20px 0 8px; color: #cfe0ff; }
+p.lead { font-size: 1.06rem; color: var(--muted); max-width: 880px; margin: 0 0 20px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin: 18px 0; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+.card code.code-pill {
+  background: var(--code-bg);
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: var(--green);
+  font-size: 0.82rem;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #dbeafe;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 22px;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--panel); color: #cfe0ff; }
+.search-box {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.98rem;
+  margin: 10px 0 18px;
+}
+footer {
+  margin-top: 52px;
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.calc-panel {
+  background: linear-gradient(180deg, #131b33 0%, #0e1529 100%);
+  border: 1px solid #35508c;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 26px 0 30px;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.calc-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #bcd0f7;
+  margin-bottom: 4px;
+}
+.calc-input {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.92rem;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 14px 0;
+}
+.kpi-box {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 13px;
+}
+.kpi-box .k-lbl { font-size: 0.77rem; color: var(--muted); margin-bottom: 4px; }
+.kpi-box .k-val { font-size: 1.08rem; font-weight: 700; color: var(--green); word-break: break-word; }
+.xlsx-box {
+  background: rgba(52, 211, 153, 0.07);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-top: 16px;
+}
+.btn.green { background: #10b981; border-color: #10b981; color: #04130d; font-weight: 700; cursor: pointer; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Telecom (FCC USF / BEAD), Entertainment (ASC 926 / CRB), Patent FRAND & Gaming Suite", "url": "https://quantledgerapi.github.io/suites/suite-21/"}</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="https://quantledgerapi.github.io/">QuantLedger API &amp; MCP Docs <span style="color:#9fb0d9;font-weight:400;font-size:0.84rem;">v3.2.2</span></a>
+      <nav class="nav-links">
+        <a href="https://quantledgerapi.github.io/#engines">All Engines</a>
+        <a href="https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/">QuickBooks &amp; Xero</a>
+        <a href="https://quantledgerapi.github.io/us-kyb-ofac-sanctions-screener/">US KYB &amp; OFAC</a>
+        <a href="https://quantledgerapi.github.io/sec-form-d-private-fundraising-leads/">SEC Form D Leads</a>
+        <a href="https://quantledgerapi.github.io/dol-form-5500-erisa-401k-audit-screener/">DOL Form 5500 Audit</a>
+        <a href="https://quantledgerapi.github.io/google-sheets-excel-formulas-and-n8n/">Sheets/Excel &amp; n8n</a>
+        <a href="https://quantledgerapi.github.io/sec-edgar-10k-xbrl-covenants/">SEC 10-K API</a>
+        <a href="https://github.com/QuantLedgerAPI/quantledger-mcp">GitHub MCP</a>
+        <a href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Apify Store</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Get Free API Key</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+        <section class="hero">
+          <span class="badge">SUITE-21</span>
+          <h1>Telecom (FCC USF / BEAD), Entertainment (ASC 926 / CRB), Patent FRAND &amp; Gaming Suite — API &amp; MCP Calculators</h1>
+          <p class="lead">Deterministic pure-Python &amp; NumPy statutory and financial calculation engines calibrated across all 57 US jurisdictions.</p>
+        </section>
+        <table>
+          <thead><tr><th>Code</th><th>Engine Reference</th><th>Governing Authorities</th><th>Calculation Scope</th></tr></thead>
+          <tbody><tr><td><code>BI-131</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-131-usac-form-499-interstate-traffic-study-optimization-ntia/"><strong>USAC Form 499 Interstate Traffic-Study Optimization &amp; NTIA BEAD Fiber Grant LOC Model</strong></a><br/><small style="color:#9fb0d9;">47 CFR Sec. 54.706 (FCC Form 499) — USAC Form 499 Interstate Traffic-Study Optimization &amp; NTIA BEAD Fiber Grant LOC Model</small></td><td>47 CFR Sec. 54.706 (FCC Form 499) / 47 U.S.C. Sec. 1702 (NTIA BEAD Broadband Grants)<br/><small style="color:#9fb0d9;">47 CFR Sec. 54.706 (FCC Form 499) / 47 U.S.C. Sec. 1702 (NTIA BEAD Broadband Grants)</small></td><td>Evaluates FCC Form 499-A / 499-Q Universal Service Fund (USF — 47 CFR Sec. 54.706) Interstate End-User Revenue &amp; Traffic-Study Safe-Harbor Rule; NTIA BEAD / RDOF Rural Fiber Grant (&gt;=25% Match, Letter-of-Credit / Performance-Bond &amp; Build-America-Buy-America) Unit-Passings Rule; FASB ASC 606-10-32-28 Multi-Element Software/Hardware Bundle Standalone-Selling-Price (SSP) Allocation &amp; ASC 340-40 Commission Amortization Rule; Multi-State Corporate Income-Tax Market-Based Sourcing, Joyce/Finnigan Unitary Apportionment &amp; Wayfair Economic-Nexus Exposure Rule. Submit: Annual Bundled Ucaas Rev (USD), Fcc Usf Contribution Factor, Traffic Study Interstate (%), Bead Total Project Capex (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, FCC 499 USF &amp; BEAD Fiber, Statutory Derivations.</td></tr><tr><td><code>BI-132</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-132-studio-slate-ultimates-asc-926-amortization-guild-waterfall/"><strong>Studio Slate Ultimates, ASC 926 Amortization, Guild Waterfall &amp; Film-Tax-Credit Borrowing Base</strong></a><br/><small style="color:#9fb0d9;">FASB ASC 926-20 (ASU 2019-02) — Studio Slate Ultimates, ASC 926 Amortization, Guild Waterfall &amp; Film-Tax-Credit Borrowing Base</small></td><td>FASB ASC 926-20 (ASU 2019-02) / SAG-AFTRA-WGA-DGA Residuals / Post-OBBBA IRC Sec. 181<br/><small style="color:#9fb0d9;">FASB ASC 926-20 (ASU 2019-02) / SAG-AFTRA-WGA-DGA Residuals / Post-OBBBA IRC Sec. 181</small></td><td>Evaluates FASB ASC 926-20 Film &amp; Streaming Content Individual-Film-Forecast-Computation (IFFC) Amortization, Guild Residuals &amp; IRC Sec. 181 Rule; IRC Sec. 6418 Transferable Tax-Credit Cash Sale Discount, Tax-Insurance Indemnity &amp; Tax-Exempt Income Treatment Rule; FASB ASC 830 Foreign-Currency Functional-Currency Translation (CTA OCI) vs. Remeasurement (P&amp;L) &amp; Hyperinflation (&gt;=100% 3-Year CPI) Rule; ILPA Model LPA Whole-Fund (European) vs. Deal-by-Deal Carry Waterfall, GP Catch-Up &amp; Interim Clawback Escrow Rule. Submit: Capitalized Film Cost (USD), Current Period Revenue (USD), Total Ultimate Revenue (USD), Qualified Sec181 Domestic Spend (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, ASC926 &amp; CAMA Waterfall, Statutory Derivations.</td></tr><tr><td><code>BI-133</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-133-music-catalog-net-publisher-s-share-nps-valuation/"><strong>Music Catalog Net-Publisher&#x27;s-Share (NPS) Valuation, MLC Audit &amp; Royalty ABS Model</strong></a><br/><small style="color:#9fb0d9;">17 U.S.C. Sec. 115 — Music Catalog Net-Publisher&#x27;s-Share (NPS) Valuation, MLC Audit &amp; Royalty ABS Model</small></td><td>17 U.S.C. Sec. 115 / 37 CFR Part 385 (CRB Phonorecords IV) / Kroll-S&amp;P Music ABS Criteria<br/><small style="color:#9fb0d9;">17 U.S.C. Sec. 115 / 37 CFR Part 385 (CRB Phonorecords IV) / Kroll-S&amp;P Music ABS Criteria</small></td><td>Evaluates Copyright Royalty Board (17 U.S.C. Sec. 115 / 37 CFR Part 385 — Phonorecords IV) Interactive Streaming Mechanical-Royalty Three-Prong Greater-Of Rule; IRC Sec. 7520 &amp; Sec. 2702 Zeroed-Out Grantor Retained Annuity Trust (GRAT / Walton Regs), Post-OBBBA Permanent $15M Estate Exemption (2026!) &amp; FLP Valuation Rule; FASB ASC 860-10 &amp; 11 U.S.C. Sec. 541 Receivables Securitization True-Sale Derecognition &amp; Dynamic Dilution Reserve Rule; Post-OBBBA IRC Sec. 250 FDDEI (14% Effective Export Rate, QBAI Eliminated!), Sec. 951A NCTI (90% FTC!) &amp; Sec. 59A BEAT (10.5% Rate) International Tax Rule. Submit: Dsp US Streaming Rev (USD), Dsp Record Label Tcc (USD), Monthly Portable Subscribers, Catalog Market Share (%). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, CRB Pool &amp; Catalog DCF, Statutory Derivations.</td></tr><tr><td><code>BI-134</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-134-daubert-admissible-patent-reasonable-royalty-panduit-price-erosion/"><strong>Daubert-Admissible Patent Reasonable-Royalty, Panduit Price-Erosion &amp; SEP FRAND Report</strong></a><br/><small style="color:#9fb0d9;">35 U.S.C. Sec. 284 — Daubert-Admissible Patent Reasonable-Royalty, Panduit Price-Erosion &amp; SEP FRAND Report</small></td><td>35 U.S.C. Sec. 284 / Georgia-Pacific / VirnetX SSPPU / Panduit / TCL Top-Down FRAND<br/><small style="color:#9fb0d9;">35 U.S.C. Sec. 284 / Georgia-Pacific / VirnetX SSPPU / Panduit / TCL Top-Down FRAND</small></td><td>Evaluates 35 U.S.C. Sec. 284 Patent Reasonable-Royalty (Georgia-Pacific, Smallest Salable Patent-Practicing Unit SSPPU &amp; Top-Down SEP FRAND) Rule; Panduit / Grain-Processing Four-Factor Patent Lost-Profits, Market-Share Reconstruction (Mor-Flo) &amp; Price-Erosion Elasticity Rule; Post-OBBBA IRC Sec. 250 FDDEI (14% Effective Export Rate, QBAI Eliminated!), Sec. 951A NCTI (90% FTC!) &amp; Sec. 59A BEAT (10.5% Rate) International Tax Rule; FASB ASC 740-10-25-6 Uncertain Tax Position (FIN 48) Two-Step (&gt;50% More-Likely-Than-Not &amp; Cumulative-Probability Largest-Amount) Reserve Rule. Submit: Accused Units Within 6yr Lookback, Pre Notice Unmarked Units, Ssppu Base Price (USD), Aggregate Standard Royalty Cap (%). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, SSPPU FRAND &amp; Panduit, Statutory Derivations.</td></tr><tr><td><code>BI-135</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-135-nigc-mics-state-gaming-control-ggr-return-independent/"><strong>NIGC MICS / State Gaming Control GGR Return &amp; Independent Title 31 BSA/AML Testing</strong></a><br/><small style="color:#9fb0d9;">25 CFR Part 542 (NIGC MICS) — NIGC MICS / State Gaming Control GGR Return &amp; Independent Title 31 BSA/AML Testing</small></td><td>25 CFR Part 542 (NIGC MICS) / NV NGC Reg. 6 / 31 CFR Part 1021 (FinCEN Title 31)<br/><small style="color:#9fb0d9;">25 CFR Part 542 (NIGC MICS) / NV NGC Reg. 6 / 31 CFR Part 1021 (FinCEN Title 31)</small></td><td>Evaluates State Gaming Control / NIGC MICS (25 CFR Part 542) Gross Gaming Revenue (GGR), Promotional Free-Play Cap &amp; Theoretical-vs.-Actual Hold Audit Rule; FinCEN 31 CFR Part 1021 (Title 31 Bank Secrecy Act) Casino $10,000 Gaming-Day CTR Aggregation &amp; $5,000 SAR Structuring Rule; IRC Sec. 856(c)(4) Quarterly REIT 75% Real-Estate Asset Test &amp; Post-OBBBA 2026 25% Taxable-REIT-Subsidiary (TRS) Cap Rule; NAREIT White-Paper Funds From Operations (FFO) &amp; Adjusted FFO (AFFO) Lease Straight-Line Bridge Rule. Submit: Gross Casino Win (USD), Monthly Sportsbook Handle (USD), Sportsbook Hold (%), Redeemed Promo Free Play (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, GGR Hold &amp; Title31 AML, Statutory Derivations.</td></tr></tbody>
+        </table>
+        <p><a href="https://quantledgerapi.github.io/">&larr; Back to All 26 Institutional Suites</a></p>
+        
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Stateless Privacy &amp; Computational Utility Notice:</strong> All QuantLedger API and Model Context Protocol (MCP) endpoints evaluate numeric and textual inputs strictly in volatile RAM with zero caller data retention. Outputs provide deterministic accounting, financial, and statutory regulatory calculations for technical and analytical workflows and do not constitute CPA attest/assurance opinions, formal tax opinions, legal advice, or registered investment advice.</p>
+      <p>Public U.S. federal datasets (SEC EDGAR XBRL/10-K, Federal Reserve Bank of New York SOFR/EFFR, U.S. Treasury yields, Census NAICS, and SIC crosswalks) are sourced from official public-domain `.gov` feeds under 17 U.S.C. &sect; 105. &middot; <a href="https://quantledgerapi.github.io/sitemap.xml">XML Sitemap</a> &middot; <a href="https://quantledgerapi.github.io/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

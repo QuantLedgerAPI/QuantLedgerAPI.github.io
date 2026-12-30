@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="uDp-PFb8ts_xRyg3IFgnxOR0HU7_TojYzWGkc4dgoQ0" />
+  <title>Broker-Dealer FINRA FOCUS, Bank Prudential, NCUA &amp; Mortgage Servicin</title>
+  <meta name="description" content="Reference documentation for Broker-Dealer FINRA FOCUS, Bank Prudential, NCUA &amp; Mortgage Servicing Suite (6 deterministic accounting, tax, and financial API/MCP " />
+  <link rel="canonical" href="https://quantledgerapi.github.io/suites/suite-13/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Broker-Dealer FINRA FOCUS, Bank Prudential, NCUA &amp; Mortgage Servicin" />
+  <meta property="og:description" content="Reference documentation for Broker-Dealer FINRA FOCUS, Bank Prudential, NCUA &amp; Mortgage Servicing Suite (6 deterministic accounting, tax, and financial API/MCP " />
+  <meta property="og:url" content="https://quantledgerapi.github.io/suites/suite-13/" />
+  <style>
+:root {
+  --bg: #0b1020;
+  --panel: #131b33;
+  --border: #253259;
+  --text: #eef2ff;
+  --muted: #9fb0d9;
+  --accent: #4f8cff;
+  --accent-soft: rgba(79, 140, 255, 0.14);
+  --green: #34d399;
+  --code-bg: #080c18;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.62;
+}
+a { color: #7cb0ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+header.top {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 16, 32, 0.94);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand { font-weight: 700; font-size: 1.08rem; color: #fff; letter-spacing: -0.01em; }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: #fff;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.hero { padding: 44px 0 28px; border-bottom: 1px solid var(--border); }
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #93bcff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+h1 { font-size: 2.05rem; line-height: 1.22; margin: 0 0 14px; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+h3 { font-size: 1.06rem; margin: 20px 0 8px; color: #cfe0ff; }
+p.lead { font-size: 1.06rem; color: var(--muted); max-width: 880px; margin: 0 0 20px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin: 18px 0; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+.card code.code-pill {
+  background: var(--code-bg);
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: var(--green);
+  font-size: 0.82rem;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #dbeafe;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 22px;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--panel); color: #cfe0ff; }
+.search-box {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.98rem;
+  margin: 10px 0 18px;
+}
+footer {
+  margin-top: 52px;
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.calc-panel {
+  background: linear-gradient(180deg, #131b33 0%, #0e1529 100%);
+  border: 1px solid #35508c;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 26px 0 30px;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.calc-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #bcd0f7;
+  margin-bottom: 4px;
+}
+.calc-input {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.92rem;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 14px 0;
+}
+.kpi-box {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 13px;
+}
+.kpi-box .k-lbl { font-size: 0.77rem; color: var(--muted); margin-bottom: 4px; }
+.kpi-box .k-val { font-size: 1.08rem; font-weight: 700; color: var(--green); word-break: break-word; }
+.xlsx-box {
+  background: rgba(52, 211, 153, 0.07);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-top: 16px;
+}
+.btn.green { background: #10b981; border-color: #10b981; color: #04130d; font-weight: 700; cursor: pointer; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Broker-Dealer FINRA FOCUS, Bank Prudential, NCUA & Mortgage Servicing Suite", "url": "https://quantledgerapi.github.io/suites/suite-13/"}</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="https://quantledgerapi.github.io/">QuantLedger API &amp; MCP Docs <span style="color:#9fb0d9;font-weight:400;font-size:0.84rem;">v3.2.2</span></a>
+      <nav class="nav-links">
+        <a href="https://quantledgerapi.github.io/#engines">All Engines</a>
+        <a href="https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/">QuickBooks &amp; Xero</a>
+        <a href="https://quantledgerapi.github.io/us-kyb-ofac-sanctions-screener/">US KYB &amp; OFAC</a>
+        <a href="https://quantledgerapi.github.io/sec-form-d-private-fundraising-leads/">SEC Form D Leads</a>
+        <a href="https://quantledgerapi.github.io/dol-form-5500-erisa-401k-audit-screener/">DOL Form 5500 Audit</a>
+        <a href="https://quantledgerapi.github.io/google-sheets-excel-formulas-and-n8n/">Sheets/Excel &amp; n8n</a>
+        <a href="https://quantledgerapi.github.io/sec-edgar-10k-xbrl-covenants/">SEC 10-K API</a>
+        <a href="https://github.com/QuantLedgerAPI/quantledger-mcp">GitHub MCP</a>
+        <a href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Apify Store</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Get Free API Key</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+        <section class="hero">
+          <span class="badge">SUITE-13</span>
+          <h1>Broker-Dealer FINRA FOCUS, Bank Prudential, NCUA &amp; Mortgage Servicing Suite — API &amp; MCP Calculators</h1>
+          <p class="lead">Deterministic pure-Python &amp; NumPy statutory and financial calculation engines calibrated across all 57 US jurisdictions.</p>
+        </section>
+        <table>
+          <thead><tr><th>Code</th><th>Engine Reference</th><th>Governing Authorities</th><th>Calculation Scope</th></tr></thead>
+          <tbody><tr><td><code>BI-86</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-86-finra-focus-part-ii-iia-net-capital-exhibit/"><strong>FINRA FOCUS Part II / IIA Net Capital &amp; Exhibit A Customer Reserve Package</strong></a><br/><small style="color:#9fb0d9;">17 CFR Sec. 240.15c3-1 &amp; 240.15c3-3 — FINRA FOCUS Part II / IIA Net Capital &amp; Exhibit A Customer Reserve Package</small></td><td>17 CFR Sec. 240.15c3-1 &amp; 240.15c3-3 / FINRA Rule 4110 / PCAOB AT No. 1 &amp; 2<br/><small style="color:#9fb0d9;">17 CFR Sec. 240.15c3-1 &amp; 240.15c3-3 / FINRA Rule 4110 / PCAOB AT No. 1 &amp; 2</small></td><td>Evaluates SEC Rule 15c3-1 (17 CFR Sec. 240.15c3-1) Broker-Dealer FOCUS Net-Capital, Non-Allowable Asset &amp; Haircut Rule; SEC Rule 15c3-3 (17 CFR Sec. 240.15c3-3 Exhibit A) Customer Protection Reserve Bank Account Formula; Basel III Liquidity Coverage Ratio (LCR &gt;= 100%) &amp; Net Stable Funding Ratio (NSFR &gt;= 100%) Rule; SEC Advisers Act Rule 206(4)-2 Custody Audit Gate &amp; Rule 205-3 Qualified-Client (2026: $1.4M AUM / $2.7M Net Worth) Rule. Submit: GAAP Ownership Equity (USD), Appendix D Subordinated Debt (USD), Nonallowable Fixed And Unsecured (USD), Proprietary Ready Market Equity (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, FOCUS 15c31 &amp; 15c33, Statutory Derivations.</td></tr><tr><td><code>BI-87</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-87-ffiec-031-041-call-report-capital-uninsured-deposit/"><strong>FFIEC 031/041 Call Report Capital, Uninsured-Deposit LCR &amp; CRE Stress Dossier</strong></a><br/><small style="color:#9fb0d9;">12 CFR Part 3 — FFIEC 031/041 Call Report Capital, Uninsured-Deposit LCR &amp; CRE Stress Dossier</small></td><td>12 CFR Part 3/217/324 / Interagency CRE Guidance SR 07-1 / SEC Rule 206(4)-2 Custodian Diligence<br/><small style="color:#9fb0d9;">12 CFR Part 3/217/324 / Interagency CRE Guidance SR 07-1 / SEC Rule 206(4)-2 Custodian Diligence</small></td><td>Evaluates FDIC / OCC / Fed Call Report RC-R Well-Capitalized PCA Tiers, Uninsured-Deposit Liquidity &amp; ASC 326 CECL Coverage Rule; Basel III Liquidity Coverage Ratio (LCR &gt;= 100%) &amp; Net Stable Funding Ratio (NSFR &gt;= 100%) Rule; Interagency CRE Concentration Guidance (100% C&amp;D / 300% Total Non-Owner-Occupied CRE to Capital) &amp; Debt-Yield Stress Rule; SEC Advisers Act Rule 206(4)-2 Custody Audit Gate &amp; Rule 205-3 Qualified-Client (2026: $1.4M AUM / $2.7M Net Worth) Rule. Submit: GAAP Common Equity (USD), Goodwill And Dta Deductions (USD), Risk Weighted Assets (USD), Unrecognized Htm And Optout Afs Loss (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, Call Report RCR &amp; LCR, Statutory Derivations.</td></tr><tr><td><code>BI-88</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-88-asc-326-cecl-reserve-workpaper-sr-11-7/"><strong>ASC 326 CECL Reserve Workpaper &amp; SR 11-7 Independent Model Validation</strong></a><br/><small style="color:#9fb0d9;">FASB ASC 326 — ASC 326 CECL Reserve Workpaper &amp; SR 11-7 Independent Model Validation</small></td><td>FASB ASC 326 / OCC SR 11-7 (Fed SR 11-7 / FDIC FIL-22-2017)<br/><small style="color:#9fb0d9;">FASB ASC 326 / OCC SR 11-7 (Fed SR 11-7 / FDIC FIL-22-2017)</small></td><td>Evaluates FDIC / OCC / Fed Call Report RC-R Well-Capitalized PCA Tiers, Uninsured-Deposit Liquidity &amp; ASC 326 CECL Coverage Rule; NCUA 12 CFR Part 702 Credit-Union Net-Worth PCA (&gt;=7.0% / CCULR &gt;=9.0%) &amp; +/-300 bps NEV Supervisory Test; Interagency CRE Concentration Guidance (100% C&amp;D / 300% Total Non-Owner-Occupied CRE to Capital) &amp; Debt-Yield Stress Rule; Investment Company Act Sec. 18 / Sec. 61 (15 U.S.C. Sec. 80a-60) BDC 150%/200% Asset-Coverage &amp;IRC Sec. 851 RIC Diversification Rule. Submit: Held For Investment Loans (USD), Rs 8q Weighted Loss Rate, Mean Reversion Remaining Life Rate, Asc326 Qualitative Overlay (bps). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, CECL &amp; SR117 Validation, Statutory Derivations.</td></tr><tr><td><code>BI-89</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-89-ncua-5300-pca-capital-supervisory-net-economic-value/"><strong>NCUA 5300 PCA Capital &amp; Supervisory Net Economic Value (NEV) ALCO Report</strong></a><br/><small style="color:#9fb0d9;">12 CFR Part 702 (NCUA PCA &amp; CCULR) — NCUA 5300 PCA Capital &amp; Supervisory Net Economic Value (NEV) ALCO Report</small></td><td>12 CFR Part 702 (NCUA PCA &amp; CCULR) / NCUA NEV Supervisory Test<br/><small style="color:#9fb0d9;">12 CFR Part 702 (NCUA PCA &amp; CCULR) / NCUA NEV Supervisory Test</small></td><td>Evaluates NCUA 12 CFR Part 702 Credit-Union Net-Worth PCA (&gt;=7.0% / CCULR &gt;=9.0%) &amp; +/-300 bps NEV Supervisory Test; TILA Regulation Z (12 CFR Sec. 1026.22 / Appendix J) Actuarial APR Tolerance (+/-12.5 bps) &amp; QM Points-and-Fees Cap Rule; ECOA Regulation B (12 CFR Part 1002) &amp; HMDA Fair-Lending Approval-Odds, Pricing-Spread &amp; Adverse-Action Audit Rule; FASB ASC 860-50 Mortgage Servicing Rights (MSR) Stratified Fair-Value / Impairment &amp; Float Valuation Rule. Submit: Cu Quarter End Assets (USD), Retained Earnings And SEC Cap (USD), Non Maturity Regular Shares (USD), Share Certificates And Fhlb (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, NCUA 5300 &amp; NEV Stress, Statutory Derivations.</td></tr><tr><td><code>BI-90</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-90-mbfrf-quarterly-seller-servicer-capital-liquidity-gnma-rbcr/"><strong>MBFRF Quarterly Seller/Servicer Capital, Liquidity, GNMA RBCR &amp; MSR Valuation</strong></a><br/><small style="color:#9fb0d9;">FHFA Seller — MBFRF Quarterly Seller/Servicer Capital, Liquidity, GNMA RBCR &amp; MSR Valuation</small></td><td>FHFA Seller/Servicer Eligibility 2.0 / Ginnie Mae MBS Guide Ch. 3 (6% RBCR) / FASB ASC 860-50<br/><small style="color:#9fb0d9;">FHFA Seller/Servicer Eligibility 2.0 / Ginnie Mae MBS Guide Ch. 3 (6% RBCR) / FASB ASC 860-50</small></td><td>Evaluates FASB ASC 860-50 Mortgage Servicing Rights (MSR) Stratified Fair-Value / Impairment &amp; Float Valuation Rule; FHFA / Fannie / Freddie &amp; Ginnie Mae Nonbank Seller/Servicer Minimum Net-Worth, Liquidity &amp; Risk-Based Capital Rule; TILA Regulation Z (12 CFR Sec. 1026.22 / Appendix J) Actuarial APR Tolerance (+/-12.5 bps) &amp; QM Points-and-Fees Cap Rule; FASB ASC 860-10 &amp; 11 U.S.C. Sec. 541 Receivables Securitization True-Sale Derecognition &amp; Dynamic Dilution Reserve Rule. Submit: Gse Fannie Freddie Upb (USD), Ginnie Mae Fha Va Upb (USD), Imb GAAP Shareholders Equity (USD), Goodwill And Affiliate Receivables (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, MSR &amp; GNMA Eligibility, Statutory Derivations.</td></tr><tr><td><code>BI-91</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-91-interagency-fair-lending-disparate-impact-proxy-reg-z/"><strong>Interagency Fair-Lending Disparate-Impact, Proxy &amp; Reg Z APR Restitution Audit</strong></a><br/><small style="color:#9fb0d9;">12 CFR Part 1002 (Reg B) — Interagency Fair-Lending Disparate-Impact, Proxy &amp; Reg Z APR Restitution Audit</small></td><td>12 CFR Part 1002 (Reg B) / Part 1003 (HMDA) / Part 1026 Appendix J (Reg Z)<br/><small style="color:#9fb0d9;">12 CFR Part 1002 (Reg B) / Part 1003 (HMDA) / Part 1026 Appendix J (Reg Z)</small></td><td>Evaluates TILA Regulation Z (12 CFR Sec. 1026.22 / Appendix J) Actuarial APR Tolerance (+/-12.5 bps) &amp; QM Points-and-Fees Cap Rule; ECOA Regulation B (12 CFR Part 1002) &amp; HMDA Fair-Lending Approval-Odds, Pricing-Spread &amp; Adverse-Action Audit Rule; Merchant Cash Advance (MCA) True-Sale Three-Factor Recharacterization Test, State Commercial-Financing APR Disclosure (NY CFDL / CA DFPI) &amp; Criminal Usury (25% NY Penal Law Sec. 190.40) Rule; NCUA 12 CFR Part 702 Credit-Union Net-Worth PCA (&gt;=7.0% / CCULR &gt;=9.0%) &amp; +/-300 bps NEV Supervisory Test. Submit: Annual Audited Loan Volume (USD), Mean Disclosed Reg Z Apr, Contractual Note Interest Rate, Prepaid Finance Charge (%). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, ECOA &amp; Reg Z APR Audit, Statutory Derivations.</td></tr></tbody>
+        </table>
+        <p><a href="https://quantledgerapi.github.io/">&larr; Back to All 26 Institutional Suites</a></p>
+        
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Stateless Privacy &amp; Computational Utility Notice:</strong> All QuantLedger API and Model Context Protocol (MCP) endpoints evaluate numeric and textual inputs strictly in volatile RAM with zero caller data retention. Outputs provide deterministic accounting, financial, and statutory regulatory calculations for technical and analytical workflows and do not constitute CPA attest/assurance opinions, formal tax opinions, legal advice, or registered investment advice.</p>
+      <p>Public U.S. federal datasets (SEC EDGAR XBRL/10-K, Federal Reserve Bank of New York SOFR/EFFR, U.S. Treasury yields, Census NAICS, and SIC crosswalks) are sourced from official public-domain `.gov` feeds under 17 U.S.C. &sect; 105. &middot; <a href="https://quantledgerapi.github.io/sitemap.xml">XML Sitemap</a> &middot; <a href="https://quantledgerapi.github.io/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

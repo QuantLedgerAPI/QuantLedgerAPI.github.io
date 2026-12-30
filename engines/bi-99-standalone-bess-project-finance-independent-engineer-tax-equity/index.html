@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="uDp-PFb8ts_xRyg3IFgnxOR0HU7_TojYzWGkc4dgoQ0" />
+  <title>Standalone BESS Project-Finance Independent Engineer &amp; Tax-Equity Mo</title>
+  <meta name="description" content="Standalone BESS Project-Finance Independent Engineer &amp; Tax-Equity Model (BI-99 — FERC Order 841 / ERCOT-CAISO-PJM Tariffs / Post-OBBBA IRC Sec. 48E &amp; FEOC Rules" />
+  <link rel="canonical" href="https://quantledgerapi.github.io/engines/bi-99-standalone-bess-project-finance-independent-engineer-tax-equity/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Standalone BESS Project-Finance Independent Engineer &amp; Tax-Equity Mo" />
+  <meta property="og:description" content="Standalone BESS Project-Finance Independent Engineer &amp; Tax-Equity Model (BI-99 — FERC Order 841 / ERCOT-CAISO-PJM Tariffs / Post-OBBBA IRC Sec. 48E &amp; FEOC Rules" />
+  <meta property="og:url" content="https://quantledgerapi.github.io/engines/bi-99-standalone-bess-project-finance-independent-engineer-tax-equity/" />
+  <style>
+:root {
+  --bg: #0b1020;
+  --panel: #131b33;
+  --border: #253259;
+  --text: #eef2ff;
+  --muted: #9fb0d9;
+  --accent: #4f8cff;
+  --accent-soft: rgba(79, 140, 255, 0.14);
+  --green: #34d399;
+  --code-bg: #080c18;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.62;
+}
+a { color: #7cb0ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+header.top {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 16, 32, 0.94);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand { font-weight: 700; font-size: 1.08rem; color: #fff; letter-spacing: -0.01em; }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: #fff;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.hero { padding: 44px 0 28px; border-bottom: 1px solid var(--border); }
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #93bcff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+h1 { font-size: 2.05rem; line-height: 1.22; margin: 0 0 14px; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+h3 { font-size: 1.06rem; margin: 20px 0 8px; color: #cfe0ff; }
+p.lead { font-size: 1.06rem; color: var(--muted); max-width: 880px; margin: 0 0 20px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin: 18px 0; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+.card code.code-pill {
+  background: var(--code-bg);
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: var(--green);
+  font-size: 0.82rem;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #dbeafe;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 22px;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--panel); color: #cfe0ff; }
+.search-box {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.98rem;
+  margin: 10px 0 18px;
+}
+footer {
+  margin-top: 52px;
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.calc-panel {
+  background: linear-gradient(180deg, #131b33 0%, #0e1529 100%);
+  border: 1px solid #35508c;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 26px 0 30px;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.calc-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #bcd0f7;
+  margin-bottom: 4px;
+}
+.calc-input {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.92rem;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 14px 0;
+}
+.kpi-box {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 13px;
+}
+.kpi-box .k-lbl { font-size: 0.77rem; color: var(--muted); margin-bottom: 4px; }
+.kpi-box .k-val { font-size: 1.08rem; font-weight: 700; color: var(--green); word-break: break-word; }
+.xlsx-box {
+  background: rgba(52, 211, 153, 0.07);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-top: 16px;
+}
+.btn.green { background: #10b981; border-color: #10b981; color: #04130d; font-weight: 700; cursor: pointer; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Standalone BESS Project-Finance Independent Engineer & Tax-Equity Model — FERC Order 841 — Standalone BESS Project-Finance Independent Engineer & Tax-Equity Model API & MCP Reference (BI-99)", "alternateName": ["Standalone BESS Project-Finance Independent Engineer & Tax-Equity Model", "FERC Order 841 — Standalone BESS Project-Finance Independent Engineer & Tax-Equity Model", "FERC Order 841", "BI-99 Workpaper & Calculator", "BESS Dispatch & 48E FEOC", "Statutory Derivations", "Scenario Sensitivity"], "keywords": "BI-99, Standalone BESS Project-Finance Independent Engineer & Tax-Equity Model, FERC Order 841 / ERCOT-CAISO-PJM Tariffs / Post-OBBBA IRC Sec. 48E & FEOC Rules, FERC Order 841, BI-99 Workpaper & Calculator, BESS Dispatch & 48E FEOC, Statutory Derivations, Scenario Sensitivity, QuantLedger, MCP Server, REST API, Calculator API", "description": "Standalone BESS Project-Finance Independent Engineer & Tax-Equity Model (BI-99 — FERC Order 841 / ERCOT-CAISO-PJM Tariffs / Post-OBBBA IRC Sec. 48E & FEOC Rules", "url": "https://quantledgerapi.github.io/engines/bi-99-standalone-bess-project-finance-independent-engineer-tax-equity/", "author": {"@type": "Organization", "name": "QuantLedger"}, "about": "FERC Order 841 / ERCOT-CAISO-PJM Tariffs / Post-OBBBA IRC Sec. 48E & FEOC Rules"}</script>
+  <script src="https://quantledgerapi.github.io/assets/calculator.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="https://quantledgerapi.github.io/">QuantLedger API &amp; MCP Docs <span style="color:#9fb0d9;font-weight:400;font-size:0.84rem;">v3.2.2</span></a>
+      <nav class="nav-links">
+        <a href="https://quantledgerapi.github.io/#engines">All Engines</a>
+        <a href="https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/">QuickBooks &amp; Xero</a>
+        <a href="https://quantledgerapi.github.io/us-kyb-ofac-sanctions-screener/">US KYB &amp; OFAC</a>
+        <a href="https://quantledgerapi.github.io/sec-form-d-private-fundraising-leads/">SEC Form D Leads</a>
+        <a href="https://quantledgerapi.github.io/dol-form-5500-erisa-401k-audit-screener/">DOL Form 5500 Audit</a>
+        <a href="https://quantledgerapi.github.io/google-sheets-excel-formulas-and-n8n/">Sheets/Excel &amp; n8n</a>
+        <a href="https://quantledgerapi.github.io/sec-edgar-10k-xbrl-covenants/">SEC 10-K API</a>
+        <a href="https://github.com/QuantLedgerAPI/quantledger-mcp">GitHub MCP</a>
+        <a href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Apify Store</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Get Free API Key</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+    <section class="hero">
+      <span class="badge">BI-99 &middot; FERC Regulated Utilities, Grid BESS Storage, Post-OBBBA Clean Energy &amp; Carbon Suite</span>
+      <h1>Standalone BESS Project-Finance Independent Engineer &amp; Tax-Equity Model — Calculator, Excel Workpaper &amp; API (BI-99)</h1>
+      <p class="lead">Evaluates ISO/RTO Nodal LMP Battery Energy Storage System (BESS) Arbitrage, Ancillary-Stack, RTE Loss &amp; Capacity-Augmentation Escrow Rule; Post-OBBBA IRC Secs. 45Y / 48E Clean Electricity PTC/ITC Eligibility, July 4, 2026 Wind/Solar Cutoff &amp; Prohibited Foreign Entity (FEOC) Material-Assistance Rule; IRC Sec. 6418 Transferable Tax-Credit Cash Sale Discount, Tax-Insurance Indemnity &amp; Tax-Exempt Income Treatment Rule; Davis-Bacon Act (40 U.S.C. Sec. 3142 &amp; 29 CFR Part 5) Certified Payroll &amp; Bona-Fide Fringe Annualization Rule. Submit: Bess Power Mw, Storage Duration Hours, Qualified 48e Storage Basis (USD), Non Pfe Material Assistance Ratio. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, BESS Dispatch &amp; 48E FEOC, Statutory Derivations. Calibrated across all 57 US States, Washington, D.C., US Territories, and Federal IRC &sect; 11 baselines in sub-millisecond deterministic Python &amp; NumPy CPU execution.</p>
+      <p><strong>Official Statutory &amp; Regulatory Workpaper Title:</strong> FERC Order 841 — Standalone BESS Project-Finance Independent Engineer &amp; Tax-Equity Model</p>
+      <p><strong>Official Agency Form / Workpaper Standard:</strong> <code>FERC Order 841 / ERCOT-CAISO-PJM Tariffs / Post-OBBBA IRC Sec. 48E &amp; FEOC Rules</code></p>
+      <p><strong>Governing Accounting, Tax &amp; Statutory Authorities:</strong> FERC Order 841 / ERCOT-CAISO-PJM Tariffs / Post-OBBBA IRC Sec. 48E &amp; FEOC Rules</p>
+      <p style="font-size:0.9rem;color:#9fb0d9;"><strong>Common Practitioner &amp; Search Aliases:</strong> Standalone BESS Project-Finance Independent Engineer &amp; Tax-Equity Model, FERC Order 841, BI-99 Workpaper &amp; Calculator, BESS Dispatch &amp; 48E FEOC, Statutory Derivations, Scenario Sensitivity</p>
+      <div class="cta-row">
+        <a class="btn green" href="#ql-calculator">Open Free Live Calculator &darr;</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Run on RapidAPI (5 Free/Mo)</a>
+        <a class="btn" href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Run on Apify Store (.xlsx + MCP)</a>
+        <a class="btn" href="https://github.com/QuantLedgerAPI/quantledger-mcp">Open-Source MCP SDK Repo</a>
+      </div>
+    </section>
+
+    
+    <section id="ql-calculator" class="calc-panel" data-engine-code="BI-99">
+      <script id="ql-default-inputs" type="application/json">{"bess_power_mw": 200, "storage_duration_hours": 4, "qualified_48e_storage_basis_usd": 248000000, "non_pfe_material_assistance_ratio": 0.64, "begin_construction_year": 2026, "sec6418_cash_price_per_dollar": 0.935, "bess_epc_covered_labor_hours": 145000, "contractor_total_annual_hours": 420000}</script>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+        <div>
+          <span class="badge" style="margin-bottom:6px;">Live Zero-Code Statutory Calculator &amp; .xlsx Builder</span>
+          <h2 style="margin:0;border:none;padding:0;">Interactive Standalone BESS Project-Finance Independent Engineer &amp; Tax-Equity Model Calculator (BI-99)</h2>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button id="ql-run-btn" type="button" class="btn green">Recalculate Statutory Preview (Free)</button>
+          <button id="ql-reset-btn" type="button" class="btn" style="cursor:pointer;">Reset Baseline</button>
+        </div>
+      </div>
+      <p style="font-size:0.9rem;color:#9fb0d9;margin:8px 0 12px;">Enter your trial-balance, schedule, or contract numbers below to verify headline statutory outputs in real time across 57 US jurisdictions (zero data stored).</p>
+
+      <div class="calc-grid">
+        <div class="calc-field">
+          <label for="ql-jurisdiction">US State / Territory Jurisdiction (57)</label>
+          <select id="ql-jurisdiction" class="calc-input"><option value="DC" selected>DC</option><option value="NY">NY</option><option value="CA">CA</option><option value="TX">TX</option><option value="FL">FL</option><option value="DE">DE</option><option value="VA">VA</option><option value="IL">IL</option><option value="MA">MA</option><option value="WA">WA</option><option value="PA">PA</option><option value="GA">GA</option><option value="NJ">NJ</option><option value="NC">NC</option><option value="OH">OH</option><option value="AK">AK</option><option value="AL">AL</option><option value="AR">AR</option><option value="AS">AS</option><option value="AZ">AZ</option><option value="CO">CO</option><option value="CT">CT</option><option value="GU">GU</option><option value="HI">HI</option><option value="IA">IA</option><option value="ID">ID</option><option value="IN">IN</option><option value="KS">KS</option><option value="KY">KY</option><option value="LA">LA</option><option value="MD">MD</option><option value="ME">ME</option><option value="MI">MI</option><option value="MN">MN</option><option value="MO">MO</option><option value="MP">MP</option><option value="MS">MS</option><option value="MT">MT</option><option value="ND">ND</option><option value="NE">NE</option><option value="NH">NH</option><option value="NM">NM</option><option value="NV">NV</option><option value="OK">OK</option><option value="OR">OR</option><option value="PR">PR</option><option value="RI">RI</option><option value="SC">SC</option><option value="SD">SD</option><option value="TN">TN</option><option value="US">US</option><option value="UT">UT</option><option value="VI">VI</option><option value="VT">VT</option><option value="WI">WI</option><option value="WV">WV</option><option value="WY">WY</option></select>
+        </div>
+        <div class="calc-field">
+          <label for="ql-naics">6-Digit NAICS or 4-Digit SIC</label>
+          <input id="ql-naics" class="calc-input" type="text" value="541211" />
+        </div>
+        <div class="calc-field"><label>Bess Power Mw</label><input class="calc-input" type="number" step="any" data-param-key="bess_power_mw" value="200" /></div><div class="calc-field"><label>Storage Duration Hours</label><input class="calc-input" type="number" step="any" data-param-key="storage_duration_hours" value="4" /></div><div class="calc-field"><label>Qualified 48e Storage Basis (USD)</label><input class="calc-input" type="number" step="any" data-param-key="qualified_48e_storage_basis_usd" value="248000000" /></div><div class="calc-field"><label>Non Pfe Material Assistance Ratio</label><input class="calc-input" type="number" step="any" data-param-key="non_pfe_material_assistance_ratio" value="0.64" /></div><div class="calc-field"><label>Begin Construction Year</label><input class="calc-input" type="number" step="any" data-param-key="begin_construction_year" value="2026" /></div><div class="calc-field"><label>Sec6418 Cash Price Per Dollar</label><input class="calc-input" type="number" step="any" data-param-key="sec6418_cash_price_per_dollar" value="0.935" /></div><div class="calc-field"><label>Bess Epc Covered Labor Hours</label><input class="calc-input" type="number" step="any" data-param-key="bess_epc_covered_labor_hours" value="145000" /></div><div class="calc-field"><label>Contractor Total Annual Hours</label><input class="calc-input" type="number" step="any" data-param-key="contractor_total_annual_hours" value="420000" /></div>
+      </div>
+
+      <details style="margin:8px 0 14px;font-size:0.86rem;color:#9fb0d9;">
+        <summary style="cursor:pointer;color:#7cb0ff;">Optional: Paste Advanced Custom Schedule / Array Overrides (JSON)</summary>
+        <textarea id="ql-custom-json" class="calc-input" rows="3" style="margin-top:8px;font-family:monospace;" placeholder='{"custom_parameter": 100000}'></textarea>
+      </details>
+
+      <div id="ql-calc-status" style="font-size:0.85rem;color:#93bcff;margin:6px 0 8px;">Showing verified Washington, D.C. baseline — edit any input and click Recalculate.</div>
+      <h3 style="margin:12px 0 8px;">Computed Headline Statutory &amp; Financial KPIs</h3>
+      <div id="ql-kpi-grid" class="kpi-grid"><div class="kpi-box"><div class="k-lbl">Study Id</div><div class="k-val">BI-99</div></div><div class="kpi-box"><div class="k-lbl">Gross 48e Itc (USD)</div><div class="k-val">$99,200,000.00</div></div><div class="kpi-box"><div class="k-lbl">Net Sec6418 Cash Proceeds (USD)</div><div class="k-val">$90,916,800.00</div></div><div class="kpi-box"><div class="k-lbl">Non Pfe Cost Ratio (%)</div><div class="k-val">64.00%</div></div><div class="kpi-box"><div class="k-lbl">Net Iso Annual Cashflow (USD)</div><div class="k-val">$39,410,936.42</div></div><div class="kpi-box"><div class="k-lbl">Dep 5yr Macrs Basis (USD)</div><div class="k-val">$198,400,000.00</div></div></div>
+
+      <div class="xlsx-box">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;">
+          <div style="flex:1;min-width:260px;">
+            <h3 style="margin:0 0 6px;color:#fff;">Download 5-Tab Formula-Linked Excel Workpaper (<code>.xlsx</code>) — <span id="ql-xlsx-price">$19.00</span></h3>
+            <p id="ql-lock-meta" style="margin:0 0 8px;font-size:0.88rem;color:#d1fae5;">Includes 5 formatted CPA/analyst tabs compiled from your exact inputs: <code>01_Executive_Summary</code>, <code>02_Statutory_Rules</code> (4 rules), <code>03_Workpaper_Schedule</code> (5 rows + <code>=SUM</code>/<code>=AVERAGE</code> formulas), <code>04_Scenario_Sensitivity</code> (<code>=C-B</code> variance formulas), and <code>05_Compliance_Audit_Flags</code> (3 threshold gates).</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;">
+              <a class="btn primary" href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Export .xlsx Workpaper on Apify ($0.35)</a>
+              <a class="btn" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Export .xlsx via RapidAPI (5 Free/Mo)</a>
+            </div>
+          </div>
+          <div id="ql-paypal-buttons" style="display:none;min-width:270px;max-width:340px;width:100%;"></div>
+        </div>
+      </div>
+    </section>
+    
+
+    <h2>1. Deterministic Statutory &amp; Regulatory Laws Executed</h2>
+    <p>Unlike prompt-only LLM skills that approximate multi-period schedules in token space, <code>BI-99</code> executes exact pure-Python and NumPy statutory rules in volatile container RAM:</p>
+    <ul><li>(1) ISO/RTO Nodal LMP Battery Energy Storage System (BESS) Arbitrage, Ancillary-Stack, RTE Loss &amp; Capacity-Augmentation Escrow Rule [FERC Order 841 (18 CFR Sec. 35.28(g)(9)) &amp; ERCOT/CAISO/PJM Wholesale Tariffs]</li><li>(2) Post-OBBBA IRC Secs. 45Y / 48E Clean Electricity PTC/ITC Eligibility, July 4, 2026 Wind/Solar Cutoff &amp; Prohibited Foreign Entity (FEOC) Material-Assistance Rule [26 U.S.C. Sec. 48E &amp; Sec. 7701(a)(51) as amended by P.L. 119-21 (OBBBA)]</li><li>(3) IRC Sec. 6418 Transferable Tax-Credit Cash Sale Discount, Tax-Insurance Indemnity &amp; Tax-Exempt Income Treatment Rule [26 U.S.C. Sec. 6418(b) Tax-Exempt Proceeds, 26 CFR Sec. 1.6418-2 &amp; IRC Sec. 50(a)]</li><li>(4) Davis-Bacon Act (40 U.S.C. Sec. 3142 &amp; 29 CFR Part 5) Certified Payroll &amp; Bona-Fide Fringe Annualization Rule [40 U.S.C. Sec. 3142, 29 CFR Sec. 5.25-5.29 &amp; IRC Sec. 48E(d)(3) / Sec. 45(b)(7)]</li></ul>
+
+    <h2>2. Input Schema &amp; Workpaper Output Schedules</h2>
+    <h3>Structured Input Datasets (<code>structured_inputs</code>)</h3>
+    <table><thead><tr><th>Input Slot</th><th>Dataset / Trial-Balance Schedule</th><th>Accepted Format</th></tr></thead><tbody><tr><td><code>S1</code></td><td>Trial Balance &amp; General Ledger Detail (BESS Dispatch &amp; 48E FEOC)</td><td>Structured JSON object/array or CSV text</td></tr><tr><td><code>S2</code></td><td>Primary Governing Schedules &amp; Contracts (FERC Order 841)</td><td>Structured JSON object/array or CSV text</td></tr><tr><td><code>S3</code></td><td>Prior-Period Tax, Regulatory or External Audit Filings</td><td>Structured JSON object/array or CSV text</td></tr><tr><td><code>S4</code></td><td>Management Forecast &amp; Covenant / Threshold Schedule</td><td>Structured JSON object/array or CSV text</td></tr></tbody></table>
+    <h3>Deterministic Output Workpaper Schedules</h3>
+    <table><thead><tr><th>Workpaper Schedule</th><th>Computed Output Schedule &amp; Tie-Out</th></tr></thead><tbody><tr><td><strong>Schedule 1</strong></td><td>Executive Summary</td></tr><tr><td><strong>Schedule 2</strong></td><td>Inputs &amp; Assumptions</td></tr><tr><td><strong>Schedule 3</strong></td><td>BESS Dispatch &amp; 48E FEOC</td></tr><tr><td><strong>Schedule 4</strong></td><td>Statutory Derivations</td></tr><tr><td><strong>Schedule 5</strong></td><td>Scenario Sensitivity</td></tr><tr><td><strong>Schedule 6</strong></td><td>Audit &amp; Compliance</td></tr></tbody></table>
+
+    <h2>3. Quick Integration — REST API (<code>cURL</code>) &amp; AI Agent MCP</h2>
+    <h3>A. Direct HTTP / REST API Call</h3>
+    <pre><code>curl -X POST &quot;https://quantledger-73-engine-financial-and-statutory-api.p.rapidapi.com/v1/suites/BI-99/compute&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -H &quot;X-RapidAPI-Key: YOUR_RAPIDAPI_KEY&quot; \
+  -H &quot;X-RapidAPI-Host: quantledger-73-engine-financial-and-statutory-api.p.rapidapi.com&quot; \
+  -d &#x27;{
+    &quot;jurisdiction&quot;: &quot;NY&quot;,
+    &quot;naics_or_sic&quot;: &quot;541211&quot;,
+    &quot;structured_inputs&quot;: {}
+  }&#x27;</code></pre>
+    <h3>B. Model Context Protocol (MCP) Tool Call</h3>
+    <pre><code>// Tool call inside Claude Desktop, Cursor, VS Code Copilot, LangGraph, or CrewAI:
+execute_institutional_math_engine({
+  &quot;engine_code&quot;: &quot;BI-99&quot;,
+  &quot;jurisdiction&quot;: &quot;DE&quot;,
+  &quot;naics_or_sic&quot;: &quot;541211&quot;,
+  &quot;structured_inputs&quot;: {}
+})</code></pre>
+
+    <p style="margin-top:28px;"><a href="https://quantledgerapi.github.io/">&larr; Back to All 167 QuantLedger Accounting, Tax &amp; SEC Engines</a></p>
+    
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Stateless Privacy &amp; Computational Utility Notice:</strong> All QuantLedger API and Model Context Protocol (MCP) endpoints evaluate numeric and textual inputs strictly in volatile RAM with zero caller data retention. Outputs provide deterministic accounting, financial, and statutory regulatory calculations for technical and analytical workflows and do not constitute CPA attest/assurance opinions, formal tax opinions, legal advice, or registered investment advice.</p>
+      <p>Public U.S. federal datasets (SEC EDGAR XBRL/10-K, Federal Reserve Bank of New York SOFR/EFFR, U.S. Treasury yields, Census NAICS, and SIC crosswalks) are sourced from official public-domain `.gov` feeds under 17 U.S.C. &sect; 105. &middot; <a href="https://quantledgerapi.github.io/sitemap.xml">XML Sitemap</a> &middot; <a href="https://quantledgerapi.github.io/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

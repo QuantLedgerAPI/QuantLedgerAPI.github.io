@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="uDp-PFb8ts_xRyg3IFgnxOR0HU7_TojYzWGkc4dgoQ0" />
+  <title>Freight Trucking (IFTA/FMCSA), Maritime (FMC), Aviation (DOT 41) &amp; R</title>
+  <meta name="description" content="Reference documentation for Freight Trucking (IFTA/FMCSA), Maritime (FMC), Aviation (DOT 41) &amp; Rail (STB) Suite (6 deterministic accounting, tax, and financial " />
+  <link rel="canonical" href="https://quantledgerapi.github.io/suites/suite-19/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Freight Trucking (IFTA/FMCSA), Maritime (FMC), Aviation (DOT 41) &amp; R" />
+  <meta property="og:description" content="Reference documentation for Freight Trucking (IFTA/FMCSA), Maritime (FMC), Aviation (DOT 41) &amp; Rail (STB) Suite (6 deterministic accounting, tax, and financial " />
+  <meta property="og:url" content="https://quantledgerapi.github.io/suites/suite-19/" />
+  <style>
+:root {
+  --bg: #0b1020;
+  --panel: #131b33;
+  --border: #253259;
+  --text: #eef2ff;
+  --muted: #9fb0d9;
+  --accent: #4f8cff;
+  --accent-soft: rgba(79, 140, 255, 0.14);
+  --green: #34d399;
+  --code-bg: #080c18;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.62;
+}
+a { color: #7cb0ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+header.top {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 16, 32, 0.94);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand { font-weight: 700; font-size: 1.08rem; color: #fff; letter-spacing: -0.01em; }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: #fff;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.hero { padding: 44px 0 28px; border-bottom: 1px solid var(--border); }
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #93bcff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+h1 { font-size: 2.05rem; line-height: 1.22; margin: 0 0 14px; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+h3 { font-size: 1.06rem; margin: 20px 0 8px; color: #cfe0ff; }
+p.lead { font-size: 1.06rem; color: var(--muted); max-width: 880px; margin: 0 0 20px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin: 18px 0; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+.card code.code-pill {
+  background: var(--code-bg);
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: var(--green);
+  font-size: 0.82rem;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #dbeafe;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 22px;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--panel); color: #cfe0ff; }
+.search-box {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.98rem;
+  margin: 10px 0 18px;
+}
+footer {
+  margin-top: 52px;
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.calc-panel {
+  background: linear-gradient(180deg, #131b33 0%, #0e1529 100%);
+  border: 1px solid #35508c;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 26px 0 30px;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.calc-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #bcd0f7;
+  margin-bottom: 4px;
+}
+.calc-input {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.92rem;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 14px 0;
+}
+.kpi-box {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 13px;
+}
+.kpi-box .k-lbl { font-size: 0.77rem; color: var(--muted); margin-bottom: 4px; }
+.kpi-box .k-val { font-size: 1.08rem; font-weight: 700; color: var(--green); word-break: break-word; }
+.xlsx-box {
+  background: rgba(52, 211, 153, 0.07);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-top: 16px;
+}
+.btn.green { background: #10b981; border-color: #10b981; color: #04130d; font-weight: 700; cursor: pointer; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Freight Trucking (IFTA/FMCSA), Maritime (FMC), Aviation (DOT 41) & Rail (STB) Suite", "url": "https://quantledgerapi.github.io/suites/suite-19/"}</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="https://quantledgerapi.github.io/">QuantLedger API &amp; MCP Docs <span style="color:#9fb0d9;font-weight:400;font-size:0.84rem;">v3.2.2</span></a>
+      <nav class="nav-links">
+        <a href="https://quantledgerapi.github.io/#engines">All Engines</a>
+        <a href="https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/">QuickBooks &amp; Xero</a>
+        <a href="https://quantledgerapi.github.io/us-kyb-ofac-sanctions-screener/">US KYB &amp; OFAC</a>
+        <a href="https://quantledgerapi.github.io/sec-form-d-private-fundraising-leads/">SEC Form D Leads</a>
+        <a href="https://quantledgerapi.github.io/dol-form-5500-erisa-401k-audit-screener/">DOL Form 5500 Audit</a>
+        <a href="https://quantledgerapi.github.io/google-sheets-excel-formulas-and-n8n/">Sheets/Excel &amp; n8n</a>
+        <a href="https://quantledgerapi.github.io/sec-edgar-10k-xbrl-covenants/">SEC 10-K API</a>
+        <a href="https://github.com/QuantLedgerAPI/quantledger-mcp">GitHub MCP</a>
+        <a href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Apify Store</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Get Free API Key</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+        <section class="hero">
+          <span class="badge">SUITE-19</span>
+          <h1>Freight Trucking (IFTA/FMCSA), Maritime (FMC), Aviation (DOT 41) &amp; Rail (STB) Suite — API &amp; MCP Calculators</h1>
+          <p class="lead">Deterministic pure-Python &amp; NumPy statutory and financial calculation engines calibrated across all 57 US jurisdictions.</p>
+        </section>
+        <table>
+          <thead><tr><th>Code</th><th>Engine Reference</th><th>Governing Authorities</th><th>Calculation Scope</th></tr></thead>
+          <tbody><tr><td><code>BI-120</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-120-quarterly-ifta-clearinghouse-return-fsc-recovery-49-cfr/"><strong>Quarterly IFTA Clearinghouse Return, FSC Recovery &amp; 49 CFR 376.12 Owner-Operator Audit</strong></a><br/><small style="color:#9fb0d9;">IFTA — Quarterly IFTA Clearinghouse Return, FSC Recovery &amp; 49 CFR 376.12 Owner-Operator Audit</small></td><td>IFTA / IRP / 49 CFR Sec. 376.12 (FMCSA Truth-in-Leasing) / EIA Diesel FSC<br/><small style="color:#9fb0d9;">IFTA / IRP / 49 CFR Sec. 376.12 (FMCSA Truth-in-Leasing) / EIA Diesel FSC</small></td><td>Evaluates International Fuel Tax Agreement (IFTA) &amp; IRP Apportioned Multi-Jurisdiction ELD Mileage &amp; Fuel-Tax Clearinghouse Rule; FMCSA Truth-in-Leasing (49 CFR Part 376.12) Owner-Operator Escrow Interest, Chargeback Transparency &amp; AB5 Independent-Contractor Audit Rule; EIA Weekly Retail On-Highway Diesel Index Fuel-Surcharge (FSC) Peg-and-Escalator &amp; Empty-Deadhead Slippage Rule; ERISA Secs. 4201-4219 (29 U.S.C. Secs. 1381-1399) Multiemployer Taft-Hartley Union Pension Withdrawal Liability &amp; 20-Year Payment Cap Rule. Submit: Total Ifta Miles, Tax Paid Pump Gallons, Loaded Billed Miles, Eia Diesel Index (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, IFTA FSC &amp; 376 Leasing, Statutory Derivations.</td></tr><tr><td><code>BI-121</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-121-fmc-46-cfr-541-d-d-fee-mitigation/"><strong>FMC 46 CFR 541 D&amp;D Fee-Mitigation Claim, York-Antwerp GA &amp; Charterparty Laytime Statement</strong></a><br/><small style="color:#9fb0d9;">46 CFR Part 541 (OSRA-2022) — FMC 46 CFR 541 D&amp;D Fee-Mitigation Claim, York-Antwerp GA &amp; Charterparty Laytime Statement</small></td><td>46 CFR Part 541 (OSRA-2022) / York-Antwerp Rules 2016 / BIMCO Laytime &amp; COGSA<br/><small style="color:#9fb0d9;">46 CFR Part 541 (OSRA-2022) / York-Antwerp Rules 2016 / BIMCO Laytime &amp; COGSA</small></td><td>Evaluates Federal Maritime Commission OSRA-2022 / 46 CFR Part 541 Ocean Container Demurrage &amp; Detention &#x27;Incentive Principle&#x27; Billing Audit Rule; York-Antwerp Rules Maritime General Average Pro-Rata Contributory Value &amp; U.S. COGSA ($500 per Package / CFU) Limitation Rule; Bulk Maritime Voyage-Charterparty Laytime, SHINC/SHEX Weather-Working-Day Demurrage (&#x27;Once on Demurrage, Always on Demurrage&#x27;) &amp; Despatch Rule; 19 U.S.C. Sec. 1673 / Sec. 2411 Customs Stacked Duty (HTS + Sec. 301/232/IEEPA + Antidumping/Countervailing AD/CVD Retrospective Margin) &amp; First-Sale Valuation Rule. Submit: Gross Dd Invoiced (USD), Late Over 30d Billed (USD), Stop Clock Unavailable (USD), Shipper Cif Cargo Value (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, FMC DD Laytime &amp; Gen Avg, Statutory Derivations.</td></tr><tr><td><code>BI-122</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-122-dot-form-41-unit-economics-filing-iata-engine/"><strong>DOT Form 41 Unit-Economics Filing &amp; IATA Engine/Airframe Lease Redelivery Schedule</strong></a><br/><small style="color:#9fb0d9;">14 CFR Part 241 (DOT Form 41) — DOT Form 41 Unit-Economics Filing &amp; IATA Engine/Airframe Lease Redelivery Schedule</small></td><td>14 CFR Part 241 (DOT Form 41) / IATA Maintenance Reserves / FASB ASC 842 Aviation<br/><small style="color:#9fb0d9;">14 CFR Part 241 (DOT Form 41) / IATA Maintenance Reserves / FASB ASC 842 Aviation</small></td><td>Evaluates IATA / Aircraft Operating-Lease Return Condition &amp; Engine Life-Limited-Part (LLP) Maintenance-Reserve Supplemental Rent Rule; U.S. DOT Bureau of Transportation Statistics Form 41 (14 CFR Part 241) RASM, CASM-Ex-Fuel &amp; Stage-Length Normalization Rule; Post-OBBBA IRC Sec. 45Z Clean Fuel Production Credit (Extended Through 2029; $1.00/Gal Unified Cap &amp; 45ZCF-GREET CI Factor) Rule; IRC Sec. 7701(h) Terminal Rental Adjustment Clause (TRAC) Commercial Fleet Lease &amp; FASB ASC 842 Residual-Guarantee Rule. Submit: Available Seat Miles, Operating Transport Revenue (USD), Operating Cost Ex Fuel (USD), Average Stage Length Miles. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, DOT41 CASM &amp; LLP Reserve, Statutory Derivations.</td></tr><tr><td><code>BI-123</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-123-surface-transportation-board-urcs-phase-iii-rate-audit/"><strong>Surface Transportation Board URCS Phase III Rate Audit &amp; Private-Railcar Mileage Credit</strong></a><br/><small style="color:#9fb0d9;">49 U.S.C. Sec. 10707 (180% R — Surface Transportation Board URCS Phase III Rate Audit &amp; Private-Railcar Mileage Credit</small></td><td>49 U.S.C. Sec. 10707 (180% R/VC) / STB URCS / 49 CFR Part 1145 Reciprocal Switching<br/><small style="color:#9fb0d9;">49 U.S.C. Sec. 10707 (180% R/VC) / STB URCS / 49 CFR Part 1145 Reciprocal Switching</small></td><td>Evaluates Surface Transportation Board (STB) 49 U.S.C. Sec. 10707 Rail Market-Dominance (180% R/VC Statutory Threshold) &amp; URCS Variable-Cost Rule; IRC Sec. 7701(h) Terminal Rental Adjustment Clause (TRAC) Commercial Fleet Lease &amp; FASB ASC 842 Residual-Guarantee Rule; EIA Weekly Retail On-Highway Diesel Index Fuel-Surcharge (FSC) Peg-and-Escalator &amp; Empty-Deadhead Slippage Rule; FASB ASC 410-20 Asset Retirement Obligation (ARO) Credit-Adjusted Risk-Free Accretion &amp; Upward/Downward Layer Revision Rule. Submit: Annual Shipped Carloads, Railroad Billed Tariff Per Car (USD), Loaded Haul Distance Miles, Net Lading Tons Per Car. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, STB URCS 180pct RVC, Statutory Derivations.</td></tr><tr><td><code>BI-124</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-124-3pl-gross-vs-net-asc-606-principal-agent/"><strong>3PL Gross-vs.-Net ASC 606 Principal/Agent, Carmack Claim &amp; Warehouse Shrink Workpaper</strong></a><br/><small style="color:#9fb0d9;">49 U.S.C. Sec. 14706 (Carmack) — 3PL Gross-vs.-Net ASC 606 Principal/Agent, Carmack Claim &amp; Warehouse Shrink Workpaper</small></td><td>49 U.S.C. Sec. 14706 (Carmack) / FMCSA BMC-84 / UCC Sec. 7-204 &amp; 7-209 / ASC 606-10-55-36<br/><small style="color:#9fb0d9;">49 U.S.C. Sec. 14706 (Carmack) / FMCSA BMC-84 / UCC Sec. 7-204 &amp; 7-209 / ASC 606-10-55-36</small></td><td>Evaluates FMCSA 49 U.S.C. Sec. 13902 / Sec. 13906 ($75,000 BMC-84 Freight-Broker Surety Bond) &amp; Carmack Amendment (49 U.S.C. Sec. 14706) Cargo Liability Rule; UCC Sec. 7-204 / Sec. 7-209 3PL Warehouseman Statutory Lien, Shrinkage Allowance &amp; Chargeback SLA Audit Rule; FASB ASC 606-10-32-28 Multi-Element Software/Hardware Bundle Standalone-Selling-Price (SSP) Allocation &amp; ASC 340-40 Commission Amortization Rule; FASB ASC 860-10 &amp; 11 U.S.C. Sec. 541 Receivables Securitization True-Sale Derecognition &amp; Dynamic Dilution Reserve Rule. Submit: Gross Shipper Billings (USD), Purchased Transportation Cost (USD), Damaged Cargo Full Actual Loss (USD), Damaged Cargo Weight Lbs. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, 3PL Carmack &amp; Shrink, Statutory Derivations.</td></tr><tr><td><code>BI-125</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-125-fleet-lease-vs-buy-trac-asc-842-post/"><strong>Fleet Lease-vs.-Buy (TRAC / ASC 842) &amp; Post-OBBBA Sec. 168(k) 100% Bonus Depreciation Model</strong></a><br/><small style="color:#9fb0d9;">IRC Sec. 7701(h) &amp; Post-OBBBA Sec. 168(k) 100% Bonus — Fleet Lease-vs.-Buy (TRAC / ASC 842) &amp; Post-OBBBA Sec. 168(k) 100% Bonus Depreciation Model</small></td><td>IRC Sec. 7701(h) &amp; Post-OBBBA Sec. 168(k) 100% Bonus / FASB ASC 842-10-30-5 / CARB LCFS<br/><small style="color:#9fb0d9;">IRC Sec. 7701(h) &amp; Post-OBBBA Sec. 168(k) 100% Bonus / FASB ASC 842-10-30-5 / CARB LCFS</small></td><td>Evaluates IRC Sec. 7701(h) Terminal Rental Adjustment Clause (TRAC) Commercial Fleet Lease &amp; FASB ASC 842 Residual-Guarantee Rule; CARB Low Carbon Fuel Standard (17 CCR Sec. 95486) CI-Benchmark Credit Generation &amp; Energy-Economy-Ratio (EER) EV/RNG Formula; International Fuel Tax Agreement (IFTA) &amp; IRP Apportioned Multi-Jurisdiction ELD Mileage &amp; Fuel-Tax Clearinghouse Rule; IRC Sec. 55 / Sec. 56A Corporate Alternative Minimum Tax (CAMT — 15% of Adjusted Financial Statement Income Above $1B 3-Yr Average) Rule. Submit: Qualified Fleet Capex (USD), Heavy Vehicles Ge55k Gvw Count, Annual Trac Lease Rental (USD), Stated Trac Residual Cap (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, TRAC ASC842 &amp; 100pct Bonus, Statutory Derivations.</td></tr></tbody>
+        </table>
+        <p><a href="https://quantledgerapi.github.io/">&larr; Back to All 26 Institutional Suites</a></p>
+        
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Stateless Privacy &amp; Computational Utility Notice:</strong> All QuantLedger API and Model Context Protocol (MCP) endpoints evaluate numeric and textual inputs strictly in volatile RAM with zero caller data retention. Outputs provide deterministic accounting, financial, and statutory regulatory calculations for technical and analytical workflows and do not constitute CPA attest/assurance opinions, formal tax opinions, legal advice, or registered investment advice.</p>
+      <p>Public U.S. federal datasets (SEC EDGAR XBRL/10-K, Federal Reserve Bank of New York SOFR/EFFR, U.S. Treasury yields, Census NAICS, and SIC crosswalks) are sourced from official public-domain `.gov` feeds under 17 U.S.C. &sect; 105. &middot; <a href="https://quantledgerapi.github.io/sitemap.xml">XML Sitemap</a> &middot; <a href="https://quantledgerapi.github.io/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

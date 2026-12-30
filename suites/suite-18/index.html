@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="uDp-PFb8ts_xRyg3IFgnxOR0HU7_TojYzWGkc4dgoQ0" />
+  <title>Healthcare CMS Cost Reports, Stark/CPOM, Pharma GTN, Biotech &amp; MedTe</title>
+  <meta name="description" content="Reference documentation for Healthcare CMS Cost Reports, Stark/CPOM, Pharma GTN, Biotech &amp; MedTech Suite (6 deterministic accounting, tax, and financial API/MCP" />
+  <link rel="canonical" href="https://quantledgerapi.github.io/suites/suite-18/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Healthcare CMS Cost Reports, Stark/CPOM, Pharma GTN, Biotech &amp; MedTe" />
+  <meta property="og:description" content="Reference documentation for Healthcare CMS Cost Reports, Stark/CPOM, Pharma GTN, Biotech &amp; MedTech Suite (6 deterministic accounting, tax, and financial API/MCP" />
+  <meta property="og:url" content="https://quantledgerapi.github.io/suites/suite-18/" />
+  <style>
+:root {
+  --bg: #0b1020;
+  --panel: #131b33;
+  --border: #253259;
+  --text: #eef2ff;
+  --muted: #9fb0d9;
+  --accent: #4f8cff;
+  --accent-soft: rgba(79, 140, 255, 0.14);
+  --green: #34d399;
+  --code-bg: #080c18;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.62;
+}
+a { color: #7cb0ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+header.top {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 16, 32, 0.94);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand { font-weight: 700; font-size: 1.08rem; color: #fff; letter-spacing: -0.01em; }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: #fff;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.hero { padding: 44px 0 28px; border-bottom: 1px solid var(--border); }
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #93bcff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+h1 { font-size: 2.05rem; line-height: 1.22; margin: 0 0 14px; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+h3 { font-size: 1.06rem; margin: 20px 0 8px; color: #cfe0ff; }
+p.lead { font-size: 1.06rem; color: var(--muted); max-width: 880px; margin: 0 0 20px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin: 18px 0; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+.card code.code-pill {
+  background: var(--code-bg);
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: var(--green);
+  font-size: 0.82rem;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #dbeafe;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 22px;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--panel); color: #cfe0ff; }
+.search-box {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.98rem;
+  margin: 10px 0 18px;
+}
+footer {
+  margin-top: 52px;
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.calc-panel {
+  background: linear-gradient(180deg, #131b33 0%, #0e1529 100%);
+  border: 1px solid #35508c;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 26px 0 30px;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.calc-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #bcd0f7;
+  margin-bottom: 4px;
+}
+.calc-input {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.92rem;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 14px 0;
+}
+.kpi-box {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 13px;
+}
+.kpi-box .k-lbl { font-size: 0.77rem; color: var(--muted); margin-bottom: 4px; }
+.kpi-box .k-val { font-size: 1.08rem; font-weight: 700; color: var(--green); word-break: break-word; }
+.xlsx-box {
+  background: rgba(52, 211, 153, 0.07);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-top: 16px;
+}
+.btn.green { background: #10b981; border-color: #10b981; color: #04130d; font-weight: 700; cursor: pointer; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Healthcare CMS Cost Reports, Stark/CPOM, Pharma GTN, Biotech & MedTech Suite", "url": "https://quantledgerapi.github.io/suites/suite-18/"}</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="https://quantledgerapi.github.io/">QuantLedger API &amp; MCP Docs <span style="color:#9fb0d9;font-weight:400;font-size:0.84rem;">v3.2.2</span></a>
+      <nav class="nav-links">
+        <a href="https://quantledgerapi.github.io/#engines">All Engines</a>
+        <a href="https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/">QuickBooks &amp; Xero</a>
+        <a href="https://quantledgerapi.github.io/us-kyb-ofac-sanctions-screener/">US KYB &amp; OFAC</a>
+        <a href="https://quantledgerapi.github.io/sec-form-d-private-fundraising-leads/">SEC Form D Leads</a>
+        <a href="https://quantledgerapi.github.io/dol-form-5500-erisa-401k-audit-screener/">DOL Form 5500 Audit</a>
+        <a href="https://quantledgerapi.github.io/google-sheets-excel-formulas-and-n8n/">Sheets/Excel &amp; n8n</a>
+        <a href="https://quantledgerapi.github.io/sec-edgar-10k-xbrl-covenants/">SEC 10-K API</a>
+        <a href="https://github.com/QuantLedgerAPI/quantledger-mcp">GitHub MCP</a>
+        <a href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Apify Store</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Get Free API Key</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+        <section class="hero">
+          <span class="badge">SUITE-18</span>
+          <h1>Healthcare CMS Cost Reports, Stark/CPOM, Pharma GTN, Biotech &amp; MedTech Suite — API &amp; MCP Calculators</h1>
+          <p class="lead">Deterministic pure-Python &amp; NumPy statutory and financial calculation engines calibrated across all 57 US jurisdictions.</p>
+        </section>
+        <table>
+          <thead><tr><th>Code</th><th>Engine Reference</th><th>Governing Authorities</th><th>Calculation Scope</th></tr></thead>
+          <tbody><tr><td><code>BI-114</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-114-cms-2552-10-worksheet-c-e-s-10/"><strong>CMS-2552-10 Worksheet C/E/S-10 Settlement, 340B Eligibility &amp; 501(r) Schedule H Package</strong></a><br/><small style="color:#9fb0d9;">42 CFR Sec. 412.106 (CMS-2552-10) — CMS-2552-10 Worksheet C/E/S-10 Settlement, 340B Eligibility &amp; 501(r) Schedule H Package</small></td><td>42 CFR Sec. 412.106 (CMS-2552-10) / 42 U.S.C. Sec. 256b (340B) / IRC Sec. 501(r) Schedule H<br/><small style="color:#9fb0d9;">42 CFR Sec. 412.106 (CMS-2552-10) / 42 U.S.C. Sec. 256b (340B) / IRC Sec. 501(r) Schedule H</small></td><td>Evaluates CMS Form 2552-10 Hospital Cost Report Worksheet C Cost-to-Charge Ratio (CCR), Worksheet S-10 Uncompensated Care &amp; DSH Disproportionate-Share Rule; IRC Sec. 501(r) &amp; IRS Form 990 Schedule H Tax-Exempt Hospital Community-Benefit, Cost-Adjusted Charity Care &amp; AGB Billing-Cap Rule; Public Health Service Act Sec. 340B (42 U.S.C. Sec. 256b) Ceiling-Price ($0.01 Penny Pricing) &amp; Medicaid Duplicate-Discount Audit Rule; Charter School &amp; Municipal 501(c)(3) Revenue-Bond Indenture DSCR (&gt;=1.10x-1.20x), Days-Cash-on-Hand (&gt;=45d) &amp; Lease-Adjusted Burden Rule. Submit: Medicare Ipps Base Payments (USD), Total Acute Patient Days, Medicare Ssi Patient Days, Medicaid Non Medicare Days. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, CMS 2552 DSH &amp; Sched H, Statutory Derivations.</td></tr><tr><td><code>BI-115</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-115-healthcare-mso-pc-fair-market-value-opinion-stark/"><strong>Healthcare MSO-PC Fair-Market-Value Opinion, Stark/EKRA Compliance &amp; VIE Consolidation</strong></a><br/><small style="color:#9fb0d9;">42 CFR Sec. 411.352-357 (Stark) — Healthcare MSO-PC Fair-Market-Value Opinion, Stark/EKRA Compliance &amp; VIE Consolidation</small></td><td>42 CFR Sec. 411.352-357 (Stark) / State CPOM Laws / 18 U.S.C. Sec. 220 (EKRA) / ASC 810<br/><small style="color:#9fb0d9;">42 CFR Sec. 411.352-357 (Stark) / State CPOM Laws / 18 U.S.C. Sec. 220 (EKRA) / ASC 810</small></td><td>Evaluates 42 CFR Sec. 411.352-411.357 Physician Self-Referral (Stark Law) Commercial-Reasonableness, wRVU Fair-Market-Value &amp; Group-Practice Productivity Pool Rule; State Corporate Practice of Medicine (CPOM) &amp; Fee-Splitting Ban MSO Management-Services-Agreement (MSA) Cost-Plus Fair-Market-Value Rule; Eliminating Kickbacks in Recovery Act (EKRA — 18 U.S.C. Sec. 220) Clinical-Lab &amp; Toxicology All-Payor Volume-Neutral Sales-Comp Rule; FASB ASC 810-10 Variable Interest Entity (VIE) Equity-at-Risk (&lt;10% Presumption) &amp; Primary-Beneficiary Consolidation Rule. Submit: Physician Fte Count, Total Annual Wrvus, Total Physician Comp Paid (USD), FMV 75th (%) Wrvu Rate (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, Stark CPOM &amp; MSO Fee FMV, Statutory Derivations.</td></tr><tr><td><code>BI-116</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-116-pharma-gross-to-net-accrual-cms-amp-best/"><strong>Pharma Gross-to-Net Accrual, CMS AMP/Best-Price &amp; HRSA 340B Duplicate-Discount Workpaper</strong></a><br/><small style="color:#9fb0d9;">FASB ASC 606-10-32 — Pharma Gross-to-Net Accrual, CMS AMP/Best-Price &amp; HRSA 340B Duplicate-Discount Workpaper</small></td><td>FASB ASC 606-10-32 / 42 U.S.C. Sec. 1396r-8 (MDRP) &amp; Sec. 256b (340B) / Part D $2,100 Cap<br/><small style="color:#9fb0d9;">FASB ASC 606-10-32 / 42 U.S.C. Sec. 1396r-8 (MDRP) &amp; Sec. 256b (340B) / Part D $2,100 Cap</small></td><td>Evaluates FASB ASC 606-10-32 Pharmaceutical Gross-to-Net (GTN) Variable-Consideration Rebate, Chargeback, Co-Pay &amp; Pipeline-Lag Accrual Rule; 42 U.S.C. Sec. 1396r-8 Medicaid Drug Rebate Program (MDRP) Average Manufacturer Price (AMP), Best-Price (23.1%) &amp; Uncapped CPI-U Penalty Rule; Public Health Service Act Sec. 340B (42 U.S.C. Sec. 256b) Ceiling-Price ($0.01 Penny Pricing) &amp; Medicaid Duplicate-Discount Audit Rule; Medicare Part D Redesigned Benefit ($2,100 2026 Out-of-Pocket Cap) Manufacturer Discount Program (10% Initial / 20% Catastrophic) Liability Rule. Submit: Quarterly Gross Wac Sales (USD), Unit Amp (USD), Commercial Best Price (USD), Baseline Amp (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, GTN AMP &amp; 340B Waterfall, Statutory Derivations.</td></tr><tr><td><code>BI-117</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-117-biotech-licensing-rnpv-fair-value-ipr-d-appraisal/"><strong>Biotech Licensing rNPV, Fair-Value IPR&amp;D Appraisal &amp; Payor HEOR Pricing Dossier</strong></a><br/><small style="color:#9fb0d9;">FASB ASC 805 — Biotech Licensing rNPV, Fair-Value IPR&amp;D Appraisal &amp; Payor HEOR Pricing Dossier</small></td><td>FASB ASC 805 / AICPA IPR&amp;D Practice Aid / IRC Sec. 45C / ICER Value Assessment Framework<br/><small style="color:#9fb0d9;">FASB ASC 805 / AICPA IPR&amp;D Practice Aid / IRC Sec. 45C / ICER Value Assessment Framework</small></td><td>Evaluates Risk-Adjusted Biotech Pipeline rNPV (Phase Transition POS), Orphan Drug Credit (IRC Sec. 45C 25%) &amp; ICER Cost-per-QALY Threshold Rule; CMS Medicare Part B Average Sales Price (ASP + 6% / Sequestration +4.3%) &amp; Inflation-Rebate (IRA Sec. 1847A(i)) Rule; 42 U.S.C. Sec. 1396r-8 Medicaid Drug Rebate Program (MDRP) Average Manufacturer Price (AMP), Best-Price (23.1%) &amp; Uncapped CPI-U Penalty Rule; Post-OBBBA IRC Sec. 250 FDDEI (14% Effective Export Rate, QBAI Eliminated!), Sec. 951A NCTI (90% FTC!) &amp; Sec. 59A BEAT (10.5% Rate) International Tax Rule. Submit: Phase2 And Phase3 Trial Cost (USD), Phase2 To Approval Pos, Peak Commercial Ebit (USD), Incremental Qaly Gain. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, Biotech R NPV &amp; ICER QALY, Statutory Derivations.</td></tr><tr><td><code>BI-118</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-118-aco-shared-savings-settlement-post-acute-snf-pdpm/"><strong>ACO Shared-Savings Settlement, Post-Acute SNF PDPM &amp; Out-of-Network IDR Arbitrage Model</strong></a><br/><small style="color:#9fb0d9;">42 CFR Part 425 (MSSP) — ACO Shared-Savings Settlement, Post-Acute SNF PDPM &amp; Out-of-Network IDR Arbitrage Model</small></td><td>42 CFR Part 425 (MSSP) / 42 CFR 413.337 (SNF PDPM) / 45 CFR Part 149 (No Surprises Act)<br/><small style="color:#9fb0d9;">42 CFR Part 425 (MSSP) / 42 CFR 413.337 (SNF PDPM) / 45 CFR Part 149 (No Surprises Act)</small></td><td>Evaluates CMS Medicare Shared Savings Program (MSSP — 42 CFR Part 425) &amp; ACO REACH Benchmark, Minimum-Savings-Rate (MSR) &amp; HCC Risk-Ratio Cap Rule; CMS Skilled Nursing Facility (SNF) Patient-Driven Payment Model (PDPM — 42 CFR Part 413) Variable Per-Diem Tapering &amp; HPRD Staffing Audit Rule; No Surprises Act (42 U.S.C. Sec. 300gg-111 / 45 CFR Part 149) Qualifying Payment Amount (QPA) Median Contracted Rate &amp; IDR Arbitration Rule; HUD Form HUD-93486 / 24 CFR Sec. 5.801 Multifamily &amp; Healthcare (221(d)(4) / 223(f) / 232) Surplus-Cash &amp; Residual-Receipts Distribution Rule. Submit: Aco Assigned Beneficiaries, Updated Benchmark Pmpy (USD), Actual Expenditure Pmpy (USD), Hcc Risk Score Growth (%). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, ACO PDPM &amp; NSA IDR Calc, Statutory Derivations.</td></tr><tr><td><code>BI-119</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-119-medical-device-warranty-recall-actuarial-reserve-cms-sunshine/"><strong>Medical-Device Warranty/Recall Actuarial Reserve &amp; CMS Sunshine Open-Payments Audit</strong></a><br/><small style="color:#9fb0d9;">21 CFR Part 820 QMSR (Effective Feb. 2, 2026) &amp; Part 806 — Medical-Device Warranty/Recall Actuarial Reserve &amp; CMS Sunshine Open-Payments Audit</small></td><td>21 CFR Part 820 QMSR (Effective Feb. 2, 2026) &amp; Part 806 / CMS Open Payments / ASC 460<br/><small style="color:#9fb0d9;">21 CFR Part 820 QMSR (Effective Feb. 2, 2026) &amp; Part 806 / CMS Open Payments / ASC 460</small></td><td>Evaluates FDA 21 CFR Part 820 (QMSR / ISO 13485:2026 Effective Feb. 2, 2026) Medical-Device Field-Action Recall &amp; FASB ASC 460 Warranty Reserve Rule; 42 U.S.C. Sec. 1320a-7h (CMS Open Payments Sunshine Act) &amp; AdvaMed/PhRMA Physician Transfer-of-Value &amp; Royalty Cap Audit Rule; FASB ASC 606-10-32-28 Multi-Element Software/Hardware Bundle Standalone-Selling-Price (SSP) Allocation &amp; ASC 340-40 Commission Amortization Rule; 42 CFR Sec. 411.352-411.357 Physician Self-Referral (Stark Law) Commercial-Reasonableness, wRVU Fair-Market-Value &amp; Group-Practice Productivity Pool Rule. Submit: Shipped Device Units, Historical Warranty Claim Rate, Part 806 Affected Lot Units, Unit Field Remediation Cost (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, Med Tech Recall &amp; Sunshine, Statutory Derivations.</td></tr></tbody>
+        </table>
+        <p><a href="https://quantledgerapi.github.io/">&larr; Back to All 26 Institutional Suites</a></p>
+        
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Stateless Privacy &amp; Computational Utility Notice:</strong> All QuantLedger API and Model Context Protocol (MCP) endpoints evaluate numeric and textual inputs strictly in volatile RAM with zero caller data retention. Outputs provide deterministic accounting, financial, and statutory regulatory calculations for technical and analytical workflows and do not constitute CPA attest/assurance opinions, formal tax opinions, legal advice, or registered investment advice.</p>
+      <p>Public U.S. federal datasets (SEC EDGAR XBRL/10-K, Federal Reserve Bank of New York SOFR/EFFR, U.S. Treasury yields, Census NAICS, and SIC crosswalks) are sourced from official public-domain `.gov` feeds under 17 U.S.C. &sect; 105. &middot; <a href="https://quantledgerapi.github.io/sitemap.xml">XML Sitemap</a> &middot; <a href="https://quantledgerapi.github.io/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

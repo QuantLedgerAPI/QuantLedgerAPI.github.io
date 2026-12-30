@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="uDp-PFb8ts_xRyg3IFgnxOR0HU7_TojYzWGkc4dgoQ0" />
+  <title>Agribusiness Grain Warehouses, USDA Trusts, Co-Ops, Crop Insurance &amp;</title>
+  <meta name="description" content="Reference documentation for Agribusiness Grain Warehouses, USDA Trusts, Co-Ops, Crop Insurance &amp; TTB Suite (5 deterministic accounting, tax, and financial API/M" />
+  <link rel="canonical" href="https://quantledgerapi.github.io/suites/suite-20/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Agribusiness Grain Warehouses, USDA Trusts, Co-Ops, Crop Insurance &amp;" />
+  <meta property="og:description" content="Reference documentation for Agribusiness Grain Warehouses, USDA Trusts, Co-Ops, Crop Insurance &amp; TTB Suite (5 deterministic accounting, tax, and financial API/M" />
+  <meta property="og:url" content="https://quantledgerapi.github.io/suites/suite-20/" />
+  <style>
+:root {
+  --bg: #0b1020;
+  --panel: #131b33;
+  --border: #253259;
+  --text: #eef2ff;
+  --muted: #9fb0d9;
+  --accent: #4f8cff;
+  --accent-soft: rgba(79, 140, 255, 0.14);
+  --green: #34d399;
+  --code-bg: #080c18;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.62;
+}
+a { color: #7cb0ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+header.top {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 16, 32, 0.94);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand { font-weight: 700; font-size: 1.08rem; color: #fff; letter-spacing: -0.01em; }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: #fff;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.hero { padding: 44px 0 28px; border-bottom: 1px solid var(--border); }
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #93bcff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+h1 { font-size: 2.05rem; line-height: 1.22; margin: 0 0 14px; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+h3 { font-size: 1.06rem; margin: 20px 0 8px; color: #cfe0ff; }
+p.lead { font-size: 1.06rem; color: var(--muted); max-width: 880px; margin: 0 0 20px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin: 18px 0; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+.card code.code-pill {
+  background: var(--code-bg);
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: var(--green);
+  font-size: 0.82rem;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #dbeafe;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 22px;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--panel); color: #cfe0ff; }
+.search-box {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.98rem;
+  margin: 10px 0 18px;
+}
+footer {
+  margin-top: 52px;
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.calc-panel {
+  background: linear-gradient(180deg, #131b33 0%, #0e1529 100%);
+  border: 1px solid #35508c;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 26px 0 30px;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.calc-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #bcd0f7;
+  margin-bottom: 4px;
+}
+.calc-input {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.92rem;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 14px 0;
+}
+.kpi-box {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 13px;
+}
+.kpi-box .k-lbl { font-size: 0.77rem; color: var(--muted); margin-bottom: 4px; }
+.kpi-box .k-val { font-size: 1.08rem; font-weight: 700; color: var(--green); word-break: break-word; }
+.xlsx-box {
+  background: rgba(52, 211, 153, 0.07);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-top: 16px;
+}
+.btn.green { background: #10b981; border-color: #10b981; color: #04130d; font-weight: 700; cursor: pointer; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Agribusiness Grain Warehouses, USDA Trusts, Co-Ops, Crop Insurance & TTB Suite", "url": "https://quantledgerapi.github.io/suites/suite-20/"}</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="https://quantledgerapi.github.io/">QuantLedger API &amp; MCP Docs <span style="color:#9fb0d9;font-weight:400;font-size:0.84rem;">v3.2.2</span></a>
+      <nav class="nav-links">
+        <a href="https://quantledgerapi.github.io/#engines">All Engines</a>
+        <a href="https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/">QuickBooks &amp; Xero</a>
+        <a href="https://quantledgerapi.github.io/us-kyb-ofac-sanctions-screener/">US KYB &amp; OFAC</a>
+        <a href="https://quantledgerapi.github.io/sec-form-d-private-fundraising-leads/">SEC Form D Leads</a>
+        <a href="https://quantledgerapi.github.io/dol-form-5500-erisa-401k-audit-screener/">DOL Form 5500 Audit</a>
+        <a href="https://quantledgerapi.github.io/google-sheets-excel-formulas-and-n8n/">Sheets/Excel &amp; n8n</a>
+        <a href="https://quantledgerapi.github.io/sec-edgar-10k-xbrl-covenants/">SEC 10-K API</a>
+        <a href="https://github.com/QuantLedgerAPI/quantledger-mcp">GitHub MCP</a>
+        <a href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Apify Store</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Get Free API Key</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+        <section class="hero">
+          <span class="badge">SUITE-20</span>
+          <h1>Agribusiness Grain Warehouses, USDA Trusts, Co-Ops, Crop Insurance &amp; TTB Suite — API &amp; MCP Calculators</h1>
+          <p class="lead">Deterministic pure-Python &amp; NumPy statutory and financial calculation engines calibrated across all 57 US jurisdictions.</p>
+        </section>
+        <table>
+          <thead><tr><th>Code</th><th>Engine Reference</th><th>Governing Authorities</th><th>Calculation Scope</th></tr></thead>
+          <tbody><tr><td><code>BI-126</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-126-usda-state-grain-warehouse-examiner-dpr-storage-bailment/"><strong>USDA / State Grain Warehouse Examiner DPR, Storage Bailment &amp; Hedge Margin Package</strong></a><br/><small style="color:#9fb0d9;">7 U.S.C. Sec. 247 (USWA) — USDA / State Grain Warehouse Examiner DPR, Storage Bailment &amp; Hedge Margin Package</small></td><td>7 U.S.C. Sec. 247 (USWA) / 7 CFR Part 735 / NGFA Trade Rules / FASB ASC 815<br/><small style="color:#9fb0d9;">7 U.S.C. Sec. 247 (USWA) / 7 CFR Part 735 / NGFA Trade Rules / FASB ASC 815</small></td><td>Evaluates U.S. Warehouse Act (7 U.S.C. Sec. 247 / 7 CFR Part 735) Grain Elevator Daily Position Record (DPR), Delayed-Price Liability &amp; Net-Worth Bonding Rule; FASB ASC 905-330 Agricultural Producer Growing-Crop Cost-Accumulation vs. Net-Realizable-Value (NRV) Market-Valuation Rule; IRC Subchapter T (26 U.S.C. Secs. 1381-1388) &amp; Sec. 199A(g) Agricultural Cooperative Patronage Dividend (&gt;=20% Cash) &amp; DPAD Pass-Through Rule; FASB ASC 860-10 &amp; 11 U.S.C. Sec. 541 Receivables Securitization True-Sale Derecognition &amp; Dynamic Dilution Reserve Rule. Submit: Licensed Capacity Bu, Measured Bin Bu, Moisture Shrink (%), Bailment Receipt Bu. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, Grain DPR &amp; Hedge Margin, Statutory Derivations.</td></tr><tr><td><code>BI-127</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-127-abl-lender-paca-psa-statutory-trust-borrowing-base/"><strong>ABL Lender PACA / PSA Statutory-Trust Borrowing-Base Reserve &amp; FSMA 204 Recall Audit</strong></a><br/><small style="color:#9fb0d9;">7 U.S.C. Secs. 196-197 (PSA) &amp; Sec. 499e(c) (PACA) — ABL Lender PACA / PSA Statutory-Trust Borrowing-Base Reserve &amp; FSMA 204 Recall Audit</small></td><td>7 U.S.C. Secs. 196-197 (PSA) &amp; Sec. 499e(c) (PACA) / 21 CFR Part 1 Subpart S (FSMA 204)<br/><small style="color:#9fb0d9;">7 U.S.C. Secs. 196-197 (PSA) &amp; Sec. 499e(c) (PACA) / 21 CFR Part 1 Subpart S (FSMA 204)</small></td><td>Evaluates USDA Packers and Stockyards Act (7 U.S.C. Secs. 196, 197 &amp; 228b) Statutory Livestock/Poultry Trust, Next-Day Prompt-Payment &amp; Bonding Rule; Perishable Agricultural Commodities Act (PACA — 7 U.S.C. Sec. 499e(c)) Floating Trust, &lt;=30-Day Credit Cap &amp; Senior ABL Carve-Out Rule; FDA FSMA Traceability Rule (21 CFR Part 1 Subpart S — Section 204) Key Data Element (KDE) Recall Scope-Isolation Rule; U.S. Trustee Chapter 11 Monthly Operating Report (UST Form 11-MOR), 28 U.S.C. Sec. 1930(a)(6) Quarterly Fee (0.4% / 0.8% up to $250k) &amp; 11 U.S.C. Sec. 1129(a)(7) Liquidation Waterfall Rule. Submit: Annual Livestock Purchases (USD), Unpaid Cash Livestock AP (USD), Paca Produce Le30d AP (USD), Produce Gt30d Written AP (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, PACA &amp; PSA ABL Carveout, Statutory Derivations.</td></tr><tr><td><code>BI-128</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-128-form-1120-c-patronage-dividend-20-cash-sec/"><strong>Form 1120-C Patronage Dividend (&gt;=20% Cash), Sec. 199A(g) &amp; 2026 FMMO Milk Pool Report</strong></a><br/><small style="color:#9fb0d9;">IRC Subchapter T &amp; Sec. 199A(g) — Form 1120-C Patronage Dividend (&gt;=20% Cash), Sec. 199A(g) &amp; 2026 FMMO Milk Pool Report</small></td><td>IRC Subchapter T &amp; Sec. 199A(g) / 7 CFR Parts 1000-1135 (2025/2026 FMMO Amendments)<br/><small style="color:#9fb0d9;">IRC Subchapter T &amp; Sec. 199A(g) / 7 CFR Parts 1000-1135 (2025/2026 FMMO Amendments)</small></td><td>Evaluates IRC Subchapter T (26 U.S.C. Secs. 1381-1388) &amp; Sec. 199A(g) Agricultural Cooperative Patronage Dividend (&gt;=20% Cash) &amp; DPAD Pass-Through Rule; USDA Federal Milk Marketing Order (7 CFR Parts 1000-1135 — 2025/2026 FMMO Modernization) Component Pricing &amp; Producer Price Differential (PPD) Rule; Farm Financial Standards Council (FFSC) Accrual-Adjusted Net Farm Income, Term-Debt Coverage &amp; Deferred-Tax Valuation Bridge; U.S. Warehouse Act (7 U.S.C. Sec. 247 / 7 CFR Part 735) Grain Elevator Daily Position Record (DPR), Delayed-Price Liability &amp; Net-Worth Bonding Rule. Submit: Patronage Net Margins (USD), Nonpatronage Income (USD), Cash Patronage Payout (%), Coop Qpai (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, Sub T 199Ag &amp; FMMO Pool, Statutory Derivations.</td></tr><tr><td><code>BI-129</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-129-farm-credit-ffsc-accrual-bridge-mpci-indemnity-floor/"><strong>Farm Credit FFSC Accrual Bridge, MPCI Indemnity Floor &amp; SGMA Water-Right Valuation</strong></a><br/><small style="color:#9fb0d9;">FFSC Financial Guidelines — Farm Credit FFSC Accrual Bridge, MPCI Indemnity Floor &amp; SGMA Water-Right Valuation</small></td><td>FFSC Financial Guidelines / 7 U.S.C. 1508 FCIC (Post-OBBBA) / Cal. SGMA &amp; IRC Sec. 180<br/><small style="color:#9fb0d9;">FFSC Financial Guidelines / 7 U.S.C. 1508 FCIC (Post-OBBBA) / Cal. SGMA &amp; IRC Sec. 180</small></td><td>Evaluates Farm Financial Standards Council (FFSC) Accrual-Adjusted Net Farm Income, Term-Debt Coverage &amp; Deferred-Tax Valuation Bridge; USDA RMA / FCIC (7 U.S.C. Sec. 1508 — Post-OBBBA Enhanced Subsidy) Revenue-Protection Crop Insurance Guarantee &amp; SRA Reinsurance Gain/Loss Rule; Western Prior-Appropriation Senior Water-Right Consumptive-Use Transfer &amp; SGMA Sustainable-Yield Groundwater Allocation Rule; IRC Sec. 180 Residual Soil-Fertility Fertilizer/Lime Deduction &amp; Sec. 175 Soil/Water Conservation (25% Gross Farm Income Cap) Allocation Rule. Submit: Irrigated Acres, Schedule F Cash Nfi (USD), Inventory Change (USD), Prepaid Input Change (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, FFSC FCIC &amp; Water Rights, Statutory Derivations.</td></tr><tr><td><code>BI-130</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-130-ttb-form-5000-24-cbma-controlled-group-audit/"><strong>TTB Form 5000.24 CBMA Controlled-Group Audit, Barrel ABL &amp; Distributor Buyout Valuation</strong></a><br/><small style="color:#9fb0d9;">IRC Secs. 5001 — TTB Form 5000.24 CBMA Controlled-Group Audit, Barrel ABL &amp; Distributor Buyout Valuation</small></td><td>IRC Secs. 5001/5041/5051 (CBMA) &amp; Sec. 263A(f)(4) / TTB 27 CFR Part 19 / State 3-Tier Acts<br/><small style="color:#9fb0d9;">IRC Secs. 5001/5041/5051 (CBMA) &amp; Sec. 263A(f)(4) / TTB 27 CFR Part 19 / State 3-Tier Acts</small></td><td>Evaluates TTB Craft Beverage Modernization Act (CBMA — IRC Secs. 5001, 5041 &amp; 5051) Tiered Spirits/Wine/Beer Excise-Tax &amp; Controlled-Group Allocation Rule; IRC Sec. 263A(f) Aging-Spirits &amp; Wine Interest-Capitalization Exemption &amp; Bulk-Whiskey Barrel Evaporation (&#x27;Angel&#x27;s Share&#x27;) Costing Rule; State Three-Tier Beer/Wine/Spirits Franchise-Law Distributor Termination Fair-Market-Value Gross-Profit Multiple Rule; FASB ASC 860-10 &amp; 11 U.S.C. Sec. 541 Receivables Securitization True-Sale Derecognition &amp; Dynamic Dilution Reserve Rule. Submit: Annual Removed Proof Gallons, Pe Controlled Group Ownership (%), Controlled Group Distilleries Count, Aged Barrel Count. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, TTB CBMA &amp; Barrel Aging, Statutory Derivations.</td></tr></tbody>
+        </table>
+        <p><a href="https://quantledgerapi.github.io/">&larr; Back to All 26 Institutional Suites</a></p>
+        
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Stateless Privacy &amp; Computational Utility Notice:</strong> All QuantLedger API and Model Context Protocol (MCP) endpoints evaluate numeric and textual inputs strictly in volatile RAM with zero caller data retention. Outputs provide deterministic accounting, financial, and statutory regulatory calculations for technical and analytical workflows and do not constitute CPA attest/assurance opinions, formal tax opinions, legal advice, or registered investment advice.</p>
+      <p>Public U.S. federal datasets (SEC EDGAR XBRL/10-K, Federal Reserve Bank of New York SOFR/EFFR, U.S. Treasury yields, Census NAICS, and SIC crosswalks) are sourced from official public-domain `.gov` feeds under 17 U.S.C. &sect; 105. &middot; <a href="https://quantledgerapi.github.io/sitemap.xml">XML Sitemap</a> &middot; <a href="https://quantledgerapi.github.io/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

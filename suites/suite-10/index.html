@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="uDp-PFb8ts_xRyg3IFgnxOR0HU7_TojYzWGkc4dgoQ0" />
+  <title>Technical FASB GAAP, ERISA, U.S. Customs &amp; Cyber Loss Suite API &amp; MC</title>
+  <meta name="description" content="Reference documentation for Technical FASB GAAP, ERISA, U.S. Customs &amp; Cyber Loss Suite (15 deterministic accounting, tax, and financial API/MCP engines)." />
+  <link rel="canonical" href="https://quantledgerapi.github.io/suites/suite-10/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Technical FASB GAAP, ERISA, U.S. Customs &amp; Cyber Loss Suite API &amp; MC" />
+  <meta property="og:description" content="Reference documentation for Technical FASB GAAP, ERISA, U.S. Customs &amp; Cyber Loss Suite (15 deterministic accounting, tax, and financial API/MCP engines)." />
+  <meta property="og:url" content="https://quantledgerapi.github.io/suites/suite-10/" />
+  <style>
+:root {
+  --bg: #0b1020;
+  --panel: #131b33;
+  --border: #253259;
+  --text: #eef2ff;
+  --muted: #9fb0d9;
+  --accent: #4f8cff;
+  --accent-soft: rgba(79, 140, 255, 0.14);
+  --green: #34d399;
+  --code-bg: #080c18;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.62;
+}
+a { color: #7cb0ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+header.top {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 16, 32, 0.94);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand { font-weight: 700; font-size: 1.08rem; color: #fff; letter-spacing: -0.01em; }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: #fff;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.hero { padding: 44px 0 28px; border-bottom: 1px solid var(--border); }
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #93bcff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+h1 { font-size: 2.05rem; line-height: 1.22; margin: 0 0 14px; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+h3 { font-size: 1.06rem; margin: 20px 0 8px; color: #cfe0ff; }
+p.lead { font-size: 1.06rem; color: var(--muted); max-width: 880px; margin: 0 0 20px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin: 18px 0; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+.card code.code-pill {
+  background: var(--code-bg);
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: var(--green);
+  font-size: 0.82rem;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #dbeafe;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 22px;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--panel); color: #cfe0ff; }
+.search-box {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.98rem;
+  margin: 10px 0 18px;
+}
+footer {
+  margin-top: 52px;
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.calc-panel {
+  background: linear-gradient(180deg, #131b33 0%, #0e1529 100%);
+  border: 1px solid #35508c;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 26px 0 30px;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.calc-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #bcd0f7;
+  margin-bottom: 4px;
+}
+.calc-input {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.92rem;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 14px 0;
+}
+.kpi-box {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 13px;
+}
+.kpi-box .k-lbl { font-size: 0.77rem; color: var(--muted); margin-bottom: 4px; }
+.kpi-box .k-val { font-size: 1.08rem; font-weight: 700; color: var(--green); word-break: break-word; }
+.xlsx-box {
+  background: rgba(52, 211, 153, 0.07);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-top: 16px;
+}
+.btn.green { background: #10b981; border-color: #10b981; color: #04130d; font-weight: 700; cursor: pointer; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Technical FASB GAAP, ERISA, U.S. Customs & Cyber Loss Suite", "url": "https://quantledgerapi.github.io/suites/suite-10/"}</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="https://quantledgerapi.github.io/">QuantLedger API &amp; MCP Docs <span style="color:#9fb0d9;font-weight:400;font-size:0.84rem;">v3.2.2</span></a>
+      <nav class="nav-links">
+        <a href="https://quantledgerapi.github.io/#engines">All Engines</a>
+        <a href="https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/">QuickBooks &amp; Xero</a>
+        <a href="https://quantledgerapi.github.io/us-kyb-ofac-sanctions-screener/">US KYB &amp; OFAC</a>
+        <a href="https://quantledgerapi.github.io/sec-form-d-private-fundraising-leads/">SEC Form D Leads</a>
+        <a href="https://quantledgerapi.github.io/dol-form-5500-erisa-401k-audit-screener/">DOL Form 5500 Audit</a>
+        <a href="https://quantledgerapi.github.io/google-sheets-excel-formulas-and-n8n/">Sheets/Excel &amp; n8n</a>
+        <a href="https://quantledgerapi.github.io/sec-edgar-10k-xbrl-covenants/">SEC 10-K API</a>
+        <a href="https://github.com/QuantLedgerAPI/quantledger-mcp">GitHub MCP</a>
+        <a href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Apify Store</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Get Free API Key</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+        <section class="hero">
+          <span class="badge">SUITE-10</span>
+          <h1>Technical FASB GAAP, ERISA, U.S. Customs &amp; Cyber Loss Suite — API &amp; MCP Calculators</h1>
+          <p class="lead">Deterministic pure-Python &amp; NumPy statutory and financial calculation engines calibrated across all 57 US jurisdictions.</p>
+        </section>
+        <table>
+          <thead><tr><th>Code</th><th>Engine Reference</th><th>Governing Authorities</th><th>Calculation Scope</th></tr></thead>
+          <tbody><tr><td><code>BI-59</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-59-goodwill-long-lived-asset-impairment-test-fasb-asc/"><strong>Goodwill &amp; Long-Lived Asset Impairment Test (FASB ASC 350 &amp; ASC 360 Step-Sequence)</strong></a><br/><small style="color:#9fb0d9;">FASB ASC 360-10 Undiscounted Cash-Flow Screen &amp; ASU 2017-04 (ASC 350-20) Reporting-Unit Impairment Workpaper</small></td><td>FASB ASC 350-20 (ASU 2017-04 Goodwill Impairment); FASB ASC 360-10 (Long-Lived Assets); PCAOB AS 2501 &amp; AICPA Goodwill Valuation Guide<br/><small style="color:#9fb0d9;">FASB ASC 350-20 / ASC 360-10 / PCAOB AS 2501 Impairment Valuation Schedule</small></td><td>Evaluates FASB ASC 360-10-35-17 Precedent Asset-Group Recoverability Test; FASB ASC 350-20 &amp; PCAOB AS 2501 Reporting-Unit Present-Value Test; FASB ASC 820 Level-3 Income &amp; Market Fair-Value Reconciliation; FASB ASU 2017-04 Single-Step Goodwill Write-Down &amp; IRC Sec. 197 Tax Shield. Submit: Consolidated Carrying Value, Terminal Growth Rate, Precedent Ma Multiple, Weight DCF. Excel Tabs: 01 Summary Budget Bridge, 02 ASC360 Asset Group Screen, 03 Reporting Unit DCF WACC, 04 GPC Transaction Multiples.</td></tr><tr><td><code>BI-60</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-60-stock-based-compensation-lattice-asc-718-market-vesting/"><strong>Stock-Based Compensation Lattice (ASC 718), Market-Vesting Awards &amp; Warrant/Convertible Split</strong></a><br/><small style="color:#9fb0d9;">FASB ASC 718 Binomial Lattice, Market-Condition Expense Attribution &amp; ASU 2020-06 (ASC 815-40) Workpaper</small></td><td>FASB ASC 718 (Stock Compensation); FASB ASC 815-40 (Contracts in Entity&#x27;s Own Equity); FASB ASC 470-20 (ASU 2020-06) &amp; AICPA VS 100<br/><small style="color:#9fb0d9;">FASB ASC 718 / ASC 815-40 / ASC 470-20 Equity &amp; Convertible Debt Schedule</small></td><td>Evaluates FASB ASC 718-10-55 Binomial Lattice Option Valuation &amp; SAB No. 107 Benchmark; FASB ASC 718-10-30-14 Market-Condition VWAP Award &amp; Derived Service Period; FASB ASU 2020-06 (ASC 470-20) Convertible Debt &amp; ASC 815-40 Warrant Liability; FASB ASC 718-10-35-8 Accelerated Graded-Vesting Expense Attribution. Submit: Spot Price, Strike Price, Volatility, Contractual Term Years. Excel Tabs: 01 Summary Budget Bridge, 02 CRR Binomial Option Lattice, 03 Barrier PDE Market Vesting, 04 TF Convertible Warrant Split.</td></tr><tr><td><code>BI-61</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-61-irc-section-263a-unicap-inventory-absorption-irs-form/"><strong>IRC Section 263A UNICAP Inventory Absorption &amp; IRS Form 3115 Sec. 481(a) Method-Change</strong></a><br/><small style="color:#9fb0d9;">Treas. Reg. 1.263A-1/-2/-3 Simplified Production/Resale Ratio, Mixed-Service Step-Down &amp; Form 3115 Filing</small></td><td>26 U.S.C. § 263A &amp; Treas. Reg. §§ 1.263A-1 to -3 (Final UNICAP Rules); IRC § 481(a); IRS Form 3115 &amp; Rev. Proc. 2024-23<br/><small style="color:#9fb0d9;">IRS Form 3115 (Rev. Proc. 2024-23) &amp; IRC Sec. 263A / Sec. 481(a) Schedule</small></td><td>Evaluates Treas. Reg. Sec. 1.263A-2(b) Simplified Production Method (SPM) Absorption; Treas. Reg. Sec. 1.263A-1(g)(4) Mixed-Service 90/10 De Minimis Screen; Treas. Reg. Sec. 1.263A-2(b)(4) 3-Year Historic Absorption Ratio (HAR) Election; IRS Form 3115 &amp; 26 U.S.C. Sec. 481(a) Method-Change Adjustment. Submit: Sec471 Ending Fifo Inventory. Excel Tabs: Form 3115 Summary Budget Bridge, Sec263A Additional Costs Pool, Mixed Service Step Down Matrix, SPM SRM Absorption Ratio Calc.</td></tr><tr><td><code>BI-62</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-62-debt-modification-vs-extinguishment-asc-470-50-10/"><strong>Debt Modification vs. Extinguishment (ASC 470-50 10% Cash-Flow Test) &amp; OID Schedule</strong></a><br/><small style="color:#9fb0d9;">FASB ASC 470-50-40 Lender-by-Lender 10% PV Cash-Flow Test, Third-Party Fee Treatment &amp; ASC 835 OID Workpaper</small></td><td>FASB ASC 470-50-40 (Debt Modifications &amp; Extinguishments); FASB ASC 835-30 (Effective-Interest OID); FASB ASC 470-60<br/><small style="color:#9fb0d9;">FASB ASC 470-50-40 Debt Modification &amp; ASC 835-30 Effective-Interest Schedule</small></td><td>Evaluates FASB ASC 470-50-40-10 Syndicate Lender-by-Lender 10% Cash-Flow Test; FASB ASC 835-30-35 Effective-Interest Rate (EIR) &amp; OID Accretion; FASB ASC 470-50-40-17 Lender vs. Third-Party Fee Bifurcation Rule; OCC Bulletin 2013-9 Leveraged-Lending Fixed-Charge &amp; Leverage Test. Submit: Syndicated Facility Principal, Original Eir, New Credit Spread, Old Remaining Years. Excel Tabs: 01 Summary Budget Bridge, 02 Lender 10Pct PV Cash Flow, 03 ASC835 Effective Rate OID, 04 Fee Treatment Bifurcation.</td></tr><tr><td><code>BI-63</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-63-corporate-income-tax-provision-asc-740-asu-2023/"><strong>Corporate Income Tax Provision (ASC 740), ASU 2023-09 Rate Bridge &amp; FIN 48 UTP Schedule</strong></a><br/><small style="color:#9fb0d9;">FASB ASC 740-10 Current/Deferred Provision, Valuation Allowance &amp; IRS Schedule UTP (FIN 48) Workpaper</small></td><td>FASB ASC 740-10 (Income Taxes &amp; FIN 48 UTPs); FASB ASU 2023-09 (Rate Reconciliation Disclosures); IRC §§ 163(j), 174, 382 &amp; 951A<br/><small style="color:#9fb0d9;">FASB ASC 740-10 (ASU 2023-09 ETR Footnote) &amp; IRS Form 1120 Schedule UTP</small></td><td>Evaluates FASB ASU 2023-09 (ASC 740-10-50-12) Disaggregated ETR Reconciliation; FASB ASC 740-10-30-16 Valuation Allowance &amp; 3-Year Cumulative Loss Gate; FASB ASC 740-10-25-6 (FIN 48) &amp; Schedule UTP &gt;50% Measurement Rule; 26 U.S.C. Secs. 951A &amp; 250 GILTI Inclusion &amp; 80% Foreign Tax Credit Haircut. Submit: Pre Tax Book Income, Utp Mltn Prob. Excel Tabs: 01 Summary Budget Bridge, 02 ASU2023 09 ETR Rate Bridge, 03 Temp Diff DTA DTL Rollfwd, 04 Valuation Allowance Weight.</td></tr><tr><td><code>BI-64</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-64-board-dividend-recap-spin-off-solvency-opinion-dgcl/"><strong>Board Dividend Recap &amp; Spin-Off Solvency Opinion (DGCL Sec. 170 Surplus &amp; 11 U.S.C. 548)</strong></a><br/><small style="color:#9fb0d9;">8 Del. C. Sec. 170 Fair-Value Surplus, Balance-Sheet Solvency, Capital Adequacy &amp; Cash-Flow Sufficiency Filing</small></td><td>8 Del. C. §§ 170, 172 (DGCL Statutory Surplus &amp; Board Expert Reliance); 11 U.S.C. § 548(a)(1)(B) (Constructive Fraudulent Transfer); Uniform Voidable Transactions Act (UVTA §§ 4–5)<br/><small style="color:#9fb0d9;">DGCL Sec. 170 Statutory Surplus &amp; 11 U.S.C. Sec. 548 Three-Prong Solvency Schedule</small></td><td>Evaluates 8 Del. C. Secs. 170 &amp; 172 Fair-Valuation Statutory Surplus Test; 11 U.S.C. Sec. 101(32)(A) &amp; UVTA Sec. 2 Balance-Sheet Solvency Coverage; 11 U.S.C. Sec. 548(a)(1)(B)(ii)(II) Unreasonably-Small-Capital Adequacy Test; 11 U.S.C. Sec. 548(a)(1)(B)(ii)(III) Maturing Debt-Service &amp; Revolving Liquidity Sufficiency Test. Submit: Enterprise Fair Value, Statutory Par Capital, Recap Credit Spread, Peer Sic Q75 Net Leverage. Excel Tabs: 01 Summary Budget Bridge, 02 DGCL170 Surplus Balance, 03 Downside25 Debt Headroom, 04 Peer Capital Adequacy Test.</td></tr><tr><td><code>BI-65</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-65-related-party-transaction-gp-led-continuation-fund-fairness/"><strong>Related-Party Transaction &amp; GP-Led Continuation Fund Fairness Valuation Schedule</strong></a><br/><small style="color:#9fb0d9;">8 Del. C. Sec. 144 Entire-Fairness Valuation Band, Advisers Act Sec. 206 &amp; ASC 850 Disclosure Workpaper</small></td><td>8 Del. C. § 144 (DGCL Interested-Director Safe Harbor &amp; Entire Fairness); Investment Advisers Act of 1940 § 206 (15 U.S.C. § 80b-6); AICPA VS Section 100<br/><small style="color:#9fb0d9;">DGCL Sec. 144 / SEC Advisers Act Sec. 206 / FASB ASC 850 Fairness Schedule</small></td><td>Evaluates 8 Del. C. Sec. 144(a) &amp; AICPA VS 100 Multi-Method Interquartile Fairness Corridor; 15 U.S.C. Sec. 80b-6(3) Continuation-Fund Sell-vs.-Roll LP Economic Parity; 8 Del. C. Sec. 144(a)(3) Economic Fairness &amp; Acquirer Return-on-Capital Test; FASB ASC 850 &amp; Treas. Reg. Sec. 1.482-1 Related-Party Arm&#x27;s-Length Rate Test. Submit: Proposed Transaction EV, Legacy Carry Rate, Cv Projected Gross Moic. Excel Tabs: 01 Summary Budget Bridge, 02 Valuation Convergence Band, 03 GPLed Roll Vs Sell Parity, 04 ROIC WACC Market Corridor.</td></tr><tr><td><code>BI-66</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-66-sba-7-a-504-business-acquisition-valuation-1/"><strong>SBA 7(a) &amp; 504 Business Acquisition Valuation &amp; 1.15x DSCR Loan Sizing (SOP 50 10 7.1)</strong></a><br/><small style="color:#9fb0d9;">SBA SOP 50 10 7.1 Change-of-Ownership Qualified-Source Valuation, Buyer Equity &amp; 1.15x DSCR Workpaper</small></td><td>SBA Standard Operating Procedure (SOP) 50 10 7.1 (Change-of-Ownership &gt;$250,000 Qualified Source Valuation Rules); 13 CFR Part 120; AICPA VS Section 100<br/><small style="color:#9fb0d9;">SBA SOP 50 10 7.1 Change-of-Ownership Valuation &amp; 7(a) Debt-Sizing Schedule</small></td><td>Evaluates SBA SOP 50 10 7.1 &amp; AICPA VS 100 Form 4506-C Reconciled MVIC Valuation; 13 CFR Sec. 120.150 &amp; SBA SOP 50 10 7.1 10-Year 7(a) DSCR Floor (&gt;= 1.15x); IRS Rev. Rul. 59-60 Sec. 4 Comparable NAICS Closed-Transaction Corridor; SBA SOP 50 10 7.1 Change-of-Ownership 10% Equity Injection &amp; 24-Mo Standby Cap. Submit: Proposed Purchase Price, Comparable Ma Median EBITDA Multiple, Sba 7a Spread. Excel Tabs: SBA Valuation Summary Bridge, SDE EBITDA Cap And DCF Weight, SBA 115x DSCR Debt Sizing, Deal Stats SIC NAICS Regression.</td></tr><tr><td><code>BI-67</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-67-asset-based-lending-abl-field-exam-collateral-ar/"><strong>Asset-Based Lending (ABL) Field-Exam Collateral, AR Ineligibles &amp; NOLV Borrowing Base</strong></a><br/><small style="color:#9fb0d9;">OCC ABL Comptroller&#x27;s Handbook AR Ineligible Waterfall, Dynamic Dilution &amp; Inventory NOLV Cap Schedule</small></td><td>OCC Comptroller&#x27;s Handbook: Asset-Based Lending; Uniform Commercial Code (UCC) Article 9 Secured Transactions; AICPA CS Section 100<br/><small style="color:#9fb0d9;">OCC Asset-Based Lending Field-Examination &amp; UCC Article 9 Borrowing-Base Cert</small></td><td>Evaluates OCC ABL Handbook &amp; UCC Art. 9 Net-Eligible Accounts Receivable Waterfall; OCC ABL Field-Exam 2-for-1 Non-Cash AR Dilution Advance Haircut; OCC ABL Lesser-of-65%-Cost-or-85%-NOLV Inventory Cap &amp; PACA/Landlord Reserves; UCC Sec. 9-104 Deposit-Account Control (DACA) &amp; Springing Cash-Dominion Gate. Submit: Gross Accounts Receivable, Trailing 12m AR Dilution (%), Appraised Nolv (%). Excel Tabs: 01 Summary Budget Bridge, 02 AR 85Pct Ineligible Matrix, 03 Dynamic Dilution Reserve, 04 Inventory NOLV GMROI Cap.</td></tr><tr><td><code>BI-68</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-68-erisa-408-b-2-401-k-recordkeeping-fee/"><strong>ERISA 408(b)(2) 401(k) Recordkeeping Fee Benchmark &amp; CAA 2021 Health-Plan RxDC Audit</strong></a><br/><small style="color:#9fb0d9;">29 U.S.C. Sec. 1108(b)(2) Form 5500 Per-Participant Fee Benchmark, 12b-1 Share-Class &amp; PBM Spread Schedule</small></td><td>ERISA §§ 404(a)(1)(A) &amp; 408(b)(2) (29 U.S.C. §§ 1104, 1108(b)(2)); 29 CFR § 2550.408b-2; Consolidated Appropriations Act, 2021 (CAA 2021) § 202<br/><small style="color:#9fb0d9;">DOL Form 5500 Schedule C / ERISA Sec. 408(b)(2) / CAA 2021 Sec. 202 RxDC</small></td><td>Evaluates 29 CFR Sec. 2550.408b-2 &amp; Form 5500 Schedule C All-In Recordkeeping Fee Test; 29 U.S.C. Sec. 1104(a)(1)(A) Continuing Duty-to-Monitor Institutional Share-Class Test; 42 U.S.C. Sec. 300gg-115 (CAA 2021 RxDC) CMS NADAC Spread &amp; Retained Rebate Audit; 29 U.S.C. Sec. 1108(b)(2)(B) (CAA 2021 Sec. 202) Broker Direct &amp; Indirect Fee Reasonableness. Submit: Plan 401(k) Assets (USD), Weighted 12b1 Sub-TA Rev-Share Rate, Form 5500 Peer P50 Per Capita (USD), Current Weighted Expense Ratio. Excel Tabs: 00 Summary Budget Bridge, 01 Form 5500 Recordkeeping Bench, 02 Share Class 12b1 Drag Model, 03 PBM NADAC Spread Rebate.</td></tr><tr><td><code>BI-69</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-69-esop-annual-valuation-10-year-repurchase-liability-irc/"><strong>ESOP Annual Valuation, 10-Year Repurchase Liability &amp; IRC Sec. 409(p) Anti-Abuse Test</strong></a><br/><small style="color:#9fb0d9;">ERISA Sec. 3(18) Adequate Consideration, Sec. 409(h) Put-Option Repurchase &amp; IRC Sec. 409(p) S-Corp Filing</small></td><td>ERISA §§ 3(18) &amp; 408(e) (29 U.S.C. §§ 1002(18), 1108(e)); IRC §§ 401(a)(28), 409(h), 409(p) &amp; 4979A; Treas. Reg. § 54.4975-7(b)(8); AICPA VS Section 100<br/><small style="color:#9fb0d9;">DOL ESOP Valuation Workpaper / IRC Sec. 409(h) Repurchase &amp; Sec. 409(p) Test</small></td><td>Evaluates 29 U.S.C. Secs. 1002(18) &amp; 1108(e) Adequate Consideration FMV &amp; Put-Right DLOM Cap; 26 U.S.C. Secs. 401(a)(28)(B) &amp; 409(h) Age-55 Diversification &amp; Repurchase Obligation; 26 U.S.C. Secs. 409(p) &amp; 4979A S-Corp ESOP &lt;50% Nonallocation &amp; Synthetic Equity Test; Treas. Reg. Sec. 54.4975-7(b)(8)(i) Suspense-Account Proportional P&amp;I Share Release. Submit: ESOP Enterprise Value, Put Right DLOM (%), Total ESOP Shares, Annual Share Price Growth. Excel Tabs: 01 Summary Budget Bridge, 02 ESOP DCF Control Put DLOM, 03 10Yr Repurchase Obligation, 04 IRC409p Synthetic Equity.</td></tr><tr><td><code>BI-70</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-70-u-s-customs-first-sale-valuation-19-u/"><strong>U.S. Customs First-Sale Valuation (19 U.S.C. 1401a), Assists &amp; Duty Drawback (Sec. 1313) Calculator</strong></a><br/><small style="color:#9fb0d9;">19 U.S.C. Sec. 1401a Transaction Value / Nissho Iwai First-Sale, Statutory Assists &amp; CBP Sec. 1313(j) Filing</small></td><td>19 U.S.C. §§ 1401a (Transaction Value &amp; Assists), 1592 (Reasonable Care &amp; Prior Disclosure), 1313(j) (TFTEA Drawback); 19 CFR Parts 152 &amp; 190; Nissho Iwai, 982 F.2d 505<br/><small style="color:#9fb0d9;">CBP Entry Summary (19 U.S.C. 1401a) &amp; CBP Form 7551 Duty-Drawback Schedule</small></td><td>Evaluates 19 U.S.C. Sec. 1401a(b) &amp; 19 CFR Sec. 152.103 First-Sale Export Valuation; 19 U.S.C. Sec. 1401a(b)(1) Dutiable Assists &amp; Royalties Net of CIF Freight; 19 U.S.C. Sec. 1313(j)(2) &amp; 19 CFR Part 190 TFTEA 99% Substitution Drawback; 19 U.S.C. Sec. 4531 &amp; 19 CFR Part 182 USMCA Regional Value Content (RVC). Submit: Annual Entered Import Value, Blended HTSUS And Sec301 Duty Rate, Trading Company Markup (%), HTSUS 8-Digit Lesser Of Cap Ratio. Excel Tabs: CBP Tariff Mitigation Bridge, Nissho Iwai First Sale Deduction, Sec1401a Assists Royalty Add, Sec1313j Duty Drawback Claim.</td></tr><tr><td><code>BI-71</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-71-export-control-ear-10-25-de-minimis-foreign/"><strong>Export Control EAR 10%/25% De Minimis Foreign Content &amp; OFAC 50%-Rule Ownership Audit</strong></a><br/><small style="color:#9fb0d9;">15 CFR Sec. 734.4 EAR De Minimis BOM, 22 CFR 120.31 ITAR See-Through &amp; 31 CFR OFAC 50% Aggregation Filing</small></td><td>15 CFR § 734.4 &amp; Part 734 Supp. No. 2 (BIS EAR De Minimis); 22 CFR Parts 120–130 (DDTC ITAR See-Through Rule); 31 CFR Ch. V (OFAC Revised 50%-Rule)<br/><small style="color:#9fb0d9;">BIS 15 CFR 734.4 De Minimis Report &amp; OFAC 50%-Rule Beneficial-Ownership Schedule</small></td><td>Evaluates 15 CFR Sec. 734.4 EAR De Minimis Content &amp; 22 CFR Sec. 120.31 ITAR See-Through Rule; 31 CFR Ch. V OFAC Revised 50%-Rule Multi-Tier Constructive Ownership Test; 15 CFR Sec. 764 Supp. 1 &amp; 31 CFR Pt. 501 App. A Voluntary Self-Disclosure Cap; 15 CFR Part 744 &amp; OFAC Sanctions Framework CSL Fuzzy-Match Quarantine. Submit: International Dual Use Shipments (USD), US Controlled ECCN Content FMV, Foreign Finished Assembly FMV, Destination Is E1 Or D5 Flag. Excel Tabs: Export Sanctions Exec Bridge, EAR 734 4 De Minimis BOM Calc, OFAC 50Pct Ownership Graph, Entity Fuzzy Screening Matrix.</td></tr><tr><td><code>BI-72</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-72-sec-form-8-k-item-1-05-cyber/"><strong>SEC Form 8-K Item 1.05 Cyber Materiality (4-Day Rule), FAIR Loss &amp; Insurance Tower Schedule</strong></a><br/><small style="color:#9fb0d9;">17 CFR Sec. 229.106 / Form 8-K Item 1.05 SAB No. 99 Materiality, FAIR Loss &amp; Cyber Tower Erosion Workpaper</small></td><td>SEC Regulation S-K Item 106 (17 CFR § 229.106) &amp; Form 8-K Item 1.05 (4-Business-Day Rule); SEC SAB No. 99; Open Group FAIR Standard; PCI-DSS v4.0<br/><small style="color:#9fb0d9;">SEC Form 8-K Item 1.05 / Reg S-K Item 106 / PCI-DSS v4.0 Materiality Schedule</small></td><td>Evaluates 17 CFR Sec. 229.106(b) (SEC Reg S-K Item 106) &amp; NIST SP 800-30 Cyber Risk Exposure; PCI-DSS v4.0 Reqs. 6.4.3 / 11.6.1 &amp; 16 CFR Part 314 Cardholder Breach Assessment; SEC SAB No. 99 &amp; Form 8-K Item 1.05 Quantitative (&gt;=5% PTI/Rev/Equity) &amp; Qualitative Materiality Test; FASB ASC 450-20 Loss Contingencies &amp; Cyber Tower Net Uninsured Retention. Submit: Annual Revenue, TEF Min, TEF Mode, TEF Max. Excel Tabs: 00 Summary Budget Bridge, 01 FAIR Beta PERT ALE Engine, 02 SEC 8K Item105 Materiality, 03 Cyber Insurance Tower Gap.</td></tr><tr><td><code>BI-73</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-73-corporate-treasury-uninsured-deposit-fdic-sweep-lcr-stress/"><strong>Corporate Treasury Uninsured-Deposit FDIC Sweep, LCR Stress &amp; ASC 815 Swap Effectiveness</strong></a><br/><small style="color:#9fb0d9;">12 CFR Part 330 FDIC $250k Insured Sweep, 30-Day Liquidity Coverage &amp; FASB ASC 815-20 Hedge Workpaper</small></td><td>FASB ASC 815-20 &amp; ASC 815-30 (Derivatives &amp; Hedging); ASC 820 (CVA/DVA Fair Value); 12 CFR Part 330 (FDIC Deposit Coverage); Corporate Treasury Standards<br/><small style="color:#9fb0d9;">FASB ASC 815-20 Hedge Effectiveness &amp; FDIC 12 CFR Part 330 Treasury Schedule</small></td><td>Evaluates FASB ASC 815-20-25 Cash-Flow Hedge Dollar-Offset [80%, 125%] &amp; OLS Effectiveness; 12 CFR Part 330 Uninsured Deposit Concentration (HHI) &amp; Counterparty Credit Loss; FDIC 12 CFR Sec. 330.1 $250,000 ICS/CDARS Allocation &amp; 30-Day Stress LCR Test; 17 CFR Sec. 270.2a-7 (SEC Rule 2a-7) Govt MMF Liquidity &amp; FASB ASC 305-10 &lt;=90d Gate. Submit: Corporate Operating Cash (USD), Uninsured Deposit LGD, ICS CDARS Network Member Banks, Depository ECR Yield Rate. Excel Tabs: 01 Summary Budget Bridge, 02 ASC815 Hedge Effectiveness, 03 Uninsured Deposit HHI CDS, 04 Miller Orr Cash Sweep Band.</td></tr></tbody>
+        </table>
+        <p><a href="https://quantledgerapi.github.io/">&larr; Back to All 26 Institutional Suites</a></p>
+        
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Stateless Privacy &amp; Computational Utility Notice:</strong> All QuantLedger API and Model Context Protocol (MCP) endpoints evaluate numeric and textual inputs strictly in volatile RAM with zero caller data retention. Outputs provide deterministic accounting, financial, and statutory regulatory calculations for technical and analytical workflows and do not constitute CPA attest/assurance opinions, formal tax opinions, legal advice, or registered investment advice.</p>
+      <p>Public U.S. federal datasets (SEC EDGAR XBRL/10-K, Federal Reserve Bank of New York SOFR/EFFR, U.S. Treasury yields, Census NAICS, and SIC crosswalks) are sourced from official public-domain `.gov` feeds under 17 U.S.C. &sect; 105. &middot; <a href="https://quantledgerapi.github.io/sitemap.xml">XML Sitemap</a> &middot; <a href="https://quantledgerapi.github.io/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

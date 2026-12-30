@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="uDp-PFb8ts_xRyg3IFgnxOR0HU7_TojYzWGkc4dgoQ0" />
+  <title>Insurance NAIC Statutory, Captive &amp; Actuarial Solvency Suite API &amp; M</title>
+  <meta name="description" content="Reference documentation for Insurance NAIC Statutory, Captive &amp; Actuarial Solvency Suite (6 deterministic accounting, tax, and financial API/MCP engines)." />
+  <link rel="canonical" href="https://quantledgerapi.github.io/suites/suite-12/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Insurance NAIC Statutory, Captive &amp; Actuarial Solvency Suite API &amp; M" />
+  <meta property="og:description" content="Reference documentation for Insurance NAIC Statutory, Captive &amp; Actuarial Solvency Suite (6 deterministic accounting, tax, and financial API/MCP engines)." />
+  <meta property="og:url" content="https://quantledgerapi.github.io/suites/suite-12/" />
+  <style>
+:root {
+  --bg: #0b1020;
+  --panel: #131b33;
+  --border: #253259;
+  --text: #eef2ff;
+  --muted: #9fb0d9;
+  --accent: #4f8cff;
+  --accent-soft: rgba(79, 140, 255, 0.14);
+  --green: #34d399;
+  --code-bg: #080c18;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.62;
+}
+a { color: #7cb0ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+header.top {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 16, 32, 0.94);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand { font-weight: 700; font-size: 1.08rem; color: #fff; letter-spacing: -0.01em; }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: #fff;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.hero { padding: 44px 0 28px; border-bottom: 1px solid var(--border); }
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #93bcff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+h1 { font-size: 2.05rem; line-height: 1.22; margin: 0 0 14px; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+h3 { font-size: 1.06rem; margin: 20px 0 8px; color: #cfe0ff; }
+p.lead { font-size: 1.06rem; color: var(--muted); max-width: 880px; margin: 0 0 20px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin: 18px 0; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+.card code.code-pill {
+  background: var(--code-bg);
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: var(--green);
+  font-size: 0.82rem;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #dbeafe;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 22px;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--panel); color: #cfe0ff; }
+.search-box {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.98rem;
+  margin: 10px 0 18px;
+}
+footer {
+  margin-top: 52px;
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.calc-panel {
+  background: linear-gradient(180deg, #131b33 0%, #0e1529 100%);
+  border: 1px solid #35508c;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 26px 0 30px;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.calc-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #bcd0f7;
+  margin-bottom: 4px;
+}
+.calc-input {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.92rem;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 14px 0;
+}
+.kpi-box {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 13px;
+}
+.kpi-box .k-lbl { font-size: 0.77rem; color: var(--muted); margin-bottom: 4px; }
+.kpi-box .k-val { font-size: 1.08rem; font-weight: 700; color: var(--green); word-break: break-word; }
+.xlsx-box {
+  background: rgba(52, 211, 153, 0.07);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-top: 16px;
+}
+.btn.green { background: #10b981; border-color: #10b981; color: #04130d; font-weight: 700; cursor: pointer; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Insurance NAIC Statutory, Captive & Actuarial Solvency Suite", "url": "https://quantledgerapi.github.io/suites/suite-12/"}</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="https://quantledgerapi.github.io/">QuantLedger API &amp; MCP Docs <span style="color:#9fb0d9;font-weight:400;font-size:0.84rem;">v3.2.2</span></a>
+      <nav class="nav-links">
+        <a href="https://quantledgerapi.github.io/#engines">All Engines</a>
+        <a href="https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/">QuickBooks &amp; Xero</a>
+        <a href="https://quantledgerapi.github.io/us-kyb-ofac-sanctions-screener/">US KYB &amp; OFAC</a>
+        <a href="https://quantledgerapi.github.io/sec-form-d-private-fundraising-leads/">SEC Form D Leads</a>
+        <a href="https://quantledgerapi.github.io/dol-form-5500-erisa-401k-audit-screener/">DOL Form 5500 Audit</a>
+        <a href="https://quantledgerapi.github.io/google-sheets-excel-formulas-and-n8n/">Sheets/Excel &amp; n8n</a>
+        <a href="https://quantledgerapi.github.io/sec-edgar-10k-xbrl-covenants/">SEC 10-K API</a>
+        <a href="https://github.com/QuantLedgerAPI/quantledger-mcp">GitHub MCP</a>
+        <a href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Apify Store</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Get Free API Key</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+        <section class="hero">
+          <span class="badge">SUITE-12</span>
+          <h1>Insurance NAIC Statutory, Captive &amp; Actuarial Solvency Suite — API &amp; MCP Calculators</h1>
+          <p class="lead">Deterministic pure-Python &amp; NumPy statutory and financial calculation engines calibrated across all 57 US jurisdictions.</p>
+        </section>
+        <table>
+          <thead><tr><th>Code</th><th>Engine Reference</th><th>Governing Authorities</th><th>Calculation Scope</th></tr></thead>
+          <tbody><tr><td><code>BI-80</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-80-naic-p-c-rbc-authorized-control-level-ordinary/"><strong>NAIC P&amp;C RBC Authorized-Control-Level &amp; Ordinary-Dividend Filing</strong></a><br/><small style="color:#9fb0d9;">NAIC P&amp;C RBC Instructions — NAIC P&amp;C RBC Authorized-Control-Level &amp; Ordinary-Dividend Filing</small></td><td>NAIC P&amp;C RBC Instructions / NAIC Model Act #312 &amp; #440 / SSAP No. 4-101<br/><small style="color:#9fb0d9;">NAIC P&amp;C RBC Instructions / NAIC Model Act #312 &amp; #440 / SSAP No. 4-101</small></td><td>Evaluates NAIC P&amp;C Risk-Based Capital (RBC) Square-Root Covariance &amp; Authorized-Control-Level (ACL) Rule; NAIC SSAP No. 20 / No. 25 Statutory Non-Admitted Asset Haircut &amp; Policyholders&#x27;-Surplus Bridge Rule; NAIC Credit-for-Reinsurance Model Law (#785) Unauthorized/Unrated Reinsurer Collateral &amp; Trust-Sufficiency Rule; NAIC Annual Statement Schedule P 10-Year Loss, DCC &amp; A&amp;O Triangle &amp; IRIS Ratio 11/12 Reserve-Deficiency Rule. Submit: GAAP Shareholders Equity (USD), Deferred Acquisition Costs (USD), Nonadmitted Edp And Over90 AR (USD), Unauthorized Reinsurance Recoverables (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, NAIC RBC &amp; SAP Surplus, Statutory Derivations.</td></tr><tr><td><code>BI-81</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-81-appointed-actuary-statement-of-actuarial-opinion-sao-schedule/"><strong>Appointed Actuary Statement of Actuarial Opinion (SAO) &amp; Schedule P Workpaper</strong></a><br/><small style="color:#9fb0d9;">NAIC Annual Statement Schedule P — Appointed Actuary Statement of Actuarial Opinion (SAO) &amp; Schedule P Workpaper</small></td><td>NAIC Annual Statement Schedule P / ASB ASOP No. 36 &amp; No. 43<br/><small style="color:#9fb0d9;">NAIC Annual Statement Schedule P / ASB ASOP No. 36 &amp; No. 43</small></td><td>Evaluates NAIC Annual Statement Schedule P 10-Year Loss, DCC &amp; A&amp;O Triangle &amp; IRIS Ratio 11/12 Reserve-Deficiency Rule; ASOP No. 43 &amp; ASOP No. 36 Statement of Actuarial Opinion (SAO) Reasonable-Range &amp; Materiality Standard; NAIC P&amp;C Risk-Based Capital (RBC) Square-Root Covariance &amp; Authorized-Control-Level (ACL) Rule; IRS Rev. Rul. 2002-89 / 2002-90 Captive Risk-Distribution (&gt;50% Unrelated or &gt;=12 Brother-Sister Operating Entities) &amp; FASB ASC 944 10-10 Reinsurance Transfer Rule. Submit: Sched P Case Loss Reserve (USD), Sched P Bulk Ibnr Reserve (USD), Sched P Dcc And Ao Reserve (USD), Appointed Actuary Central Est (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, Schedule P Reserve Range, Statutory Derivations.</td></tr><tr><td><code>BI-82</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-82-vm-20-principle-based-reserve-gaap-asc-944/"><strong>VM-20 Principle-Based Reserve &amp; GAAP ASC 944 LDTI Cohort Unlocking Report</strong></a><br/><small style="color:#9fb0d9;">NAIC Valuation Manual VM-20 — VM-20 Principle-Based Reserve &amp; GAAP ASC 944 LDTI Cohort Unlocking Report</small></td><td>NAIC Valuation Manual VM-20 / NAIC Life RBC / FASB ASU 2018-12 (LDTI)<br/><small style="color:#9fb0d9;">NAIC Valuation Manual VM-20 / NAIC Life RBC / FASB ASU 2018-12 (LDTI)</small></td><td>Evaluates NAIC Valuation Manual VM-20 Principle-Based Reserving (NPR / DR / SR Maximum) &amp; Life C-Factor RBC Rule; FASB ASC 944-40 Long-Duration Targeted Improvements (LDTI) Net-Premium-Ratio Cap (100%) &amp; Annual Unlocking Rule; NAIC Credit-for-Reinsurance Model Law (#785) Unauthorized/Unrated Reinsurer Collateral &amp; Trust-Sufficiency Rule; NAIC SSAP No. 20 / No. 25 Statutory Non-Admitted Asset Haircut &amp; Policyholders&#x27;-Surplus Bridge Rule. Submit: Vm20 Net Premium Reserve (USD), Vm20 Deterministic Reserve (USD), Vm20 Cte70 Scenario Reserve (USD), Ldti Cohort Pv Benefits (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, VM20 &amp; LDTI Reserve, Statutory Derivations.</td></tr><tr><td><code>BI-83</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-83-domiciliary-captive-actuarial-feasibility-irs-tax-qualification-opinio/"><strong>Domiciliary Captive Actuarial Feasibility &amp; IRS Tax-Qualification Opinion Support</strong></a><br/><small style="color:#9fb0d9;">IRC Sec. 831(b) (Rev. Proc. 2025-32) — Domiciliary Captive Actuarial Feasibility &amp; IRS Tax-Qualification Opinion Support</small></td><td>IRC Sec. 831(b) (Rev. Proc. 2025-32) / Treas. Reg. 1.6011-10 / Rev. Rul. 2002-89 &amp; 2002-90<br/><small style="color:#9fb0d9;">IRC Sec. 831(b) (Rev. Proc. 2025-32) / Treas. Reg. 1.6011-10 / Rev. Rul. 2002-89 &amp; 2002-90</small></td><td>Evaluates IRC Sec. 831(b) Micro-Captive ($2.90M 2026 Premium Cap), Loss-Ratio (&gt;=60%) &amp; Ownership-Diversification Rule; IRS Rev. Rul. 2002-89 / 2002-90 Captive Risk-Distribution (&gt;50% Unrelated or &gt;=12 Brother-Sister Operating Entities) &amp; FASB ASC 944 10-10 Reinsurance Transfer Rule; ASOP No. 43 &amp; ASOP No. 36 Statement of Actuarial Opinion (SAO) Reasonable-Range &amp; Materiality Standard; NAIC Credit-for-Reinsurance Model Law (#785) Unauthorized/Unrated Reinsurer Collateral &amp; Trust-Sufficiency Rule. Submit: Captive Net Written Premium (USD), Trailing Loss And Claim Admin Ratio, Related Heir Captive Ownership (%), Related Heir Operating Ownership (%). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, Captive Pricing &amp; 831b, Statutory Derivations.</td></tr><tr><td><code>BI-84</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-84-cas-werner-modlin-rate-filing-indication-unfair-discrimination/"><strong>CAS Werner-Modlin Rate-Filing Indication &amp; Unfair-Discrimination Audit</strong></a><br/><small style="color:#9fb0d9;">CAS Ratemaking Principles — CAS Werner-Modlin Rate-Filing Indication &amp; Unfair-Discrimination Audit</small></td><td>CAS Ratemaking Principles / ASOP No. 12, 13 &amp; 53 / CO SB 21-169 &amp; NAIC AI Bulletin<br/><small style="color:#9fb0d9;">CAS Ratemaking Principles / ASOP No. 12, 13 &amp; 53 / CO SB 21-169 &amp; NAIC AI Bulletin</small></td><td>Evaluates CAS Werner-Modlin Indicated Rate-Change &amp; Permissible Loss-Ratio Ratemaking Rule; NAIC P&amp;C Risk-Based Capital (RBC) Square-Root Covariance &amp; Authorized-Control-Level (ACL) Rule; NAIC Annual Statement Schedule P 10-Year Loss, DCC &amp; A&amp;O Triangle &amp; IRIS Ratio 11/12 Reserve-Deficiency Rule; IRS Rev. Rul. 2002-89 / 2002-90 Captive Risk-Distribution (&gt;50% Unrelated or &gt;=12 Brother-Sister Operating Entities) &amp; FASB ASC 944 10-10 Reinsurance Transfer Rule. Submit: Onlevel Earned Premium (USD), Trended Noncat Loss Lae (USD), Normalized 15yr Cat Load (%), Projected Fixed Expense (%). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, DOI Rate Indication, Statutory Derivations.</td></tr><tr><td><code>BI-85</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-85-cms-cciio-annual-mlr-rebate-filing-health-plan/"><strong>CMS CCIIO Annual MLR Rebate Filing &amp; Health-Plan Risk-Corridor Workpaper</strong></a><br/><small style="color:#9fb0d9;">45 CFR Part 158 (ACA Sec. 2718) — CMS CCIIO Annual MLR Rebate Filing &amp; Health-Plan Risk-Corridor Workpaper</small></td><td>45 CFR Part 158 (ACA Sec. 2718) / NAIC Health RBC / CMS Bid Pricing Tool<br/><small style="color:#9fb0d9;">45 CFR Part 158 (ACA Sec. 2718) / NAIC Health RBC / CMS Bid Pricing Tool</small></td><td>Evaluates ACA Public Health Service Act Sec. 2718 (45 CFR Part 158) Health-Insurer Medical Loss Ratio (80% / 85%) Rebate Rule; CMS Medicare Shared Savings Program (MSSP — 42 CFR Part 425) &amp; ACO REACH Benchmark, Minimum-Savings-Rate (MSR) &amp; HCC Risk-Ratio Cap Rule; No Surprises Act (42 U.S.C. Sec. 300gg-111 / 45 CFR Part 149) Qualifying Payment Amount (QPA) Median Contracted Rate &amp; IDR Arbitration Rule; FASB ASC 944 / ASC 450 Self-Insured Employer Health &amp; High-Deductible Workers&#x27;-Comp/Auto Unpaid IBNR Reserve &amp; Carrier LOC Collateral Rule. Submit: Rolling 3yr Earned Premium (USD), Rolling 3yr Incurred Claims (USD), Rolling 3yr Qia Expenses (USD), Rolling 3yr Deductible Taxes (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, ACA MLR &amp; Rebate Calc, Statutory Derivations.</td></tr></tbody>
+        </table>
+        <p><a href="https://quantledgerapi.github.io/">&larr; Back to All 26 Institutional Suites</a></p>
+        
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Stateless Privacy &amp; Computational Utility Notice:</strong> All QuantLedger API and Model Context Protocol (MCP) endpoints evaluate numeric and textual inputs strictly in volatile RAM with zero caller data retention. Outputs provide deterministic accounting, financial, and statutory regulatory calculations for technical and analytical workflows and do not constitute CPA attest/assurance opinions, formal tax opinions, legal advice, or registered investment advice.</p>
+      <p>Public U.S. federal datasets (SEC EDGAR XBRL/10-K, Federal Reserve Bank of New York SOFR/EFFR, U.S. Treasury yields, Census NAICS, and SIC crosswalks) are sourced from official public-domain `.gov` feeds under 17 U.S.C. &sect; 105. &middot; <a href="https://quantledgerapi.github.io/sitemap.xml">XML Sitemap</a> &middot; <a href="https://quantledgerapi.github.io/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>

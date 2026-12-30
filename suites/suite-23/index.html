@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="uDp-PFb8ts_xRyg3IFgnxOR0HU7_TojYzWGkc4dgoQ0" />
+  <title>Global Tax (OECD Pillar Two, CAMT, Post-OBBBA FDDEI/NCTI/BEAT), FX &amp;</title>
+  <meta name="description" content="Reference documentation for Global Tax (OECD Pillar Two, CAMT, Post-OBBBA FDDEI/NCTI/BEAT), FX &amp; Customs Tariffs Suite (5 deterministic accounting, tax, and fin" />
+  <link rel="canonical" href="https://quantledgerapi.github.io/suites/suite-23/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Global Tax (OECD Pillar Two, CAMT, Post-OBBBA FDDEI/NCTI/BEAT), FX &amp;" />
+  <meta property="og:description" content="Reference documentation for Global Tax (OECD Pillar Two, CAMT, Post-OBBBA FDDEI/NCTI/BEAT), FX &amp; Customs Tariffs Suite (5 deterministic accounting, tax, and fin" />
+  <meta property="og:url" content="https://quantledgerapi.github.io/suites/suite-23/" />
+  <style>
+:root {
+  --bg: #0b1020;
+  --panel: #131b33;
+  --border: #253259;
+  --text: #eef2ff;
+  --muted: #9fb0d9;
+  --accent: #4f8cff;
+  --accent-soft: rgba(79, 140, 255, 0.14);
+  --green: #34d399;
+  --code-bg: #080c18;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.62;
+}
+a { color: #7cb0ff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+header.top {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 16, 32, 0.94);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand { font-weight: 700; font-size: 1.08rem; color: #fff; letter-spacing: -0.01em; }
+.nav-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: #fff;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { text-decoration: none; filter: brightness(1.08); }
+.hero { padding: 44px 0 28px; border-bottom: 1px solid var(--border); }
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #93bcff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+h1 { font-size: 2.05rem; line-height: 1.22; margin: 0 0 14px; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; margin: 32px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+h3 { font-size: 1.06rem; margin: 20px 0 8px; color: #cfe0ff; }
+p.lead { font-size: 1.06rem; color: var(--muted); max-width: 880px; margin: 0 0 20px; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin: 18px 0; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+}
+.card code.code-pill {
+  background: var(--code-bg);
+  padding: 2px 7px;
+  border-radius: 5px;
+  color: var(--green);
+  font-size: 0.82rem;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #dbeafe;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 22px;
+  font-size: 0.92rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--panel); color: #cfe0ff; }
+.search-box {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.98rem;
+  margin: 10px 0 18px;
+}
+footer {
+  margin-top: 52px;
+  padding: 28px 0 40px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.calc-panel {
+  background: linear-gradient(180deg, #131b33 0%, #0e1529 100%);
+  border: 1px solid #35508c;
+  border-radius: 12px;
+  padding: 22px;
+  margin: 26px 0 30px;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+.calc-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #bcd0f7;
+  margin-bottom: 4px;
+}
+.calc-input {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: #fff;
+  font-size: 0.92rem;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 11px;
+  margin: 14px 0;
+}
+.kpi-box {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 13px;
+}
+.kpi-box .k-lbl { font-size: 0.77rem; color: var(--muted); margin-bottom: 4px; }
+.kpi-box .k-val { font-size: 1.08rem; font-weight: 700; color: var(--green); word-break: break-word; }
+.xlsx-box {
+  background: rgba(52, 211, 153, 0.07);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-top: 16px;
+}
+.btn.green { background: #10b981; border-color: #10b981; color: #04130d; font-weight: 700; cursor: pointer; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Global Tax (OECD Pillar Two, CAMT, Post-OBBBA FDDEI/NCTI/BEAT), FX & Customs Tariffs Suite", "url": "https://quantledgerapi.github.io/suites/suite-23/"}</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="https://quantledgerapi.github.io/">QuantLedger API &amp; MCP Docs <span style="color:#9fb0d9;font-weight:400;font-size:0.84rem;">v3.2.2</span></a>
+      <nav class="nav-links">
+        <a href="https://quantledgerapi.github.io/#engines">All Engines</a>
+        <a href="https://quantledgerapi.github.io/quickbooks-xero-trial-balance-bridge/">QuickBooks &amp; Xero</a>
+        <a href="https://quantledgerapi.github.io/us-kyb-ofac-sanctions-screener/">US KYB &amp; OFAC</a>
+        <a href="https://quantledgerapi.github.io/sec-form-d-private-fundraising-leads/">SEC Form D Leads</a>
+        <a href="https://quantledgerapi.github.io/dol-form-5500-erisa-401k-audit-screener/">DOL Form 5500 Audit</a>
+        <a href="https://quantledgerapi.github.io/google-sheets-excel-formulas-and-n8n/">Sheets/Excel &amp; n8n</a>
+        <a href="https://quantledgerapi.github.io/sec-edgar-10k-xbrl-covenants/">SEC 10-K API</a>
+        <a href="https://github.com/QuantLedgerAPI/quantledger-mcp">GitHub MCP</a>
+        <a href="https://apify.com/quantledger/quantledger-cpa-gaap-tax-sec-mcp">Apify Store</a>
+        <a class="btn primary" href="https://rapidapi.com/quantledger/api/quantledger-73-engine-financial-and-statutory-api">Get Free API Key</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    
+        <section class="hero">
+          <span class="badge">SUITE-23</span>
+          <h1>Global Tax (OECD Pillar Two, CAMT, Post-OBBBA FDDEI/NCTI/BEAT), FX &amp; Customs Tariffs Suite — API &amp; MCP Calculators</h1>
+          <p class="lead">Deterministic pure-Python &amp; NumPy statutory and financial calculation engines calibrated across all 57 US jurisdictions.</p>
+        </section>
+        <table>
+          <thead><tr><th>Code</th><th>Engine Reference</th><th>Governing Authorities</th><th>Calculation Scope</th></tr></thead>
+          <tbody><tr><td><code>BI-141</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-141-globe-information-return-gir-country-by-country-safe/"><strong>GloBE Information Return (GIR), Country-by-Country Safe-Harbor &amp; ASC 740 Pillar Two Schedule</strong></a><br/><small style="color:#9fb0d9;">OECD GloBE Model Rules — GloBE Information Return (GIR), Country-by-Country Safe-Harbor &amp; ASC 740 Pillar Two Schedule</small></td><td>OECD GloBE Model Rules / EU Directive 2022/2523 / G7 Side-by-Side Framework / ASC 740<br/><small style="color:#9fb0d9;">OECD GloBE Model Rules / EU Directive 2022/2523 / G7 Side-by-Side Framework / ASC 740</small></td><td>Evaluates OECD Pillar Two GloBE 15% Jurisdictional ETR, 2026 SBIE &amp; QDMTT Offset Rule; IRC Secs. 55 &amp; 56A Corporate Alternative Minimum Tax (15% Form 4626 AFSI) Rule; Post-OBBBA IRC Sec. 250 FDDEI (14%), Sec. 951A NCTI (90% FTC) &amp; Side-by-Side Rule; FASB ASC 740-10-25-6 (FIN 48) UTP Reserve &amp; Pillar Two Period-Cost Rule. Submit: Consolidated Revenue Eur, Low Tax Globe Income (USD), Adjusted Covered Taxes (USD), Qrtc Or Marketable Credit (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, Pillar Two Glo BE &amp; QDMTT, Statutory Derivations.</td></tr><tr><td><code>BI-142</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-142-irs-form-4626-15-camt-afsi-bridge-post/"><strong>IRS Form 4626 15% CAMT AFSI Bridge &amp; Post-OBBBA Domestic R&amp;D / EBITDA Interest Package</strong></a><br/><small style="color:#9fb0d9;">IRC Secs. 55 &amp; 56A (CAMT) — IRS Form 4626 15% CAMT AFSI Bridge &amp; Post-OBBBA Domestic R&amp;D / EBITDA Interest Package</small></td><td>IRC Secs. 55 &amp; 56A (CAMT) / Post-OBBBA IRC Sec. 174A, Sec. 163(j) EBITDA &amp; Sec. 168(k) 100%<br/><small style="color:#9fb0d9;">IRC Secs. 55 &amp; 56A (CAMT) / Post-OBBBA IRC Sec. 174A, Sec. 163(j) EBITDA &amp; Sec. 168(k) 100%</small></td><td>Evaluates IRC Secs. 55 &amp; 56A Form 4626 15% CAMT &amp; Sec. 56A(c)(13) MACRS Swap Rule; Post-OBBBA IRC Sec. 174A Domestic R&amp;D Expensing &amp; Sec. 41/280C(c) Credit Rule; Post-OBBBA IRC Sec. 163(j) Restored 30%-of-EBITDA Business Interest Cap Rule; FASB ASC 740-10-25-6 (FIN 48) Uncertain Tax Position Reserve Rule. Submit: Three Year Avg Afsi (USD), GAAP Pre Tax Book Income (USD), GAAP Depreciation (USD), Tax Macrs 168k Depreciation (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, CAMT 174A &amp; 163j EBITDA, Statutory Derivations.</td></tr><tr><td><code>BI-143</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-143-forms-8992-8993-8991-post-obbba-international-tax/"><strong>Forms 8992/8993/8991 Post-OBBBA International Tax &amp; Contemporaneous Sec. 482 Study</strong></a><br/><small style="color:#9fb0d9;">Post-OBBBA IRC Secs. 250 (FDDEI), 951A — Forms 8992/8993/8991 Post-OBBBA International Tax &amp; Contemporaneous Sec. 482 Study</small></td><td>Post-OBBBA IRC Secs. 250 (FDDEI), 951A/960(d) (NCTI) &amp; 59A (10.5% BEAT) / 26 CFR 1.482<br/><small style="color:#9fb0d9;">Post-OBBBA IRC Secs. 250 (FDDEI), 951A/960(d) (NCTI) &amp; 59A (10.5% BEAT) / 26 CFR 1.482</small></td><td>Evaluates Post-OBBBA IRC Sec. 250 FDDEI (14%), Sec. 951A NCTI (90% FTC) &amp; Sec. 59A 10.5% BEAT Rule; Post-OBBBA IRC Sec. 174A Domestic R&amp;D vs. 15-Year Offshore Sec. 174(d) &amp; Sec. 41 Rule; FASB ASC 740-10-25-6 (FIN 48) UTP &amp; IRC Sec. 6662(e) Contemporaneous Documentation Rule; OECD Pillar Two 15% CFC QDMTT / IIR Top-Up Interaction Rule. Submit: Deduction Eligible Income (USD), Fddei Export Income (USD), Cfc Net Tested Income (USD), Cfc Foreign Taxes Paid (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, FDDEI NCTI BEAT &amp; Sec482, Statutory Derivations.</td></tr><tr><td><code>BI-144</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-144-buy-side-sell-side-m-a-tax-structure/"><strong>Buy-Side / Sell-Side M&amp;A Tax Structure, SALT Wayfair VDA &amp; Post-OBBBA Sec. 1202 QSBS Model</strong></a><br/><small style="color:#9fb0d9;">IRC Secs. 338(h)(10), 368(a)(1)(F), 382 &amp; Post-OBBBA Sec. 1202 ($15M — Buy-Side / Sell-Side M&amp;A Tax Structure, SALT Wayfair VDA &amp; Post-OBBBA Sec. 1202 QSBS Model</small></td><td>IRC Secs. 338(h)(10), 368(a)(1)(F), 382 &amp; Post-OBBBA Sec. 1202 ($15M/$75M) / Wayfair SALT<br/><small style="color:#9fb0d9;">IRC Secs. 338(h)(10), 368(a)(1)(F), 382 &amp; Post-OBBBA Sec. 1202 ($15M/$75M) / Wayfair SALT</small></td><td>Evaluates IRC Sec. 338(h)(10) / Rev. Rul. 2008-18 F-Reorg Step-Up PV vs. Seller Gross-Up Rule; Post-OBBBA IRC Sec. 1202 QSBS ($75M Asset Gate, $15M Cap &amp; 3/4/5-Yr Tiers) Rule; IRC Sec. 382 (&gt;50-Pt Shift) Annual NOL Cap &amp; Notice 2003-65 NUBIG Rule; Multi-State Market Sourcing, Notice 2020-75 PTET &amp; Wayfair VDA Exposure Rule. Submit: Purchase Enterprise Value (USD), Seller Inside Asset Basis (USD), Sec168k Equipment Stepup Share, Seller Ordinary Recapture (USD). Excel Tabs: Executive Summary, Inputs &amp; Assumptions, FReorg 382 QSBS &amp; SALT, Statutory Derivations.</td></tr><tr><td><code>BI-145</code></td><td><a href="https://quantledgerapi.github.io/engines/bi-145-cbp-form-7501-stacked-tariff-first-sale-drawback/"><strong>CBP Form 7501 Stacked Tariff / First-Sale / Drawback Audit &amp; ASC 830 FX Remeasurement</strong></a><br/><small style="color:#9fb0d9;">19 U.S.C. Secs. 1401a (First Sale), 1673 (AD — CBP Form 7501 Stacked Tariff / First-Sale / Drawback Audit &amp; ASC 830 FX Remeasurement</small></td><td>19 U.S.C. Secs. 1401a (First Sale), 1673 (AD/CVD), 2411 (Sec. 301) &amp; 1313 / FASB ASC 830<br/><small style="color:#9fb0d9;">19 U.S.C. Secs. 1401a (First Sale), 1673 (AD/CVD), 2411 (Sec. 301) &amp; 1313 / FASB ASC 830</small></td><td>Evaluates 19 U.S.C. Secs. 1401a, 1673, 2411 &amp; 1313 CBP Stacked Tariff, First-Sale &amp; Drawback Rule; FASB ASC 830 Functional-Currency CTA (OCI) vs. &gt;=100% 3-Year CPI Hyperinflation Rule; Uyghur Forced Labor Prevention Act (Pub. L. 117-78) &amp; Sec. 1502 CBP Detention Rule; EU Carbon Border Adjustment Mechanism (Reg. (EU) 2023/956 — 2026 Definitive Period) Rule. Submit: Middleman Entered Value (USD), Factory First Sale Value (USD), Mfn Plus Sec301 232 Rate, Ad Cvd Cash Deposit Rate. Excel Tabs: Executive Summary, Inputs &amp; Assumptions, Tariff First Sale &amp; ASC830, Statutory Derivations.</td></tr></tbody>
+        </table>
+        <p><a href="https://quantledgerapi.github.io/">&larr; Back to All 26 Institutional Suites</a></p>
+        
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Stateless Privacy &amp; Computational Utility Notice:</strong> All QuantLedger API and Model Context Protocol (MCP) endpoints evaluate numeric and textual inputs strictly in volatile RAM with zero caller data retention. Outputs provide deterministic accounting, financial, and statutory regulatory calculations for technical and analytical workflows and do not constitute CPA attest/assurance opinions, formal tax opinions, legal advice, or registered investment advice.</p>
+      <p>Public U.S. federal datasets (SEC EDGAR XBRL/10-K, Federal Reserve Bank of New York SOFR/EFFR, U.S. Treasury yields, Census NAICS, and SIC crosswalks) are sourced from official public-domain `.gov` feeds under 17 U.S.C. &sect; 105. &middot; <a href="https://quantledgerapi.github.io/sitemap.xml">XML Sitemap</a> &middot; <a href="https://quantledgerapi.github.io/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+</body>
+</html>
